@@ -252,6 +252,11 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
                 request
             )
         }
+        // Blocks briefly on the WorkManager database; callers run off any hot path.
+        fun isPending(context: Context): Boolean =
+            WorkManager.getInstance(context).getWorkInfosForUniqueWork("adb_start_worker").get()
+                .any { !it.state.isFinished }
+
         const val CHANNEL_ID = "AdbStartWorker"
         const val NOTIFICATION_ID = 1448
     }

@@ -37,17 +37,22 @@ object ShizukuStateMachine {
         val oldState = state.getAndUpdate(transform)
         val newState = transform(oldState)
         if(oldState != newState) {
-            when (newState) {
-                State.STOPPING -> ShizukuSettings.setStoppedByUser(true)
-                State.RUNNING -> ShizukuSettings.setStoppedByUser(false)
-                else -> Unit
-            }
+            if (newState == State.RUNNING) ShizukuSettings.setServerExpectedBoot(currentBoot())
             listeners.forEach { it(newState) }
             Log.d("ShizukuStateMachine", newState.toString())
         }
     }
 
     fun set(newState: State) = transition { newState }
+
+    fun currentBoot(): Int = Settings.Global.getInt(appContext.contentResolver, Settings.Global.BOOT_COUNT, -1)
+
+    // A deliberate stop: the watchdog must not bring the server back.
+    fun stopByUser() {
+        ShizukuSettings.setServerExpectedBoot(-1)
+        set(State.STOPPING)
+        runCatching { Shizuku.exit() }
+    }
 
     fun setDead() = transition {
         when (it) {

@@ -22,6 +22,7 @@ import moe.shizuku.manager.ShizukuSettings
 import moe.shizuku.manager.receiver.ShizukuReceiverStarter
 import moe.shizuku.manager.utils.SettingsPage
 import moe.shizuku.manager.utils.ShizukuStateMachine
+import moe.shizuku.manager.worker.AdbStartWorker
 import java.util.concurrent.atomic.AtomicBoolean
 
 class WatchdogService : Service() {
@@ -29,11 +30,14 @@ class WatchdogService : Service() {
     private val handler = Handler(Looper.getMainLooper())
 
     // A manager restarted after the server died never sees RUNNING -> CRASHED, so check once on start.
+    // Only recover a server that ran during this boot and was not stopped on purpose.
     private val startupCheck = Runnable {
         val state = ShizukuStateMachine.get()
-        if (ShizukuSettings.getStoppedByUser() ||
+        val boot = ShizukuStateMachine.currentBoot()
+        if (boot < 0 || ShizukuSettings.getServerExpectedBoot() != boot ||
             state == ShizukuStateMachine.State.STARTING ||
-            state == ShizukuStateMachine.State.STOPPING
+            state == ShizukuStateMachine.State.STOPPING ||
+            AdbStartWorker.isPending(applicationContext)
         ) return@Runnable
         if (ShizukuStateMachine.update() != ShizukuStateMachine.State.RUNNING) {
             ShizukuReceiverStarter.start(applicationContext)
@@ -55,6 +59,8 @@ class WatchdogService : Service() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         if (intent?.action == "ACTION_STOP_SERVICE") {
+            // Clear the running flag first so the settings switch reads the new state.
+            isRunning.set(false)
             ShizukuSettings.setWatchdog(applicationContext, false)
             stopSelf()
             return START_NOT_STICKY

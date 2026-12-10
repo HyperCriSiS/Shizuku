@@ -26,7 +26,7 @@ public class ShizukuSettings {
     public static class Keys {
         public static final String KEY_START_ON_BOOT = "start_on_boot";
         public static final String KEY_WATCHDOG = "watchdog";
-        public static final String KEY_STOPPED_BY_USER = "stopped_by_user";
+        public static final String KEY_SERVER_EXPECTED_BOOT = "server_expected_boot";
         public static final String KEY_TCP_MODE = "tcp_mode";
         public static final String KEY_TCP_PORT = "tcp_port";
         public static final String KEY_AUTO_DISABLE_USB_DEBUGGING = "auto_disable_usb_debugging";
@@ -168,13 +168,14 @@ public class ShizukuSettings {
         return;
     }
 
-    // Lets the watchdog tell a deliberate stop from a crash, also after the manager restarts.
-    public static boolean getStoppedByUser() {
-        return getPreferences().getBoolean(Keys.KEY_STOPPED_BY_USER, false);
+    // Boot count during which the server last ran and was not stopped on purpose, or -1.
+    // Lets the watchdog tell a crash from a deliberate stop or a reboot, also after the manager restarts.
+    public static int getServerExpectedBoot() {
+        return getPreferences().getInt(Keys.KEY_SERVER_EXPECTED_BOOT, -1);
     }
 
-    public static void setStoppedByUser(boolean stopped) {
-        getPreferences().edit().putBoolean(Keys.KEY_STOPPED_BY_USER, stopped).apply();
+    public static void setServerExpectedBoot(int bootCount) {
+        getPreferences().edit().putInt(Keys.KEY_SERVER_EXPECTED_BOOT, bootCount).apply();
     }
 
     public static boolean getTcpMode() {

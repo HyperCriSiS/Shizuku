@@ -5,12 +5,14 @@ import android.app.Application
 import android.app.Dialog
 import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.os.Build.VERSION_CODES
 import android.os.Bundle
 import android.provider.Settings
 import android.view.Gravity
 import android.view.LayoutInflater
 import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.RequiresApi
 import androidx.appcompat.app.AlertDialog
 import androidx.core.view.isVisible
@@ -29,6 +31,7 @@ import moe.shizuku.manager.R
 import moe.shizuku.manager.ShizukuSettings
 import moe.shizuku.manager.adb.*
 import moe.shizuku.manager.databinding.AdbPairDialogBinding
+import moe.shizuku.manager.utils.EnvironmentUtils
 import moe.shizuku.manager.utils.SettingsHelper
 import moe.shizuku.manager.utils.SettingsPage
 import java.net.ConnectException
@@ -39,6 +42,11 @@ class AdbPairDialogFragment : DialogFragment() {
     private lateinit var binding: AdbPairDialogBinding
 
     private val viewModel: ViewModel by activityViewModels()
+
+    private val localNetworkPermissionLauncher =
+        registerForActivityResult(ActivityResultContracts.RequestPermission()) {
+            if (isAdded) viewModel.startDiscovery()
+        }
 
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
         val context = requireContext()
@@ -58,6 +66,16 @@ class AdbPairDialogFragment : DialogFragment() {
     }
 
     private fun onDialogShow(dialog: AlertDialog) {
+        // Android 16+ needs this permission before mDNS discovery returns results.
+        val permission = EnvironmentUtils.localNetworkPermission()
+        if (permission != null &&
+            requireContext().checkSelfPermission(permission) != PackageManager.PERMISSION_GRANTED
+        ) {
+            localNetworkPermissionLauncher.launch(permission)
+        } else {
+            viewModel.startDiscovery()
+        }
+
         binding.pairingCode.editText!!.doAfterTextChanged {
             binding.pairingCode.error = null
         }
@@ -172,9 +190,7 @@ class ViewModel(application: Application) : AndroidViewModel(application) {
         _port.postValue(it.second)
     }
 
-    init {
-        adbMdns.start()
-    }
+    fun startDiscovery() = adbMdns.start()
 
     fun run(port: Int, password: String) {
         GlobalScope.launch(Dispatchers.IO) {
@@ -188,8 +204,8 @@ class ViewModel(application: Application) : AndroidViewModel(application) {
                 return@launch
             }
 
-            AdbPairingClient(host, port, password, key).runCatching {
-                start()
+            runCatching {
+                AdbPairingClient(host, port, password, key).use { it.start() }
             }.onFailure {
                 _result.postValue(it)
                 it.printStackTrace()

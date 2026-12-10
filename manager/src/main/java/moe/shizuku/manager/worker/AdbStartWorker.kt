@@ -14,14 +14,11 @@ import android.net.NetworkCapabilities
 import android.net.NetworkRequest
 import android.net.Uri
 import android.os.Build
-import android.os.SystemClock
 import android.provider.Settings
 import androidx.core.app.NotificationCompat
 import androidx.lifecycle.asFlow
 import androidx.work.*
 import java.io.EOFException
-import java.net.InetSocketAddress
-import java.net.Socket
 import java.util.concurrent.TimeoutException
 import java.util.concurrent.atomic.AtomicBoolean
 import kotlinx.coroutines.CancellationException
@@ -44,6 +41,7 @@ import moe.shizuku.manager.receiver.ShizukuReceiverStarter.updateNotification
 import moe.shizuku.manager.settings.BugReportDialogActivity
 import moe.shizuku.manager.starter.Starter
 import moe.shizuku.manager.utils.EnvironmentUtils
+import moe.shizuku.manager.utils.isPortListening
 import moe.shizuku.manager.utils.SettingsHelper
 import moe.shizuku.manager.utils.ShizukuStateMachine
 
@@ -59,13 +57,13 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
 
             // Probe before enabling ADB: a redundant adb_enabled write restarts adbd on some ROMs.
             val propertyPort = EnvironmentUtils.getAdbTcpPort()
-            val listening = propertyPort > 0 && isListening(propertyPort)
+            val listening = propertyPort > 0 && isPortListening(propertyPort)
             if (!listening) SettingsHelper.putGlobal(applicationContext, Settings.Global.ADB_ENABLED, 1)
             SettingsHelper.putGlobal(applicationContext, "adb_allowed_connection_time", 0)
 
             // adbd needs a moment after being enabled. A port that stays closed is a stale property
             // left over from before a reboot.
-            val tcpPort = propertyPort.takeIf { listening || (it > 0 && isListening(it, waitMs = 5_000)) } ?: -1
+            val tcpPort = propertyPort.takeIf { listening || (it > 0 && isPortListening(it, waitMs = 5_000)) } ?: -1
             if (tcpPort > 0 && !ShizukuSettings.getTcpMode() && ShizukuSettings.getCloseTcpPort()) {
                 AdbStarter.stopTcp(applicationContext, tcpPort)
             }
@@ -215,20 +213,6 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
                 return Result.retry()
             }
         }
-    }
-
-    private suspend fun isListening(port: Int, waitMs: Long = 0): Boolean = withContext(Dispatchers.IO) {
-        fun probe() = runCatching {
-            Socket().use { it.connect(InetSocketAddress("127.0.0.1", port), 1000) }
-        }.isSuccess
-
-        val deadline = SystemClock.elapsedRealtime() + waitMs
-        var open = probe()
-        while (!open && SystemClock.elapsedRealtime() < deadline) {
-            delay(250)
-            open = probe()
-        }
-        open
     }
 
     private fun showErrorNotification(context: Context, e: Exception) {

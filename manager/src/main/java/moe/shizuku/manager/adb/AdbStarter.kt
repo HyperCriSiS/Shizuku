@@ -64,7 +64,8 @@ object AdbStarter {
                 }
             }
         } finally {
-            SettingsHelper.putGlobal(context, "adb_wifi_enabled", 0)
+            if (!ShizukuSettings.getKeepWirelessDebugging())
+                SettingsHelper.putGlobal(context, "adb_wifi_enabled", 0)
         }
     }
 

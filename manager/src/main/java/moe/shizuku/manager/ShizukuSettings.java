@@ -26,6 +26,7 @@ public class ShizukuSettings {
     public static class Keys {
         public static final String KEY_START_ON_BOOT = "start_on_boot";
         public static final String KEY_WATCHDOG = "watchdog";
+        public static final String KEY_STOPPED_BY_USER = "stopped_by_user";
         public static final String KEY_TCP_MODE = "tcp_mode";
         public static final String KEY_TCP_PORT = "tcp_port";
         public static final String KEY_AUTO_DISABLE_USB_DEBUGGING = "auto_disable_usb_debugging";
@@ -165,6 +166,15 @@ public class ShizukuSettings {
         }
         getPreferences().edit().putBoolean(Keys.KEY_WATCHDOG, enable).apply();
         return;
+    }
+
+    // Lets the watchdog tell a deliberate stop from a crash, also after the manager restarts.
+    public static boolean getStoppedByUser() {
+        return getPreferences().getBoolean(Keys.KEY_STOPPED_BY_USER, false);
+    }
+
+    public static void setStoppedByUser(boolean stopped) {
+        getPreferences().edit().putBoolean(Keys.KEY_STOPPED_BY_USER, stopped).apply();
     }
 
     public static boolean getTcpMode() {

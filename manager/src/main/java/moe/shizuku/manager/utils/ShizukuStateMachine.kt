@@ -37,6 +37,11 @@ object ShizukuStateMachine {
         val oldState = state.getAndUpdate(transform)
         val newState = transform(oldState)
         if(oldState != newState) {
+            when (newState) {
+                State.STOPPING -> ShizukuSettings.setStoppedByUser(true)
+                State.RUNNING -> ShizukuSettings.setStoppedByUser(false)
+                else -> Unit
+            }
             listeners.forEach { it(newState) }
             Log.d("ShizukuStateMachine", newState.toString())
         }

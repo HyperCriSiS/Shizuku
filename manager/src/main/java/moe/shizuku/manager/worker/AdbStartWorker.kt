@@ -65,7 +65,7 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
             // adbd needs a moment after being enabled. A port that stays closed is a stale property
             // left over from before a reboot.
             val tcpPort = propertyPort.takeIf { listening || (it > 0 && isListening(it, waitMs = 5_000)) } ?: -1
-            if (tcpPort > 0 && !ShizukuSettings.getTcpMode()) {
+            if (tcpPort > 0 && !ShizukuSettings.getTcpMode() && ShizukuSettings.getCloseTcpPort()) {
                 AdbStarter.stopTcp(applicationContext, tcpPort)
             }
 

@@ -86,6 +86,7 @@
     <string name="home_automation_bottom_sheet_intents">Intents</string>
     <string name="home_automation_bottom_sheet_label_action">Action</string>
     <string name="home_automation_bottom_sheet_label_package">Package</string>
+    <string name="home_automation_bottom_sheet_label_class">Class</string>
     <string name="home_automation_bottom_sheet_label_target">Target</string>
     <string name="home_automation_bottom_sheet_label_extras">Extras</string>
     <string name="home_automation_regenerate_token">Regenerate token?</string>

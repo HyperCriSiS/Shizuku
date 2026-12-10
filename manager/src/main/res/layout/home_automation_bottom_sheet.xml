@@ -80,6 +80,22 @@
 
         <com.google.android.material.textfield.TextInputLayout
             style="@style/StaticCopyTextInput"
+            android:id="@+id/classLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/home_automation_bottom_sheet_label_class">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/classEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none"
+                android:textColor="?colorOnSurface" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/StaticCopyTextInput"
             android:id="@+id/targetLayout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

@@ -92,7 +92,7 @@ class AdbPairingService : Service() {
                 onStart()
             }
             replyAction -> {
-                val code = RemoteInput.getResultsFromIntent(intent)?.getCharSequence(remoteInputResultKey) ?: ""
+                val code = RemoteInput.getResultsFromIntent(intent)?.getCharSequence(remoteInputResultKey)?.toString()?.trim() ?: ""
                 val host = intent.getStringExtra(hostKey) ?: "127.0.0.1"
                 val port = intent.getIntExtra(portKey, -1)
                 if (port != -1) {

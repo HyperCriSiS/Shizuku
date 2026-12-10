@@ -41,6 +41,13 @@ object SettingsHelper {
     }
 
     fun launchOrHighlightWirelessDebugging(context: Context) {
+        // Developer options are off: open the page with the build number that unlocks them.
+        if (!isAdbEnabled(context) &&
+            Settings.Global.getInt(context.contentResolver, Settings.Global.DEVELOPMENT_SETTINGS_ENABLED, 0) == 0
+        ) {
+            SettingsPage.DeviceInfo.launch(context)
+            return
+        }
         if (isAdbEnabled(context)) {
             SettingsPage.Developer.WirelessDebugging.launch(context)
         } else SettingsPage.Developer.HighlightWirelessDebugging.launch(context)

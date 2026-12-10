@@ -77,6 +77,8 @@ sealed class SettingsPage(
         }
     }
 
+    // Holds the build number that unlocks developer options.
+    object DeviceInfo : SettingsPage(Settings.ACTION_DEVICE_INFO_SETTINGS)
     object InternetPanel : SettingsPage(Settings.Panel.ACTION_INTERNET_CONNECTIVITY)
     object Accessibility : SettingsPage(Settings.ACTION_ACCESSIBILITY_SETTINGS)
 

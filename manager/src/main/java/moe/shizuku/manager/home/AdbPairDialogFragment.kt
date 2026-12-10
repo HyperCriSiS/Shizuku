@@ -73,7 +73,7 @@ class AdbPairDialogFragment : DialogFragment() {
         dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
             val context = it.context
             val port = try {
-                binding.port.editText!!.text.toString().toInt()
+                binding.port.editText!!.text.toString().trim().toInt()
             } catch (e: Exception) {
                 -1
             }
@@ -83,7 +83,7 @@ class AdbPairDialogFragment : DialogFragment() {
                 return@setOnClickListener
             }
 
-            val password = binding.pairingCode.editText!!.text.toString()
+            val password = binding.pairingCode.editText!!.text.toString().trim()
 
             viewModel.run(port, password)
         }

@@ -1,5 +1,6 @@
 package moe.shizuku.manager.utils
 
+import android.Manifest
 import android.app.UiModeManager
 import android.content.Context
 import android.content.pm.PackageManager
@@ -39,6 +40,15 @@ object EnvironmentUtils {
 
     fun isRooted(): Boolean {
         return Shell.getShell().isRoot
+    }
+
+    // Android 17 (SDK 37) gates local-network access behind ACCESS_LOCAL_NETWORK;
+    // Android 16 (SDK 36) uses NEARBY_WIFI_DEVICES. Without a runtime grant the OS
+    // intercepts mDNS discovery and connections with a "choose a device" picker.
+    fun localNetworkPermission(): String? = when {
+        Build.VERSION.SDK_INT >= 37 -> "android.permission.ACCESS_LOCAL_NETWORK"
+        Build.VERSION.SDK_INT >= 36 -> Manifest.permission.NEARBY_WIFI_DEVICES
+        else -> null
     }
 
     fun getAdbTcpPort(): Int {

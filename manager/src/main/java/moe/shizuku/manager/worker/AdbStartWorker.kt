@@ -81,31 +81,41 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
                 var unlockReceiver: BroadcastReceiver? = null
 
                 // Right after boot adbd sometimes does not advertise its port until wireless
-                // debugging is switched off and on again, so do that before giving up.
-                var togglesDone = 0
-                val selfToggling = AtomicBoolean(false)
+                // debugging is switched off and on again, so do that before giving up. Only the
+                // first attempt toggles: later ones would just drop other wireless adb sessions.
+                var togglesLeft = if (runAttemptCount == 0) MAX_WADB_TOGGLES else 0
+                val ignoreOff = AtomicBoolean(false)
+                val restartPending = AtomicBoolean(false)
 
                 fun startDiscoveryWithTimeout() {
-                    selfToggling.set(false)
+                    if (isClosedForSend) return
                     adbMdns.start()
                     timeoutJob?.cancel()
                     timeoutJob = launch {
                         delay(15_000)
-                        if (togglesDone >= MAX_WADB_TOGGLES) {
+                        if (togglesLeft-- <= 0) {
                             close(TimeoutException("Timed out during mDNS port discovery"))
                             return@launch
                         }
-                        togglesDone++
-                        selfToggling.set(true)
+                        ignoreOff.set(true)
                         adbMdns.stop()
                         // Discovery stops asynchronously, so use a fresh listener next time.
                         adbMdns = newMdns()
-                        SettingsHelper.putGlobal(applicationContext, "adb_wifi_enabled", 0)
-                        delay(3_000)
+                        if (!SettingsHelper.putGlobal(applicationContext, "adb_wifi_enabled", 0)) {
+                            close(TimeoutException("Timed out during mDNS port discovery"))
+                            return@launch
+                        }
+                        try {
+                            delay(3_000)
+                        } finally {
+                            // Any later 0 comes from the system (network not trusted) and must be handled.
+                            ignoreOff.set(false)
+                            restartPending.set(true)
+                            SettingsHelper.putGlobal(applicationContext, "adb_wifi_enabled", 1)
+                        }
                         // The observer restarts discovery on 1; restart here if it did not fire.
-                        SettingsHelper.putGlobal(applicationContext, "adb_wifi_enabled", 1)
                         delay(5_000)
-                        if (selfToggling.get()) startDiscoveryWithTimeout()
+                        if (restartPending.compareAndSet(true, false)) startDiscoveryWithTimeout()
                     }
                 }
 
@@ -141,12 +151,14 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
                 val observer = object : ContentObserver(null) {
                     override fun onChange(selfChange: Boolean) {
                         when (Settings.Global.getInt(cr, "adb_wifi_enabled", 0)) {
-                            0 -> if (selfToggling.get()) {
+                            0 -> if (ignoreOff.get()) {
                                 // Our own toggle; discovery restarts once it is back on.
                             } else if (awaitingAuth) {
                                 close(SecurityException("Network is not authorized for wireless debugging"))
                             } else handleAuth()
-                            1 -> startDiscoveryWithTimeout()
+                            1 -> if (!restartPending.get() || restartPending.compareAndSet(true, false)) {
+                                startDiscoveryWithTimeout()
+                            }
                         }
                     }
                 }

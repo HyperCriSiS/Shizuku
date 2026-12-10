@@ -23,6 +23,7 @@ import java.io.EOFException
 import java.net.InetSocketAddress
 import java.net.Socket
 import java.util.concurrent.TimeoutException
+import java.util.concurrent.atomic.AtomicBoolean
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -70,20 +71,51 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
             }
 
             val port = tcpPort.takeIf { it > 0 && ShizukuSettings.getTcpMode() } ?: callbackFlow {
-                val adbMdns = AdbMdns(applicationContext, AdbMdns.TLS_CONNECT) { p ->
+                fun newMdns() = AdbMdns(applicationContext, AdbMdns.TLS_CONNECT) { p ->
                     if (p.second > 0) trySend(p.second)
                 }
+                var adbMdns = newMdns()
 
                 var awaitingAuth = false
                 var timeoutJob: Job? = null
                 var unlockReceiver: BroadcastReceiver? = null
 
+                // Right after boot adbd sometimes does not advertise its port until wireless
+                // debugging is switched off and on again, so do that before giving up. Only the
+                // first attempt toggles: later ones would just drop other wireless adb sessions.
+                var togglesLeft = if (runAttemptCount == 0) MAX_WADB_TOGGLES else 0
+                val ignoreOff = AtomicBoolean(false)
+                val restartPending = AtomicBoolean(false)
+
                 fun startDiscoveryWithTimeout() {
+                    if (isClosedForSend) return
                     adbMdns.start()
                     timeoutJob?.cancel()
                     timeoutJob = launch {
                         delay(15_000)
-                        close(TimeoutException("Timed out during mDNS port discovery"))
+                        if (togglesLeft-- <= 0) {
+                            close(TimeoutException("Timed out during mDNS port discovery"))
+                            return@launch
+                        }
+                        ignoreOff.set(true)
+                        adbMdns.stop()
+                        // Discovery stops asynchronously, so use a fresh listener next time.
+                        adbMdns = newMdns()
+                        if (!SettingsHelper.putGlobal(applicationContext, "adb_wifi_enabled", 0)) {
+                            close(TimeoutException("Timed out during mDNS port discovery"))
+                            return@launch
+                        }
+                        try {
+                            delay(3_000)
+                        } finally {
+                            // Any later 0 comes from the system (network not trusted) and must be handled.
+                            ignoreOff.set(false)
+                            restartPending.set(true)
+                            SettingsHelper.putGlobal(applicationContext, "adb_wifi_enabled", 1)
+                        }
+                        // The observer restarts discovery on 1; restart here if it did not fire.
+                        delay(5_000)
+                        if (restartPending.compareAndSet(true, false)) startDiscoveryWithTimeout()
                     }
                 }
 
@@ -119,10 +151,14 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
                 val observer = object : ContentObserver(null) {
                     override fun onChange(selfChange: Boolean) {
                         when (Settings.Global.getInt(cr, "adb_wifi_enabled", 0)) {
-                            0 -> if (awaitingAuth) {
+                            0 -> if (ignoreOff.get()) {
+                                // Our own toggle; discovery restarts once it is back on.
+                            } else if (awaitingAuth) {
                                 close(SecurityException("Network is not authorized for wireless debugging"))
                             } else handleAuth()
-                            1 -> startDiscoveryWithTimeout()
+                            1 -> if (!restartPending.get() || restartPending.compareAndSet(true, false)) {
+                                startDiscoveryWithTimeout()
+                            }
                         }
                     }
                 }
@@ -257,6 +293,7 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
             WorkManager.getInstance(context).getWorkInfosForUniqueWork("adb_start_worker").get()
                 .any { !it.state.isFinished }
 
+        private const val MAX_WADB_TOGGLES = 2
         const val CHANNEL_ID = "AdbStartWorker"
         const val NOTIFICATION_ID = 1448
     }

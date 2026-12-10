@@ -189,10 +189,10 @@ public class ShizukuSettings {
     }
 
     public static void setTcpMode(boolean enable) {
-        // Turning TCP mode off closes the port once; later ports opened by others are left alone.
+        // Turning TCP mode off closes the port open at that moment once; later ports opened by others are left alone.
         getPreferences().edit()
                 .putBoolean(Keys.KEY_TCP_MODE, enable)
-                .putBoolean(Keys.KEY_CLOSE_TCP_PORT, !enable)
+                .putBoolean(Keys.KEY_CLOSE_TCP_PORT, !enable && EnvironmentUtils.INSTANCE.getAdbTcpPort() > 0)
                 .apply();
     }
 

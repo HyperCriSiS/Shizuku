@@ -27,6 +27,7 @@ public class ShizukuSettings {
         public static final String KEY_START_ON_BOOT = "start_on_boot";
         public static final String KEY_WATCHDOG = "watchdog";
         public static final String KEY_SERVER_EXPECTED_BOOT = "server_expected_boot";
+        public static final String KEY_CLOSE_TCP_PORT = "close_tcp_port";
         public static final String KEY_TCP_MODE = "tcp_mode";
         public static final String KEY_TCP_PORT = "tcp_port";
         public static final String KEY_AUTO_DISABLE_USB_DEBUGGING = "auto_disable_usb_debugging";
@@ -188,7 +189,19 @@ public class ShizukuSettings {
     }
 
     public static void setTcpMode(boolean enable) {
-        getPreferences().edit().putBoolean(Keys.KEY_TCP_MODE, enable).apply();
+        // Turning TCP mode off closes the port open at that moment once; later ports opened by others are left alone.
+        getPreferences().edit()
+                .putBoolean(Keys.KEY_TCP_MODE, enable)
+                .putBoolean(Keys.KEY_CLOSE_TCP_PORT, !enable && EnvironmentUtils.INSTANCE.getAdbTcpPort() > 0)
+                .apply();
+    }
+
+    public static boolean getCloseTcpPort() {
+        return getPreferences().getBoolean(Keys.KEY_CLOSE_TCP_PORT, false);
+    }
+
+    public static void setCloseTcpPort(boolean close) {
+        getPreferences().edit().putBoolean(Keys.KEY_CLOSE_TCP_PORT, close).apply();
     }
 
     public static int getTcpPort() {

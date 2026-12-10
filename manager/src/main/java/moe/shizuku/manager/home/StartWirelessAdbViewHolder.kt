@@ -70,9 +70,10 @@ class StartWirelessAdbViewHolder(binding: HomeStartWirelessAdbBinding, root: Vie
             // If ADB IS NOT listening to a TCP port but the device supports TLS, start mDns discovery
             } else if (tcpPort <= 0) {
                 AdbDialogFragment().show(context.asActivity<FragmentActivity>().supportFragmentManager)
-            // If ADB IS listening to a TCP port but the user wants to close it and use TLS instead, close the TCP port and start mDns discovery
+            // If ADB IS listening to a TCP port but the user wants TLS instead, start mDns discovery.
+            // Close the port only right after the user turned TCP mode off, not one opened by others.
             } else if (!tcpMode) {
-                scope.launch {
+                if (ShizukuSettings.getCloseTcpPort()) scope.launch {
                     AdbStarter.stopTcp(context, tcpPort)
                 }
                 AdbDialogFragment().show(context.asActivity<FragmentActivity>().supportFragmentManager)

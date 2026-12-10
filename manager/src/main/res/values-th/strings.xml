@@ -107,25 +107,19 @@
     <string name="home_app_management_empty">แอปที่ได้ร้องขอหรือประกาศการอนุญาต Shizuku จะแสดงที่นี่</string>
     <!-- Home - Automation -->
     <string name="home_automation_title">ควบคุมชิซูกุด้วยแอปอัตโนมัติ</string>
-    <string name="home_automation_description">แอปเช่น Tasker และ MacroDroid
-        สามารถส่งอินเทนต์เพื่อเริ่ม/หยุด Shizuku ได้โดยอัตโนมัติ</string>
     <string name="home_automation_button_view_intents">ดูความตั้งใจ</string>
-    <string name="home_automation_dialog_label_action">การกระทำ</string>
-    <string name="home_automation_dialog_label_package">บรรจุุภัณฑ์</string>
-    <string name="home_automation_dialog_label_class">ระดับ</string>
-    <string name="home_automation_dialog_label_target">เป้า</string>
+    <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
     <string name="home_learn_more_title">คู่มือนักพัฒนา</string>
     <string name="home_learn_more_description">เรียนรู้การพัฒนาเพื่อใช้ร่วมกันกับ Shizuku</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">คุณต้องทำขั้นตอนเพิ่มเติม</string>
-    <string name="home_adb_is_limited_description">ผู้ผลิตอุปกรณ์ของคุณ จำกัดการอนุญาต adb
-        ทำให้แอปที่ใช้ Shizuku จะไม่ทำงานอย่างถูกต้อง
-        \n
-        \nโดยปกติ ข้อจำกัดนี้สามารถจัดการได้โดยการปรับตัวเลือกใน \"ตัวเลือกสำหรับนักพัฒนาซอฟต์แวร์\"
-        โปรดอ่าน การช่วยเหลือสำหรับรายละเอียดวิธีการแก้ไข
-        \n
-        \nคุณอาจต้องรีสตาร์ท Shizuku เพื่อให้การดำเนินการมีผล</string>
+    <string name="home_adb_is_limited_description">ผู้ผลิตอุปกรณ์ของคุณ จำกัดการอนุญาต adb ทำให้แอปที่ใช้ Shizuku จะไม่ทำงานอย่างถูกต้อง
+\n
+\nโดยปกติ ข้อจำกัดนี้สามารถจัดการได้โดยการปรับตัวเลือกใน \"ตัวเลือกสำหรับนักพัฒนาซอฟต์แวร์\" โปรดอ่าน การช่วยเหลือสำหรับรายละเอียดวิธีการแก้ไข
+\n
+\nคุณอาจต้องรีสตาร์ท Shizuku เพื่อให้การดำเนินการมีผล</string>
+    <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">การอนุญาตของ adb นั้นจำกัด</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[เป็นไปได้สูงที่ผู้ผลิตอุปกรณ์ของคุณจะจำกัดการอนุญาตของ adb <p>อาจมีวิธีแก้ไขสำหรับอุปกรณ์ของคุณใน<b><a href="%1$s">เอกสารนี้</a></b>]]></string>
@@ -150,6 +144,7 @@
         ในไฟล์การกำหนดค่า %3$s ของแอปเทอร์มินัลของคุณได้</string>
     <string name="terminal_tutorial_3">เปิดเชลล์ด้วยคำสั่งต่อไปนี้:</string>
     <string name="rish_description"><![CDATA[ด้วย %1$sคุณสามารถรันคำสั่งเชลล์ในแอปพลิเคชันเทอร์มินัลใดก็ได้<p>แตะเพื่อเรียนรู้เพิ่มเติมเกี่ยวกับวิธีการใช้งาน]]></string>
+    <!-- Stealth -->
     <!-- Settings -->
     <string name="settings_title">การตั้งค่า</string>
     <string name="settings_behavior">พฤติกรรม</string>
@@ -173,8 +168,6 @@
     <string name="settings_tcp_port">พอร์ต TCP</string>
     <string name="settings_tcp_port_default">ค่าเริ่มต้น (5555)</string>
     <string name="settings_tcp_port_hint">เว้นว่างไว้เพื่อใช้ค่าเริ่มต้น (5555)</string>
-    <string name="settings_tcp_learn_more">
-        เรียนรู้เพิ่มเติมเกี่ยวกับการใช้แอปอัตโนมัติเพื่อควบคุมชิซูกุ</string>
     <string name="settings_language">ภาษา</string>
     <string name="settings_translation_contributors">ผู้มีส่วนร่วมในการแปลภาษา</string>
     <string name="settings_translation">มีส่วนร่วมในการแปล</string>
@@ -207,11 +200,10 @@
     <string name="snackbar_battery_optimization_settings">
         โปรดปิดใช้งานการเพิ่มประสิทธิภาพแบตเตอรี่เพื่อใช้ฟีเจอร์นี้</string>
     <string name="snackbar_action_fix">แก้ไข</string>
+    <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">ไม่พบแอปอีเมล</string>
     <string name="toast_shizuku_already_starting">ชิซึกุเริ่มอยู่ด้านหลังแล้ว</string>
-    <string name="toast_accessibility_tv_only">บริการนี้รองรับเฉพาะบนอุปกรณ์ทีวีเท่านั้น</string>
-    <string name="toast_pairing_timeout">บริการจับคู่ Shizuku หมดเวลา</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">ธีม</string>
     <string name="dark_theme_off">สว่างเสมอ</string>
@@ -220,9 +212,7 @@
     <string name="action_about">เกี่ยวกับ</string>
     <string name="about_dialog_button_close">ปิด</string>
     <string name="about_view_source_code"><![CDATA[ดูซอร์สโค้ดใน %s]]></string>
-    <!-- Start -->
-    <string name="action_start">เริ่มชิซึกุ</string>
-    <!-- Stop -->
+    <!-- Start/Stop -->
     <string name="action_stop">หยุดทำงาน Shizuku</string>
     <string name="dialog_stop_message">บริการ Shizuku จะถูกหยุดทำงาน</string>
     <!-- Notification -->

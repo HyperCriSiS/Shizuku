@@ -112,25 +112,19 @@
         permisiunea Shizuku vor fi afișate aici.</string>
     <!-- Home - Automation -->
     <string name="home_automation_title">Controlează Shizuku cu aplicații de automatizare</string>
-    <string name="home_automation_description">Aplicații precum Tasker și MacroDroid pot trimite
-        intenții de pornire/oprire automată a Shizuku.</string>
     <string name="home_automation_button_view_intents">Vizualizați intențiile</string>
-    <string name="home_automation_dialog_label_action">Acţiune</string>
-    <string name="home_automation_dialog_label_package">Pachet</string>
-    <string name="home_automation_dialog_label_class">Clasă</string>
-    <string name="home_automation_dialog_label_target">Ţintă</string>
+    <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
     <string name="home_learn_more_title">Ghid pentru dezvoltatori</string>
     <string name="home_learn_more_description">Află cum să dezvolți cu Shizuku</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">Trebuie să faci un pas suplimentar</string>
-    <string name="home_adb_is_limited_description">Producătorul dispozitivului are permisiuni adb
-        limitate, iar aplicațiile care folosesc Shizuku nu vor funcționa corect.
-        \n
-        \nDe obicei, această limitare poate fi ridicată prin ajustarea unor opțiuni din „Opțiuni
-        pentru dezvoltatori”. Citește ajutorul pentru detalii despre cum să faci acest lucru.
-        \n
-        \nPoate fi necesar să repornești Shizuku pentru ca operațiunea să intre în vigoare.</string>
+    <string name="home_adb_is_limited_description">Producătorul dispozitivului are permisiuni adb limitate, iar aplicațiile care folosesc Shizuku nu vor funcționa corect. 
+\n
+\nDe obicei, această limitare poate fi ridicată prin ajustarea unor opțiuni din „Opțiuni pentru dezvoltatori”. Citește ajutorul pentru detalii despre cum să faci acest lucru.
+\n
+\nPoate fi necesar să repornești Shizuku pentru ca operațiunea să intre în vigoare.</string>
+    <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">Permisiunea adb este limitată</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Este foarte posibil ca producătorul dispozitivului să limiteze permisiunea adb.<p>Este posibil să existe o soluție pentru acest sistem în <b><a href="%1$s">acest document</a></b>.]]></string>
@@ -156,6 +150,7 @@
         fișierul de configurare %3$s al aplicației terminale.</string>
     <string name="terminal_tutorial_3">Deschideți un shell cu următoarea comandă:</string>
     <string name="rish_description"><![CDATA[Cu %1$s, puteți rula comenzi shell în orice aplicație terminal.<p>Atingeți pentru a afla mai multe despre cum să o utilizați.]]></string>
+    <!-- Stealth -->
     <!-- Settings -->
     <string name="settings_title">Setări</string>
     <string name="settings_behavior">Comportament</string>
@@ -179,10 +174,7 @@
     <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Wi-Fi este necesar. Shizuku va continua să ruleze și va aștepta o conexiune Wi-Fi înainte de a reporni în fundal.</b>]]></string>
     <string name="settings_tcp_port">Port TCP</string>
     <string name="settings_tcp_port_default">Implicit (5555)</string>
-    <string name="settings_tcp_port_hint">Lăsați necompletat pentru a utiliza valoarea implicită
-        (5555)</string>
-    <string name="settings_tcp_learn_more">Află mai multe despre utilizarea aplicațiilor de
-        automatizare pentru a controla Shizuku</string>
+    <string name="settings_tcp_port_hint">Lăsați necompletat pentru a utiliza valoarea implicită (5555)</string>
     <string name="settings_language">Limba</string>
     <string name="settings_translation_contributors">Colaboratori de traduceri</string>
     <string name="settings_translation">Participă la traducere</string>
@@ -218,11 +210,10 @@
     <string name="snackbar_battery_optimization_settings">Dezactivați optimizarea bateriei pentru a
         utiliza această funcție.</string>
     <string name="snackbar_action_fix">Reparare</string>
+    <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">Nu a fost găsită nicio aplicație de e-mail</string>
     <string name="toast_shizuku_already_starting">Shizuku începe deja în fundal</string>
-    <string name="toast_accessibility_tv_only">Acest serviciu este suportat doar pe dispozitive TV.</string>
-    <string name="toast_pairing_timeout">Serviciul de pereche Shizuku expirat.</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Temă</string>
     <string name="dark_theme_off">Întotdeauna lumină</string>
@@ -231,9 +222,7 @@
     <string name="action_about">Despre</string>
     <string name="about_dialog_button_close">Aproape</string>
     <string name="about_view_source_code"><![CDATA[Vizualizează codul sursă la %s]]></string>
-    <!-- Start -->
-    <string name="action_start">Începe Shizuku</string>
-    <!-- Stop -->
+    <!-- Start/Stop -->
     <string name="action_stop">Oprire Shizuku</string>
     <string name="dialog_stop_message">Serviciul Shizuku va fi oprit.</string>
     <!-- Notification -->

@@ -108,23 +108,15 @@
         را اعلام کرده‌اند، اینجا نمایش داده می‌شوند.</string>
     <!-- Home - Automation -->
     <string name="home_automation_title">کنترل شیزوکو با برنامه‌های اتوماسیون</string>
-    <string name="home_automation_description">برنامه‌هایی مانند Tasker و MacroDroid می‌توانند برای
-        شروع/توقف خودکار Shizuku، اینتنت ارسال کنند.</string>
     <string name="home_automation_button_view_intents">مشاهده اهداف</string>
-    <string name="home_automation_dialog_label_action">اکشن</string>
-    <string name="home_automation_dialog_label_package">بسته</string>
-    <string name="home_automation_dialog_label_class">کلاس</string>
-    <string name="home_automation_dialog_label_target">هدف</string>
+    <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
     <string name="home_learn_more_title">راهنمای توسعه‌دهنده</string>
     <string name="home_learn_more_description">یاد بگیرید که چگونه با Shizuku توسعه دهید</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">شما باید یک قدم اضافی بردارید</string>
-    <string name="home_adb_is_limited_description">سازنده دستگاه شما مجوزهای adb را محدود کرده است و
-        برنامه هایی که از Shizuku استفاده می کنند به درستی کار نمی کنند.\n\nمعمولاً با تنظیم برخی از
-        گزینه‌ها در \"گزینه‌های توسعه دهنده\" می‌توان این محدودیت را برطرف کرد. لطفاً راهنما را برای
-        جزئیات نحوه انجام این کار بخوانید.\n\nشاید لازم باشد Shizuku را مجدداً راه اندازی کنید تا
-        عملیات اجرایی شود.</string>
+    <string name="home_adb_is_limited_description">سازنده دستگاه شما مجوزهای adb را محدود کرده است و برنامه هایی که از Shizuku استفاده می کنند به درستی کار نمی کنند.\n\nمعمولاً با تنظیم برخی از گزینه‌ها در \"گزینه‌های توسعه دهنده\" می‌توان این محدودیت را برطرف کرد. لطفاً راهنما را برای جزئیات نحوه انجام این کار بخوانید.\n\nشاید لازم باشد Shizuku را مجدداً راه اندازی کنید تا عملیات اجرایی شود.</string>
+    <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">مجوز adb محدود است</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[این احتمال وجود دارد که سازنده دستگاه شما مجوز adb را محدود کند.<p>ممکن است راه حلی برای دستگاه شما در <b><a href=\"%1$s\">این سند</a></b> وجود داشته باشد.]]></string>
@@ -151,6 +143,7 @@
         %3$s برنامه ترمینال خود ایجاد کنید.</string>
     <string name="terminal_tutorial_3">با دستور زیر یک پوسته باز کنید:</string>
     <string name="rish_description"><![CDATA[با %1$sمی‌توانید دستورات shell را در هر برنامه ترمینالی اجرا کنید.<p>برای کسب اطلاعات بیشتر در مورد نحوه استفاده از آن، ضربه بزنید.]]></string>
+    <!-- Stealth -->
     <!-- Settings -->
     <string name="settings_title">تنظیمات</string>
     <string name="settings_behavior">رفتار</string>
@@ -176,8 +169,6 @@
     <string name="settings_tcp_port">پورت TCP</string>
     <string name="settings_tcp_port_default">پیش‌فرض (۵۵۵۵)</string>
     <string name="settings_tcp_port_hint">برای استفاده از مقدار پیش‌فرض (۵۵۵۵) خالی بگذارید.</string>
-    <string name="settings_tcp_learn_more">درباره استفاده از برنامه‌های اتوماسیون برای کنترل شیزوکو
-        بیشتر بدانید</string>
     <string name="settings_language">زبان</string>
     <string name="settings_translation_contributors">مشارکت کنندگان ترجمه</string>
     <string name="settings_translation">در ترجمه شرکت کنید</string>
@@ -213,12 +204,10 @@
     <string name="snackbar_battery_optimization_settings">لطفاً برای استفاده از این ویژگی،
         بهینه‌سازی باتری را غیرفعال کنید.</string>
     <string name="snackbar_action_fix">رفع</string>
+    <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">هیچ برنامه ایمیلی یافت نشد</string>
     <string name="toast_shizuku_already_starting">شیزوکو از قبل در پس‌زمینه شروع به کار کرده است</string>
-    <string name="toast_accessibility_tv_only">این سرویس فقط روی دستگاه های تلویزیونی پشتیبانی می
-        شود.</string>
-    <string name="toast_pairing_timeout">سرویس جفت سازی شیزوکو تمام شد.</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">تم</string>
     <string name="dark_theme_off">همیشه روشن</string>
@@ -227,9 +216,7 @@
     <string name="action_about">درباره</string>
     <string name="about_dialog_button_close">بستن</string>
     <string name="about_view_source_code"><![CDATA[کد منبع را در %s مشاهده کنید]]></string>
-    <!-- Start -->
-    <string name="action_start">Shizuku را شروع کنید</string>
-    <!-- Stop -->
+    <!-- Start/Stop -->
     <string name="action_stop">توقف Shizuku</string>
     <string name="dialog_stop_message">خدمات Shizuku متوقف خواهد شد.</string>
     <!-- Notification -->

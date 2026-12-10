@@ -117,25 +117,19 @@
         permiso Shizuku se mostrarán aquí.</string>
     <!-- Home - Automation -->
     <string name="home_automation_title">Controla Shizuku con aplicaciones de automatización</string>
-    <string name="home_automation_description">Aplicaciones como Tasker y MacroDroid pueden enviar
-        intenciones para iniciar/detener Shizuku automáticamente.</string>
     <string name="home_automation_button_view_intents">Ver intenciones</string>
-    <string name="home_automation_dialog_label_action">Acción</string>
-    <string name="home_automation_dialog_label_package">Paquete</string>
-    <string name="home_automation_dialog_label_class">Clase</string>
-    <string name="home_automation_dialog_label_target">Objetivo</string>
+    <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
     <string name="home_learn_more_title">Guía para desarrolladores</string>
     <string name="home_learn_more_description">Aprende a desarrollar con Shizuku</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">Necesitas dar un paso más</string>
-    <string name="home_adb_is_limited_description">El fabricante de su dispositivo ha restringido
-        los permisos ADB y las aplicaciones que usan Shizuku no funcionarán correctamente.
-        \n
-        \nUsualmente, estas limitaciones pueden deshacerse con algunos ajustes en \"Opciones para
-        desarrolladores\". Por favor lea la ayuda para mas detalles sobre como hacerlo.
-        \n
-        \nTal vez necesite reiniciar Shizuku para que la operación surta efecto.</string>
+    <string name="home_adb_is_limited_description">El fabricante de su dispositivo ha restringido los permisos ADB y las aplicaciones que usan Shizuku no funcionarán correctamente.
+\n
+\nUsualmente, estas limitaciones pueden deshacerse con algunos ajustes en \"Opciones para desarrolladores\". Por favor lea la ayuda para mas detalles sobre como hacerlo.
+\n
+\nTal vez necesite reiniciar Shizuku para que la operación surta efecto.</string>
+    <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">El permiso de ADB es limitado</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Es muy posible que el fabricante de su dispositivo haya limitado el permiso de ADB.<p>Puede que encuentre una solución para su sistema en <b><a href="%1$s">este documento</a></b>.]]></string>
@@ -162,6 +156,7 @@
         alias para %2$s en el archivo de configuración %3$s de su aplicación de terminal.</string>
     <string name="terminal_tutorial_3">Abra un shell con el siguiente comando:</string>
     <string name="rish_description"><![CDATA[Con %1$s, puedes ejecutar comandos de shell en cualquier aplicación de terminal.<p>Toca para obtener más información sobre cómo usarlo.]]></string>
+    <!-- Stealth -->
     <!-- Settings -->
     <string name="settings_title">Configuración</string>
     <string name="settings_behavior">Comportamiento</string>
@@ -186,8 +181,6 @@
     <string name="settings_tcp_port">Puerto TCP</string>
     <string name="settings_tcp_port_default">Predeterminado (5555)</string>
     <string name="settings_tcp_port_hint">Déjelo en blanco para usar el valor predeterminado (5555)</string>
-    <string name="settings_tcp_learn_more">Obtenga más información sobre el uso de aplicaciones de
-        automatización para controlar Shizuku</string>
     <string name="settings_language">Idioma</string>
     <string name="settings_translation_contributors">Colaboradores de la traducción</string>
     <string name="settings_translation">Participar en la traducción</string>
@@ -223,12 +216,10 @@
     <string name="snackbar_battery_optimization_settings">Deshabilite la optimización de la batería
         para utilizar esta función.</string>
     <string name="snackbar_action_fix">Arreglar</string>
+    <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">No se encontró ninguna aplicación de correo electrónico</string>
     <string name="toast_shizuku_already_starting">Shizuku ya está empezando en segundo plano.</string>
-    <string name="toast_accessibility_tv_only">Este servicio solo es compatible con dispositivos de
-        televisión.</string>
-    <string name="toast_pairing_timeout">El servicio de emparejamiento de Shizuku se agotó.</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Tema</string>
     <string name="dark_theme_off">Siempre ligero</string>
@@ -237,9 +228,7 @@
     <string name="action_about">Acerca de</string>
     <string name="about_dialog_button_close">Cerca</string>
     <string name="about_view_source_code"><![CDATA[Ver código fuente en %s]]></string>
-    <!-- Start -->
-    <string name="action_start">Iniciar Shizuku</string>
-    <!-- Stop -->
+    <!-- Start/Stop -->
     <string name="action_stop">Detener Shizuku</string>
     <string name="dialog_stop_message">El servicio Shizuku se detendrá.</string>
     <!-- Notification -->

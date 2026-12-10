@@ -114,23 +114,15 @@
         prijavile dovoljenje Shizuku.</string>
     <!-- Home - Automation -->
     <string name="home_automation_title">Upravljajte Shizuku z aplikacijami za avtomatizacijo</string>
-    <string name="home_automation_description">Aplikacije, kot sta Tasker in MacroDroid, lahko
-        pošiljajo namere za samodejni zagon/ustavitev aplikacije Shizuku.</string>
     <string name="home_automation_button_view_intents">Ogled namenov</string>
-    <string name="home_automation_dialog_label_action">Dejanje</string>
-    <string name="home_automation_dialog_label_package">Paket</string>
-    <string name="home_automation_dialog_label_class">Razred</string>
-    <string name="home_automation_dialog_label_target">Cilj</string>
+    <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
     <string name="home_learn_more_title">Vodnik za razvijalce</string>
     <string name="home_learn_more_description">Naučite se razvijati s Shizukujem</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">Morate narediti dodaten korak</string>
-    <string name="home_adb_is_limited_description">Proizvajalec vaše naprave je omejil dovoljenja
-        adb in aplikacije, ki uporabljajo Shizuku, ne bodo delovale pravilno.\n\nObičajno je to
-        omejitev mogoče odpraviti s prilagoditvijo nekaterih možnosti v »Možnostih za razvijalce«.
-        Za podrobnosti o tem preberite pomoč.\n\nMorda boste morali znova zagnati Shizuku, da bo
-        operacija začela veljati.</string>
+    <string name="home_adb_is_limited_description">Proizvajalec vaše naprave je omejil dovoljenja adb in aplikacije, ki uporabljajo Shizuku, ne bodo delovale pravilno.\n\nObičajno je to omejitev mogoče odpraviti s prilagoditvijo nekaterih možnosti v »Možnostih za razvijalce«. Za podrobnosti o tem preberite pomoč.\n\nMorda boste morali znova zagnati Shizuku, da bo operacija začela veljati.</string>
+    <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">Dovoljenje adb je omejeno</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Zelo možno je, da proizvajalec vaše naprave omejuje dovoljenja adb.<p>Rešitev za vaš sistem je morda v <b><a href=\"%1$s\">tem dokumentu</a></b>.]]></string>
@@ -156,6 +148,7 @@
         aplikacije ustvarite vzdevek za %2$s .</string>
     <string name="terminal_tutorial_3">Odprite lupino z naslednjim ukazom:</string>
     <string name="rish_description"><![CDATA[Z %1$slahko zaženete ukaze lupine v kateri koli terminalski aplikaciji.<p>Dotaknite se, če želite izvedeti več o uporabi.]]></string>
+    <!-- Stealth -->
     <!-- Settings -->
     <string name="settings_title">Nastavitve</string>
     <string name="settings_behavior">Vedenje</string>
@@ -180,8 +173,6 @@
     <string name="settings_tcp_port">TCP priključek</string>
     <string name="settings_tcp_port_default">Privzeto (5555)</string>
     <string name="settings_tcp_port_hint">Pustite prazno za privzeto (5555)</string>
-    <string name="settings_tcp_learn_more">Izvedite več o uporabi avtomatizacijskih aplikacij za
-        upravljanje Shizuku</string>
     <string name="settings_language">Jezik</string>
     <string name="settings_translation_contributors">Sodelavci prevodov</string>
     <string name="settings_translation">Sodelujte pri prevajanju</string>
@@ -217,12 +208,10 @@
     <string name="snackbar_battery_optimization_settings">Prosimo, da onemogočite optimizacijo
         baterije za uporabo te funkcije.</string>
     <string name="snackbar_action_fix">Popraviti</string>
+    <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">Ni najdene aplikacije za e-pošto</string>
     <string name="toast_shizuku_already_starting">Shizuku že začne v ozadju</string>
-    <string name="toast_accessibility_tv_only">Ta storitev je podprta samo na televizijskih
-        napravah.</string>
-    <string name="toast_pairing_timeout">Storitev za parjenje Shizuku je potekla.</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Tema</string>
     <string name="dark_theme_off">Vedno svetloba</string>
@@ -231,9 +220,7 @@
     <string name="action_about">O</string>
     <string name="about_dialog_button_close">Blizu</string>
     <string name="about_view_source_code"><![CDATA[Poglej izvorno kodo na %s]]></string>
-    <!-- Start -->
-    <string name="action_start">Zaženi Shizuku</string>
-    <!-- Stop -->
+    <!-- Start/Stop -->
     <string name="action_stop">Ustavi Shizuku</string>
     <string name="dialog_stop_message">Storitev Shizuku bo bila ustavljena.</string>
     <!-- Notification -->

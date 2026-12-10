@@ -116,26 +116,19 @@
         pahintulot ng Shizuku.</string>
     <!-- Home - Automation -->
     <string name="home_automation_title">Kontrolin ang Shizuku gamit ang mga automation app</string>
-    <string name="home_automation_description">Ang mga app tulad ng Tasker at MacroDroid ay maaaring
-        magpadala ng mga layunin upang awtomatikong simulan/ihinto ang Shizuku.</string>
     <string name="home_automation_button_view_intents">Tingnan ang mga layunin</string>
-    <string name="home_automation_dialog_label_action">Aksyon</string>
-    <string name="home_automation_dialog_label_package">Package</string>
-    <string name="home_automation_dialog_label_class">Klase</string>
-    <string name="home_automation_dialog_label_target">Target</string>
+    <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
     <string name="home_learn_more_title">Gabay ng developer</string>
     <string name="home_learn_more_description">Matuto kung paano mag-develop gamit ang Shizuku</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">May mga karagdagang hakbang kang dapat gawin</string>
-    <string name="home_adb_is_limited_description">Pinaghigpitan ng gumawa ng device mo ang
-        kakayahan ng adb, kaya hindi gagana nang maayos ang mga app na gumagamit ng Shizuku.
-        \n
-        \nKadalasan, pwedeng matanggal ang mga paghihigpit na ito sa pamamagitan ng ilang mga
-        pagbabago sa \"Mga opsyon ng developer\". Mangyaring sumangguni sa gabay para sa higit pang
-        detalye kung paano ito gagawin.
-        \n
-        \nMaaaring kailanganin mong isara at buksan ulit ang Shizuku para umepekto ang opersayon.</string>
+    <string name="home_adb_is_limited_description">Pinaghigpitan ng gumawa ng device mo ang kakayahan ng adb, kaya hindi gagana nang maayos ang mga app na gumagamit ng Shizuku.
+\n
+\nKadalasan, pwedeng matanggal ang mga paghihigpit na ito sa pamamagitan ng ilang mga pagbabago sa \"Mga opsyon ng developer\". Mangyaring sumangguni sa gabay para sa higit pang detalye kung paano ito gagawin.
+\n
+\nMaaaring kailanganin mong isara at buksan ulit ang Shizuku para umepekto ang opersayon.</string>
+    <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">Limitado ang pahintulot ng adb</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Posibleng nilimitahan ng gumawa ng device mo ang kakayahan ng adb.<p>Maaaring may solusyon para sa sistema mo sa <b><a href="%1$s">dokumentong ito</a></b>.]]></string>
@@ -162,6 +155,7 @@
         alias para sa %2$s sa iyong terminal app na %3$s configuration file.</string>
     <string name="terminal_tutorial_3">Magbukas ng shell gamit ang sumusunod na command:</string>
     <string name="rish_description"><![CDATA[Sa %1$s, maaari kang magpatakbo ng mga shell command sa anumang terminal app.<p>I-tap para matuto pa tungkol sa kung paano ito gamitin.]]></string>
+    <!-- Stealth -->
     <!-- Settings -->
     <string name="settings_title">Mga Setting</string>
     <string name="settings_behavior">Pag-uugali</string>
@@ -187,8 +181,6 @@
     <string name="settings_tcp_port">TCP port</string>
     <string name="settings_tcp_port_default">Default (5555)</string>
     <string name="settings_tcp_port_hint">Mag-iwan ng blangko upang magamit ang default (5555)</string>
-    <string name="settings_tcp_learn_more">Matuto nang higit pa tungkol sa paggamit ng mga
-        automation app upang makontrol ang Shizuku</string>
     <string name="settings_language">Wika</string>
     <string name="settings_translation_contributors">Mga nag-ambag sa pagsasalin</string>
     <string name="settings_translation">Sumali sa pagsasalin</string>
@@ -225,12 +217,10 @@
     <string name="snackbar_battery_optimization_settings">Mangyaring huwag paganahin ang
         pag-optimize ng baterya upang magamit ang tampok na ito.</string>
     <string name="snackbar_action_fix">Ayusin</string>
+    <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">Walang natagpuang email app</string>
     <string name="toast_shizuku_already_starting">Nagsisimula na si Shizuku sa background</string>
-    <string name="toast_accessibility_tv_only">Ang serbisyong ito ay sinusuportahan lamang sa mga TV
-        device.</string>
-    <string name="toast_pairing_timeout">Nag-time out ang serbisyo ng pagpapares ng Shizuku.</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Tema</string>
     <string name="dark_theme_off">Laging magaan</string>
@@ -239,9 +229,7 @@
     <string name="action_about">Tungkol</string>
     <string name="about_dialog_button_close">Isara</string>
     <string name="about_view_source_code"><![CDATA[Tingnan ang source code sa %s]]></string>
-    <!-- Start -->
-    <string name="action_start">Simulan ang Shizuku</string>
-    <!-- Stop -->
+    <!-- Start/Stop -->
     <string name="action_stop">Ihinto ang Shizuku</string>
     <string name="dialog_stop_message">Ihihinto ang serbisyo ng Shizuku.</string>
     <!-- Notification -->

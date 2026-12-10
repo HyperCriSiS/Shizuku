@@ -118,27 +118,19 @@
         deklariert haben, werden hier angezeigt.</string>
     <!-- Home - Automation -->
     <string name="home_automation_title">Steuern Sie Shizuku mit Automatisierungs-Apps</string>
-    <string name="home_automation_description">Apps wie Tasker und MacroDroid können Intents senden,
-        um Shizuku automatisch zu starten/stoppen.</string>
     <string name="home_automation_button_view_intents">Absichten anzeigen</string>
-    <string name="home_automation_dialog_label_action">Aktion</string>
-    <string name="home_automation_dialog_label_package">Paket</string>
-    <string name="home_automation_dialog_label_class">Klasse</string>
-    <string name="home_automation_dialog_label_target">Ziel</string>
+    <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
     <string name="home_learn_more_title">Entwicklerhandbuch</string>
     <string name="home_learn_more_description">Lernen Sie, wie Apps mit Shizuku entwickelt werden</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">Sie müssen einen zusätzlichen Schritt durchführen</string>
-    <string name="home_adb_is_limited_description">Ihr Gerätehersteller hat ADB-Berechtigungen
-        eingeschränkt. Dadurch werden Apps, die Shizuku verwenden, nicht ordnungsgemäß
-        funktionieren.
-        \n
-        \nMeist kann diese Einschränkung aufgehoben werden, wenn bestimmte Einstellungen in den
-        \"Entwicklereinstellungen\" angepasst werden. Bitte lesen Sie die Hilfeseite, um mehr
-        darüber zu erfahren.
-        \n
-        \nEventuell müssen Sie Shizuku neustarten, damit die Änderungen angewandt werden.</string>
+    <string name="home_adb_is_limited_description">Ihr Gerätehersteller hat ADB-Berechtigungen eingeschränkt. Dadurch werden Apps, die Shizuku verwenden, nicht ordnungsgemäß funktionieren.
+\n
+\nMeist kann diese Einschränkung aufgehoben werden, wenn bestimmte Einstellungen in den \"Entwicklereinstellungen\" angepasst werden. Bitte lesen Sie die Hilfeseite, um mehr darüber zu erfahren.
+\n
+\nEventuell müssen Sie Shizuku neustarten, damit die Änderungen angewandt werden.</string>
+    <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">ADB-Berechtigungen sind begrenzt</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Es ist sehr wahrscheinlich, dass Ihr Gerätehersteller die Berechtigung von adb einschränkt. <p>Vielleicht finden Sie in <b><a href="%1$s">diesem Dokument</a></b> eine Lösung für Ihr System.]]></string>
@@ -165,6 +157,7 @@
         einen Alias für %2$s in der %3$s Konfigurationsdatei Ihrer Terminalanwendung erstellen.</string>
     <string name="terminal_tutorial_3">Öffnen Sie eine Shell mit folgendem Befehl:</string>
     <string name="rish_description"><![CDATA[Mit %1$skönnen Sie Shell-Befehle in jeder Terminal-Anwendung ausführen.<p>Tippen Sie hier, um mehr über die Verwendung zu erfahren.]]></string>
+    <!-- Stealth -->
     <!-- Settings -->
     <string name="settings_title">Einstellungen</string>
     <string name="settings_behavior">Benehmen</string>
@@ -189,10 +182,7 @@
     <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>WLAN erforderlich. Shizuku läuft weiter und wartet auf eine WLAN-Verbindung, bevor es im Hintergrund neu gestartet wird.</b>]]></string>
     <string name="settings_tcp_port">TCP-Port</string>
     <string name="settings_tcp_port_default">Standard (5555)</string>
-    <string name="settings_tcp_port_hint">Lassen Sie die Standardeinstellung (5555) leer, um sie zu
-        verwenden</string>
-    <string name="settings_tcp_learn_more">Erfahren Sie mehr über die Nutzung von
-        Automatisierungs-Apps zur Steuerung von Shizuku</string>
+    <string name="settings_tcp_port_hint">Lassen Sie die Standardeinstellung (5555) leer, um sie zu verwenden</string>
     <string name="settings_language">Sprache</string>
     <string name="settings_translation_contributors">Zur Übersetzung beigetragen</string>
     <string name="settings_translation">An der Übersetzung mitarbeiten</string>
@@ -230,12 +220,10 @@
     <string name="snackbar_battery_optimization_settings">Bitte deaktivieren Sie die
         Batterieoptimierung, um diese Funktion zu nutzen.</string>
     <string name="snackbar_action_fix">Lösung</string>
+    <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">Keine E-Mail-App gefunden</string>
     <string name="toast_shizuku_already_starting">Shizuku beginnt bereits im Hintergrund</string>
-    <string name="toast_accessibility_tv_only">Dieser Dienst wird nur auf Fernsehgeräten
-        unterstützt.</string>
-    <string name="toast_pairing_timeout">Der Shizuku-Pairing-Service ist abgelaufen.</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Thema</string>
     <string name="dark_theme_off">Immer leicht</string>
@@ -244,9 +232,7 @@
     <string name="action_about">Über</string>
     <string name="about_dialog_button_close">Schließen</string>
     <string name="about_view_source_code"><![CDATA[Quelltext auf %s anzeigen]]></string>
-    <!-- Start -->
-    <string name="action_start">Starten Sie Shizuku</string>
-    <!-- Stop -->
+    <!-- Start/Stop -->
     <string name="action_stop">Shizuku anhalten</string>
     <string name="dialog_stop_message">Shizuku-Dienst wird angehalten.</string>
     <!-- Notification -->

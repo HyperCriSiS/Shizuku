@@ -108,24 +108,19 @@
         hiển thị ở đây.</string>
     <!-- Home - Automation -->
     <string name="home_automation_title">Kiểm soát Shizuku bằng ứng dụng tự động hóa</string>
-    <string name="home_automation_description">Các ứng dụng như Tasker và MacroDroid có thể gửi ý
-        định để tự động khởi động/dừng Shizuku.</string>
+    <string name="home_automation_description">Các ứng dụng như Tasker và MacroDroid có thể tự động gửi ý định để bắt đầu / dừng Shizuku.</string>
+    <string name="home_automation_description_device_restriction">Để sử dụng ý định bắt đầu trên thiết bị của bạn, trước tiên bạn cần bật ADB qua TCP bằng cách chạy %1$s từ PC.</string>
     <string name="home_automation_button_view_intents">Xem ý định</string>
-    <string name="home_automation_dialog_label_action">Hoạt động</string>
-    <string name="home_automation_dialog_label_package">Bưu kiện</string>
-    <string name="home_automation_dialog_label_class">Lớp học</string>
-    <string name="home_automation_dialog_label_target">Mục tiêu</string>
+    <string name="home_automation_bottom_sheet_intents">Ý định</string>
+    <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
     <string name="home_learn_more_title">Hướng dẫn dành cho nhà phát triển</string>
     <string name="home_learn_more_description">Tìm hiểu cách phát triển với Shizuku hoặc tải ứng
         dụng bằng Shizuku</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">Bạn cần phải thực hiện thêm một bước</string>
-    <string name="home_adb_is_limited_description">Nhà sản xuất thiết bị của bạn đã hạn chế quyền
-        adb và các ứng dụng sử dụng Shizuku sẽ không hoạt động bình thường.\n\nThông thường, hạn chế
-        này có thể được gỡ bỏ bằng cách điều chỉnh một số tùy chọn trong \"Tùy chọn nhà phát
-        triển\". Vui lòng đọc phần trợ giúp để biết chi tiết về cách thực hiện việc này.\n\nBạn có
-        thể cần khởi động lại Shizuku để thao tác có hiệu lực.</string>
+    <string name="home_adb_is_limited_description">Nhà sản xuất thiết bị của bạn đã hạn chế quyền adb và các ứng dụng sử dụng Shizuku sẽ không hoạt động bình thường.\n\nThông thường, hạn chế này có thể được gỡ bỏ bằng cách điều chỉnh một số tùy chọn trong \"Tùy chọn nhà phát triển\". Vui lòng đọc phần trợ giúp để biết chi tiết về cách thực hiện việc này.\n\nBạn có thể cần khởi động lại Shizuku để thao tác có hiệu lực.</string>
+    <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">Quyền của adb bị hạn chế</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Rất có thể nhà sản xuất thiết bị của bạn giới hạn quyền của adb.<p>Có thể có giải pháp cho hệ thống của bạn trong <b><a href="%1$s">tài liệu này</a></b>.]]></string>
@@ -151,6 +146,7 @@
         dụng đầu cuối.</string>
     <string name="terminal_tutorial_3">Mở shell bằng lệnh sau:</string>
     <string name="rish_description"><![CDATA[Với %1$s, bạn có thể chạy lệnh shell trong bất kỳ ứng dụng đầu cuối nào.<p>Nhấn để tìm hiểu thêm về cách sử dụng.]]></string>
+    <!-- Stealth -->
     <!-- Settings -->
     <string name="settings_title">Cài đặt</string>
     <string name="settings_behavior">Hành vi</string>
@@ -174,8 +170,6 @@
     <string name="settings_tcp_port">Cổng TCP</string>
     <string name="settings_tcp_port_default">Mặc định (5555)</string>
     <string name="settings_tcp_port_hint">Để trống để sử dụng mặc định (5555)</string>
-    <string name="settings_tcp_learn_more">Tìm hiểu thêm về cách sử dụng ứng dụng tự động hóa để
-        kiểm soát Shizuku</string>
     <string name="settings_language">Ngôn ngữ</string>
     <string name="settings_translation_contributors">Người đóng góp bản dịch</string>
     <string name="settings_translation">Tham gia phiên dịch</string>
@@ -210,11 +204,10 @@
     <string name="snackbar_battery_optimization_settings">Vui lòng tắt tính năng tối ưu hóa pin để
         sử dụng tính năng này.</string>
     <string name="snackbar_action_fix">Sửa chữa</string>
+    <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">Không tìm thấy ứng dụng email</string>
     <string name="toast_shizuku_already_starting">Shizuku đã bắt đầu ở phía sau</string>
-    <string name="toast_accessibility_tv_only">Dịch vụ này chỉ được hỗ trợ trên các thiết bị TV.</string>
-    <string name="toast_pairing_timeout">Dịch vụ ghép nối Shizuku đã hết thời gian chờ.</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Đề tài</string>
     <string name="dark_theme_off">Luôn nhẹ nhàng</string>
@@ -223,9 +216,7 @@
     <string name="action_about">Giới thiệu</string>
     <string name="about_dialog_button_close">Đóng</string>
     <string name="about_view_source_code"><![CDATA[Xem mã nguồn tại %s]]></string>
-    <!-- Start -->
-    <string name="action_start">Bắt đầu Shizuku</string>
-    <!-- Stop -->
+    <!-- Start/Stop -->
     <string name="action_stop">Dừng Shizuku</string>
     <string name="dialog_stop_message">Dịch vụ Shizuku sẽ ngừng hoạt động.</string>
     <!-- Notification -->

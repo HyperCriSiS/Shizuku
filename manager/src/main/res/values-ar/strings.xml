@@ -109,25 +109,19 @@
     <string name="home_app_management_empty">ستظهر هنا التطبيقات التي طلبت أو أعلنت عن إذن Shizuku.</string>
     <!-- Home - Automation -->
     <string name="home_automation_title">التحكم في شيزوكو باستخدام تطبيقات الأتمتة</string>
-    <string name="home_automation_description">يمكن للتطبيقات مثل Tasker وMacroDroid إرسال نوايا
-        لبدء/إيقاف Shizuku تلقائيًا.</string>
     <string name="home_automation_button_view_intents">عرض النوايا</string>
-    <string name="home_automation_dialog_label_action">فعل</string>
-    <string name="home_automation_dialog_label_package">طَرد</string>
-    <string name="home_automation_dialog_label_class">فصل</string>
-    <string name="home_automation_dialog_label_target">هدف</string>
+    <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
     <string name="home_learn_more_title">دليل المطور</string>
     <string name="home_learn_more_description">تعلم كيف تطور مع Shizuku</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">أنت بحاجة إلى اتخاذ خطوة إضافية</string>
-    <string name="home_adb_is_limited_description">قامت الشركة المصنعة لجهازك بتقييد أذونات adb ولن
-        تعمل التطبيقات التي تستخدم Shizuku بشكل صحيح.
-        \n
-        \nعادة ، يمكن رفع هذا القيد عن طريق تعديل بعض الخيارات في \"خيارات المطور\". يرجى قراءة
-        التعليمات للحصول على تفاصيل حول كيفية القيام بذلك.
-        \n
-        \nقد تحتاج إلى إعادة تشغيل Shizuku حتى تدخل العملية حيز التنفيذ.</string>
+    <string name="home_adb_is_limited_description">قامت الشركة المصنعة لجهازك بتقييد أذونات adb ولن تعمل التطبيقات التي تستخدم Shizuku بشكل صحيح.
+\n
+\nعادة ، يمكن رفع هذا القيد عن طريق تعديل بعض الخيارات في \"خيارات المطور\". يرجى قراءة التعليمات للحصول على تفاصيل حول كيفية القيام بذلك.
+\n
+\nقد تحتاج إلى إعادة تشغيل Shizuku حتى تدخل العملية حيز التنفيذ.</string>
+    <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">إذن الADB محدود</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[من المحتمل جدًا أن تحدد الشركة المصنعة للجهاز إذن adb. <p> قد يكون هناك حل لنظامك في <b><a href="%1$s">هذا المستند</a></b>.]]></string>
@@ -152,6 +146,7 @@
         كتابة المسار.\n\nوإلا، يمكنك إنشاء اسم مستعار لـ %2$s في ملف تكوين تطبيقك الطرفي %3$s .</string>
     <string name="terminal_tutorial_3">افتح shell باستخدام الأمر التالي:</string>
     <string name="rish_description"><![CDATA[باستخدام %1$s، يمكنك تشغيل أوامر shell في أي تطبيق طرفي. انقر فوق<p>لمعرفة المزيد حول كيفية استخدامه.]]></string>
+    <!-- Stealth -->
     <!-- Settings -->
     <string name="settings_title">الإعدادات</string>
     <string name="settings_behavior">سلوك</string>
@@ -175,8 +170,6 @@
     <string name="settings_tcp_port">منفذ TCP</string>
     <string name="settings_tcp_port_default">افتراضي (5555)</string>
     <string name="settings_tcp_port_hint">اتركه فارغًا لاستخدام الإعداد الافتراضي (5555)</string>
-    <string name="settings_tcp_learn_more">تعرف على المزيد حول استخدام تطبيقات الأتمتة للتحكم في
-        Shizuku</string>
     <string name="settings_language">اللغة</string>
     <string name="settings_translation_contributors">المساهمون في الترجمة</string>
     <string name="settings_translation">شارك في الترجمة</string>
@@ -211,11 +204,10 @@
     <string name="snackbar_battery_optimization_settings">يرجى تعطيل تحسين البطارية لاستخدام هذه
         الميزة.</string>
     <string name="snackbar_action_fix">يصلح</string>
+    <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">لم يتم العثور على تطبيق البريد الإلكتروني</string>
     <string name="toast_shizuku_already_starting">شيزوكو بدأت بالفعل في الخلفية</string>
-    <string name="toast_accessibility_tv_only">هذه الخدمة مدعومة فقط على أجهزة التلفزيون.</string>
-    <string name="toast_pairing_timeout">انتهت مهلة خدمة إقران شيزوكو.</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">سمة</string>
     <string name="dark_theme_off">دائما خفيف</string>
@@ -224,9 +216,7 @@
     <string name="action_about">حول</string>
     <string name="about_dialog_button_close">يغلق</string>
     <string name="about_view_source_code"><![CDATA[عرض التعليمات البرمجية المصدر في %s]]></string>
-    <!-- Start -->
-    <string name="action_start">ابدأ شيزوكو</string>
-    <!-- Stop -->
+    <!-- Start/Stop -->
     <string name="action_stop">إيقاف Shizuku</string>
     <string name="dialog_stop_message">سيتم إيقاف خدمة Shizuku.</string>
     <!-- Notification -->

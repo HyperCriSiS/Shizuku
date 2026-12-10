@@ -117,25 +117,19 @@
         оголосили дозвіл Shizuku.</string>
     <!-- Home - Automation -->
     <string name="home_automation_title">Керуйте Сідзуку за допомогою програм автоматизації</string>
-    <string name="home_automation_description">Такі програми, як Tasker та MacroDroid, можуть
-        надсилати наміри для автоматичного запуску/зупинки Shizuku.</string>
     <string name="home_automation_button_view_intents">Переглянути наміри</string>
-    <string name="home_automation_dialog_label_action">Дія</string>
-    <string name="home_automation_dialog_label_package">Пакет</string>
-    <string name="home_automation_dialog_label_class">Клас</string>
-    <string name="home_automation_dialog_label_target">Ціль</string>
+    <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
     <string name="home_learn_more_title">Посібник розробника</string>
     <string name="home_learn_more_description">Дізнайтеся, як розробляти з Shizuku</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">Потрібен ще один крок</string>
-    <string name="home_adb_is_limited_description">Виробник вашого пристрою обмежив права ADB,
-        додатки що використовую Shizuku будуть працювати некорректно.
-        \n
-        \nЗазвичай ці обмеження можна зняти змінивши налаштування в параметрах розробника. Будь
-        ласка, прочитайте як це зробити в розділі \"Допомога\".
-        \n
-        \nМожливо потрібно буде перезапустити Shizuku.</string>
+    <string name="home_adb_is_limited_description">Виробник вашого пристрою обмежив права ADB, додатки що використовую Shizuku будуть працювати некорректно.
+\n
+\nЗазвичай ці обмеження можна зняти змінивши налаштування в параметрах розробника. Будь ласка, прочитайте як це зробити в розділі \"Допомога\".
+\n
+\nМожливо потрібно буде перезапустити Shizuku.</string>
+    <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">Дозвіл на adb обмежений</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Можливо, ваш виробник пристрою лімітує дозвіл adb.<p>Можливо, є рішення для вашої системи у <b><a href="%1$s">цьому документі</a></b>.]]></string>
@@ -161,6 +155,7 @@
         псевдонім для %2$s у файлі конфігурації вашої термінальної програми %3$s .</string>
     <string name="terminal_tutorial_3">Відкрийте оболонку за допомогою такої команди:</string>
     <string name="rish_description"><![CDATA[За допомогою %1$sви можете виконувати команди оболонки в будь-якій термінальній програмі.<p>Натисніть, щоб дізнатися більше про те, як ним користуватися.]]></string>
+    <!-- Stealth -->
     <!-- Settings -->
     <string name="settings_title">Налаштування</string>
     <string name="settings_behavior">Поведінка</string>
@@ -185,10 +180,7 @@
     <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Потрібен Wi-Fi. Шідзуку продовжить працювати і чекати на Wi-Fi, перш ніж перезапустити у фоновому режимі.</b>]]></string>
     <string name="settings_tcp_port">TCP-порт</string>
     <string name="settings_tcp_port_default">За замовчуванням (5555)</string>
-    <string name="settings_tcp_port_hint">Залиште порожнім, щоб використовувати значення за
-        замовчуванням (5555)</string>
-    <string name="settings_tcp_learn_more">Дізнайтеся більше про використання програм автоматизації
-        для керування Shizuku</string>
+    <string name="settings_tcp_port_hint">Залиште порожнім, щоб використовувати значення за замовчуванням (5555)</string>
     <string name="settings_language">Мова</string>
     <string name="settings_translation_contributors">Співробітники перекладу</string>
     <string name="settings_translation">Беріть участь у перекладі</string>
@@ -226,12 +218,10 @@
     <string name="snackbar_battery_optimization_settings">Будь ласка, вимкніть оптимізацію батареї,
         щоб використовувати цю функцію.</string>
     <string name="snackbar_action_fix">Виправити</string>
+    <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">Поштового додатка не знайдено</string>
     <string name="toast_shizuku_already_starting">Шизуку вже починається на задньому плані</string>
-    <string name="toast_accessibility_tv_only">Ця послуга підтримується лише на телевізійних
-        пристроях.</string>
-    <string name="toast_pairing_timeout">Сервіс парування Шідзуку закінчився.</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Тема</string>
     <string name="dark_theme_off">Завжди легкий</string>
@@ -240,9 +230,7 @@
     <string name="action_about">Про додаток</string>
     <string name="about_dialog_button_close">Закрити</string>
     <string name="about_view_source_code"><![CDATA[Переглянути вихідний код на %s]]></string>
-    <!-- Start -->
-    <string name="action_start">Почніть Shizuku</string>
-    <!-- Stop -->
+    <!-- Start/Stop -->
     <string name="action_stop">Зупинити Shizuku</string>
     <string name="dialog_stop_message">Сервіс Shizuku буде зупинено.</string>
     <!-- Notification -->

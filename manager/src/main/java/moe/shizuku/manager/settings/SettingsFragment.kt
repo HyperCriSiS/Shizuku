@@ -206,6 +206,10 @@ class SettingsFragment : PreferenceFragmentCompat(), SharedPreferences.OnSharedP
             }
         }
 
+        // Wireless debugging only exists where Shizuku can start over TLS.
+        findPreference<Preference>(ShizukuSettings.Keys.KEY_KEEP_WIRELESS_DEBUGGING)!!.isVisible =
+            EnvironmentUtils.isTlsSupported()
+
         tcpPortPreference.apply {
             isVisible = tcpModePreference.isVisible && tcpModePreference.isChecked
             icon = maybeGetRestartIcon(KEY_TCP_PORT)

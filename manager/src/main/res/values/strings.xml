@@ -172,7 +172,7 @@
     <string name="settings_tcp_port_default">Default (5555)</string>
     <string name="settings_tcp_port_hint">Leave blank to use default (5555)</string>
     <string name="settings_keep_wireless_debugging">Keep wireless debugging on</string>
-    <string name="settings_keep_wireless_debugging_summary">Leave wireless debugging on after Shizuku starts. Other devices on the same network can then reach ADB, so only use this on trusted networks</string>
+    <string name="settings_keep_wireless_debugging_summary">Leave wireless debugging on after Shizuku starts. Previously paired computers on the same network can then connect to ADB, so only use this on trusted networks</string>
     <string name="settings_auto_disable_usb_debugging">Auto-disable USB debugging</string>
     <string name="settings_auto_disable_usb_debugging_summary">Disable USB debugging when stopping Shizuku</string>
     <string name="settings_language">Language</string>

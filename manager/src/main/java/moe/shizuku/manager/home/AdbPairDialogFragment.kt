@@ -45,7 +45,7 @@ class AdbPairDialogFragment : DialogFragment() {
 
     private val localNetworkPermissionLauncher =
         registerForActivityResult(ActivityResultContracts.RequestPermission()) {
-            if (isAdded) viewModel.startDiscovery()
+            if (isAdded) viewModel.startDiscovery(restart = it)
         }
 
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
@@ -190,7 +190,11 @@ class ViewModel(application: Application) : AndroidViewModel(application) {
         _port.postValue(it.second)
     }
 
-    fun startDiscovery() = adbMdns.start()
+    // Restart after a grant: a search begun without the permission may never return results.
+    fun startDiscovery(restart: Boolean = false) {
+        if (restart) adbMdns.stop()
+        adbMdns.start()
+    }
 
     fun run(port: Int, password: String) {
         GlobalScope.launch(Dispatchers.IO) {

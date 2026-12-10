@@ -10,7 +10,9 @@ import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.net.Uri
 import android.os.Build
+import android.os.Handler
 import android.os.IBinder
+import android.os.Looper
 import android.provider.Settings
 import android.util.Log
 import androidx.core.app.NotificationCompat
@@ -20,9 +22,27 @@ import moe.shizuku.manager.ShizukuSettings
 import moe.shizuku.manager.receiver.ShizukuReceiverStarter
 import moe.shizuku.manager.utils.SettingsPage
 import moe.shizuku.manager.utils.ShizukuStateMachine
+import moe.shizuku.manager.worker.AdbStartWorker
 import java.util.concurrent.atomic.AtomicBoolean
 
 class WatchdogService : Service() {
+
+    private val handler = Handler(Looper.getMainLooper())
+
+    // A manager restarted after the server died never sees RUNNING -> CRASHED, so check once on start.
+    // Only recover a server that ran during this boot and was not stopped on purpose.
+    private val startupCheck = Runnable {
+        val state = ShizukuStateMachine.get()
+        val boot = ShizukuStateMachine.currentBoot()
+        if (boot < 0 || ShizukuSettings.getServerExpectedBoot() != boot ||
+            state == ShizukuStateMachine.State.STARTING ||
+            state == ShizukuStateMachine.State.STOPPING ||
+            AdbStartWorker.isPending(applicationContext)
+        ) return@Runnable
+        if (ShizukuStateMachine.update() != ShizukuStateMachine.State.RUNNING) {
+            ShizukuReceiverStarter.start(applicationContext)
+        }
+    }
 
     private val stateListener: (ShizukuStateMachine.State) -> Unit = {
         if (it == ShizukuStateMachine.State.CRASHED) {
@@ -39,6 +59,9 @@ class WatchdogService : Service() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         if (intent?.action == "ACTION_STOP_SERVICE") {
+            // Clear the running flag first so the settings switch reads the new state.
+            isRunning.set(false)
+            ShizukuSettings.setWatchdog(applicationContext, false)
             stopSelf()
             return START_NOT_STICKY
         }
@@ -54,13 +77,15 @@ class WatchdogService : Service() {
                 buildNotification()
             )
         }
+        handler.removeCallbacks(startupCheck)
+        handler.postDelayed(startupCheck, STARTUP_CHECK_DELAY_MS)
         return START_STICKY
     }
 
     override fun onDestroy() {
+        handler.removeCallbacks(startupCheck)
         ShizukuStateMachine.removeListener(stateListener)
         isRunning.set(false)
-        ShizukuSettings.setWatchdog(applicationContext, false)
         super.onDestroy()
     }
 
@@ -143,6 +168,8 @@ class WatchdogService : Service() {
 
     companion object {
         private const val TAG = "ShizukuWatchdog"
+        // Gives the server time to hand its binder to a freshly started manager.
+        private const val STARTUP_CHECK_DELAY_MS = 10_000L
         private const val NOTIFICATION_ID_WATCHDOG = 1001
         private const val NOTIFICATION_ID_CRASH = 1002
         const val CRASH_CHANNEL_ID = "crash_reports"

@@ -17,6 +17,8 @@ import moe.shizuku.manager.databinding.HomeAutomationBinding
 import moe.shizuku.manager.databinding.HomeAutomationBottomSheetBinding
 import moe.shizuku.manager.databinding.HomeItemContainerBinding
 import moe.shizuku.manager.ktx.toHtml
+import moe.shizuku.manager.receiver.ManualStartReceiver
+import moe.shizuku.manager.receiver.ManualStopReceiver
 import moe.shizuku.manager.utils.EnvironmentUtils
 import rikka.core.util.ClipboardUtils
 import rikka.html.text.HtmlCompat
@@ -56,6 +58,8 @@ class AutomationViewHolder(
                 val fields = listOf(
                     Field(actionLayout, actionEditText, action),
                     Field(packageLayout, packageEditText, context.packageName),
+                    // Some devices only deliver the broadcast with an explicit class (#250).
+                    Field(classLayout, classEditText, getIntentClass(buttonGroup.checkedButtonId)),
                     Field(targetLayout, targetEditText, "Broadcast Receiver"),
                     Field(extrasLayout, extrasEditText, authToken)
                 )
@@ -83,6 +87,7 @@ class AutomationViewHolder(
                     if (isChecked) {
                         val action = getIntentAction(buttonId)
                         actionEditText.setText(action)
+                        classEditText.setText(getIntentClass(buttonId))
                     }
                 }
                 extrasLayout.setStartIconOnClickListener {
@@ -116,6 +121,13 @@ class AutomationViewHolder(
             }
         }
     }
+
+    private fun getIntentClass(buttonId: Int): String =
+        when (buttonId) {
+            R.id.buttonStart -> ManualStartReceiver::class.java.name
+            R.id.buttonStop -> ManualStopReceiver::class.java.name
+            else -> ""
+        }
 
     private fun getIntentAction(buttonId: Int): String =
         when (buttonId) {

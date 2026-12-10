@@ -1,0 +1,35 @@
+name: Upstream watch
+
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: ${{ vars.UPSTREAM_WATCH_PAUSED != 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Compare upstream heads with the reviewed ones
+        run: |
+          status=0
+          while read -r repo branch reviewed; do
+            case "$repo" in ''|'#'*) continue ;; esac
+            head=$(git ls-remote "https://github.com/$repo" "refs/heads/$branch" | cut -f1)
+            if [ -z "$head" ]; then
+              echo "::error::$repo $branch: head not found"
+              status=1
+            elif [ "$head" != "$reviewed" ]; then
+              echo "::error::$repo $branch has unreviewed commits: https://github.com/$repo/compare/$reviewed...$head"
+              status=1
+            else
+              echo "$repo $branch: no new commits"
+            fi
+          done < .github/upstream-reviewed
+          exit $status

@@ -10,13 +10,18 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.database.ContentObserver
+import android.net.NetworkCapabilities
+import android.net.NetworkRequest
 import android.net.Uri
 import android.os.Build
+import android.os.SystemClock
 import android.provider.Settings
 import androidx.core.app.NotificationCompat
 import androidx.lifecycle.asFlow
 import androidx.work.*
 import java.io.EOFException
+import java.net.InetSocketAddress
+import java.net.Socket
 import java.util.concurrent.TimeoutException
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
@@ -38,6 +43,7 @@ import moe.shizuku.manager.receiver.ShizukuReceiverStarter.updateNotification
 import moe.shizuku.manager.settings.BugReportDialogActivity
 import moe.shizuku.manager.starter.Starter
 import moe.shizuku.manager.utils.EnvironmentUtils
+import moe.shizuku.manager.utils.SettingsHelper
 import moe.shizuku.manager.utils.ShizukuStateMachine
 
 class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
@@ -50,15 +56,20 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
 
             val cr = applicationContext.contentResolver
 
-            Settings.Global.putInt(cr, Settings.Global.ADB_ENABLED, 1)
-            Settings.Global.putLong(cr, "adb_allowed_connection_time", 0L)
+            // Probe before enabling ADB: a redundant adb_enabled write restarts adbd on some ROMs.
+            val propertyPort = EnvironmentUtils.getAdbTcpPort()
+            val listening = propertyPort > 0 && isListening(propertyPort)
+            if (!listening) SettingsHelper.putGlobal(applicationContext, Settings.Global.ADB_ENABLED, 1)
+            SettingsHelper.putGlobal(applicationContext, "adb_allowed_connection_time", 0)
 
-            val tcpPort = EnvironmentUtils.getAdbTcpPort()
+            // adbd needs a moment after being enabled. A port that stays closed is a stale property
+            // left over from before a reboot.
+            val tcpPort = propertyPort.takeIf { listening || (it > 0 && isListening(it, waitMs = 5_000)) } ?: -1
             if (tcpPort > 0 && !ShizukuSettings.getTcpMode()) {
                 AdbStarter.stopTcp(applicationContext, tcpPort)
             }
 
-            val port = tcpPort.takeIf { !EnvironmentUtils.isWifiRequired() } ?: callbackFlow {
+            val port = tcpPort.takeIf { it > 0 && ShizukuSettings.getTcpMode() } ?: callbackFlow {
                 val adbMdns = AdbMdns(applicationContext, AdbMdns.TLS_CONNECT) { p ->
                     if (p.second > 0) trySend(p.second)
                 }
@@ -95,7 +106,7 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
                                 if (intent.action == Intent.ACTION_USER_PRESENT) {
                                     context.unregisterReceiver(this)
                                     unlockReceiver = null
-                                    Settings.Global.putInt(cr, "adb_wifi_enabled", 1)
+                                    SettingsHelper.putGlobal(context, "adb_wifi_enabled", 1)
                                 }
                             }
                         }
@@ -116,7 +127,9 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
                     }
                 }
 
-                Settings.Global.putInt(cr, "adb_wifi_enabled", 1)
+                if (!SettingsHelper.putGlobal(applicationContext, "adb_wifi_enabled", 1)) {
+                    close(IllegalStateException("Cannot enable wireless debugging"))
+                }
                 cr.registerContentObserver(Settings.Global.getUriFor("adb_wifi_enabled"), false, observer)
                 startDiscoveryWithTimeout()
 
@@ -168,6 +181,20 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
         }
     }
 
+    private suspend fun isListening(port: Int, waitMs: Long = 0): Boolean = withContext(Dispatchers.IO) {
+        fun probe() = runCatching {
+            Socket().use { it.connect(InetSocketAddress("127.0.0.1", port), 1000) }
+        }.isSuccess
+
+        val deadline = SystemClock.elapsedRealtime() + waitMs
+        var open = probe()
+        while (!open && SystemClock.elapsedRealtime() < deadline) {
+            delay(250)
+            open = probe()
+        }
+        open
+    }
+
     private fun showErrorNotification(context: Context, e: Exception) {
         val channel = NotificationChannel(
             CHANNEL_ID,
@@ -204,8 +231,15 @@ class AdbStartWorker(context: Context, params: WorkerParameters) : CoroutineWork
     companion object {
         fun enqueue(context: Context) {
             val cb = Constraints.Builder()
-            if (EnvironmentUtils.isWifiRequired())
-                cb.setRequiredNetworkType(NetworkType.UNMETERED)
+            if (EnvironmentUtils.isWifiRequired()) {
+                // Any Wi-Fi works for wireless debugging, including metered hotspots and networks without internet.
+                val wifi = NetworkRequest.Builder()
+                    .addTransportType(NetworkCapabilities.TRANSPORT_WIFI)
+                    .removeCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
+                    .removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VPN)
+                    .build()
+                cb.setRequiredNetworkRequest(wifi, NetworkType.UNMETERED)
+            }
             val constraints = cb.build()
 
             val request = OneTimeWorkRequestBuilder<AdbStartWorker>()

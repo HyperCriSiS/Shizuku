@@ -88,8 +88,8 @@ class AdbPairingAccessibilityService : AccessibilityService() {
                     return@launch
                 }
 
-                AdbPairingClient(host, port, password, key).runCatching {
-                    start()
+                runCatching {
+                    AdbPairingClient(host, port, password, key).use { it.start() }
                 }.onFailure {
                     when (it) {
                         is ConnectException -> toastMsg = getString(R.string.cannot_connect_port)

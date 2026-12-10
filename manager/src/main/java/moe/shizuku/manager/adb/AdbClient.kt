@@ -43,9 +43,14 @@ class AdbClient(private val host: String, private val port: Int, private val key
     private val outputStream get() = if (useTls) tlsOutputStream else plainOutputStream
 
     fun connect() {
-        val socket = Socket()
+        // Retries reuse this client: start from a clean plain connection.
+        if (::socket.isInitialized) runCatching { socket.close() }
+        useTls = false
+        socket = Socket()
         val address = InetSocketAddress(host, port)
         socket.connect(address, 5000)
+        // Do not hang forever if adbd accepts the connection but never answers the handshake.
+        socket.soTimeout = 10_000
 
         socket.tcpNoDelay = true
         plainInputStream = DataInputStream(socket.getInputStream())
@@ -77,11 +82,15 @@ class AdbClient(private val host: String, private val port: Int, private val key
             message = read()
             if (message.command != A_CNXN) {
                 write(A_AUTH, ADB_AUTH_RSAPUBLICKEY, 0, key.adbPublicKey)
+                // adbd answers only after the user allows the key, so wait without a limit.
+                socket.soTimeout = 0
                 message = read()
             }
         }
 
         if (message.command != A_CNXN) error("not A_CNXN")
+        socket.soTimeout = 0
+        if (useTls) tlsSocket.soTimeout = 0
     }
 
     fun command(cmd: String, listener: ((ByteArray) -> Unit)? = null) {

@@ -240,7 +240,8 @@ public class ShizukuService extends Service<ShizukuUserServiceManager, ShizukuCl
 
         isManager = MANAGER_APPLICATION_ID.equals(requestPackageName);
 
-        if (clientManager.findClient(callingUid, callingPid) == null) {
+        clientRecord = clientManager.findClient(callingUid, callingPid);
+        if (clientRecord == null) {
             synchronized (this) {
                 clientRecord = clientManager.addClient(callingUid, callingPid, application, requestPackageName, apiVersion);
             }
@@ -333,6 +334,9 @@ public class ShizukuService extends Service<ShizukuUserServiceManager, ShizukuCl
         List<String> packages = new ArrayList<>();
         if (records.isEmpty()) {
             LOGGER.w("dispatchPermissionConfirmationResult: no client for uid %d was found", requestUid);
+            // The client may have exited before the user answered (rish times out after 5 s).
+            // Without packages the entry counts as stale and is dropped at the next server start.
+            packages.addAll(PackageManagerApis.getPackagesForUidNoThrow(requestUid));
         } else {
             for (ClientRecord record : records) {
                 packages.add(record.packageName);

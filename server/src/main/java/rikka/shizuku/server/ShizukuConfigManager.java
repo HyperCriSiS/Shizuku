@@ -170,7 +170,13 @@ public class ShizukuConfigManager extends ConfigManager {
                 List<String> packages = new ArrayList<>();
                 packages.add(pi.packageName);
 
-                updateLocked(uid, packages, ConfigManager.MASK_PERMISSION, allowed ? ConfigManager.FLAG_ALLOWED : 0);
+                // Keep a decision already stored in shizuku.json. Newer Android versions do not
+                // report the runtime permission reliably, so it must not reset stored grants.
+                ShizukuConfig.PackageEntry entry = findLocked(uid);
+                int stored = entry == null ? 0 : entry.flags & ConfigManager.MASK_PERMISSION;
+                int values = stored != 0 ? stored : (allowed ? ConfigManager.FLAG_ALLOWED : 0);
+
+                updateLocked(uid, packages, ConfigManager.MASK_PERMISSION, values);
                 changed = true;
             }
         }

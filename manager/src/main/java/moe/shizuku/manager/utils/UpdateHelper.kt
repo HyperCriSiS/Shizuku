@@ -105,7 +105,7 @@ object UpdateHelper {
 
     suspend fun isUpdateAvailable(): Boolean {
         try {
-            val latest = fetchLatestRelease().version ?: return false
+            val latest = fetchLatestRelease()?.version ?: return false
             val current = Version.parse(getVersionName()) ?: return false
             return latest > current
         } catch (e: Exception) {
@@ -172,9 +172,9 @@ object UpdateHelper {
         }
     }
 
-    private suspend fun fetchLatestRelease(): Release =
+    private suspend fun fetchLatestRelease(): Release? =
         withContext(Dispatchers.IO) {
-            val url = "https://api.github.com/repos/thedjchi/Shizuku/releases"
+            val url = "https://api.github.com/repos/HyperCriSiS/Shizuku/releases"
             val request = Request.Builder().url(url).build()
             val response = client.newCall(request).execute()
             val body = response.body?.string() ?: throw Exception("Couldn't fetch releases")
@@ -204,7 +204,6 @@ object UpdateHelper {
                     )
                 }.maxByOrNull { it.version }
                 ?.also { latestRelease = it }
-                ?: throw Exception("No valid releases found")
         }
 
     private suspend fun Release.download(): File =

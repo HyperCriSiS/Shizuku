@@ -29,7 +29,7 @@ class BugReportDialog : DialogFragment() {
         binding = BugReportDialogBinding.inflate(layoutInflater)
 
         val updateLink = getString(R.string.bug_report_dialog_link_update)
-            .asLink("https://github.com/thedjchi/Shizuku/releases/latest")
+            .asLink("https://github.com/HyperCriSiS/Shizuku/releases/latest")
 
         val wikiLink = getString(R.string.bug_report_dialog_link_wiki)
             .asLink("https://github.com/thedjchi/Shizuku/releases/wiki#troubleshooting")

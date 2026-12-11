@@ -2,6 +2,8 @@ package rikka.shizuku.server;
 
 import static rikka.shizuku.server.ServerConstants.PERMISSION;
 
+import android.Manifest;
+import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.os.Build;
@@ -149,6 +151,7 @@ public class ShizukuConfigManager extends ConfigManager {
             }
         }
 
+        boolean checkReliable = isPermissionCheckReliable();
         for (int userId : UserManagerApis.getUserIdsNoThrow()) {
             for (PackageInfo pi : InstalledPackagesCompat.getInstalledPackagesNoThrow(PackageManager.GET_PERMISSIONS, userId)) {
                 if (pi == null
@@ -170,13 +173,32 @@ public class ShizukuConfigManager extends ConfigManager {
                 List<String> packages = new ArrayList<>();
                 packages.add(pi.packageName);
 
-                updateLocked(uid, packages, ConfigManager.MASK_PERMISSION, allowed ? ConfigManager.FLAG_ALLOWED : 0);
+                int values = allowed ? ConfigManager.FLAG_ALLOWED : 0;
+                if (!checkReliable) {
+                    // Some ROMs report every runtime permission as denied, which would reset
+                    // all stored decisions. Keep them in that case only.
+                    ShizukuConfig.PackageEntry entry = findLocked(uid);
+                    int stored = entry == null ? 0 : entry.flags & ConfigManager.MASK_PERMISSION;
+                    if (stored != 0) values = stored;
+                }
+
+                updateLocked(uid, packages, ConfigManager.MASK_PERMISSION, values);
                 changed = true;
             }
         }
 
         if (changed) {
             scheduleWriteLocked();
+        }
+    }
+
+    // The manager always holds INTERNET, so a working check must report it as granted.
+    private static boolean isPermissionCheckReliable() {
+        try {
+            ApplicationInfo ai = ShizukuService.getManagerApplicationInfo();
+            return ai != null && Android17Compat.checkPermission(Manifest.permission.INTERNET, ai.uid) == PackageManager.PERMISSION_GRANTED;
+        } catch (Throwable e) {
+            return false;
         }
     }
 

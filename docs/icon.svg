@@ -10,7 +10,7 @@
   </defs>
   <g filter="url(#glow)">
     <path d="M32 5C32 5 12 27 12 40a20 20 0 0 0 40 0C52 27 32 5 32 5z" fill="#191e25" stroke="#f6e6b8" stroke-width="5" stroke-linejoin="round"/>
-    <path d="M23 34l8 6-8 6" fill="none" stroke="#f2c45a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M35 47h8" stroke="#f2c45a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M22 34l8 6-8 6" fill="none" stroke="#f2c45a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M34 47h7" stroke="#f2c45a" stroke-width="5" stroke-linecap="round"/>
   </g>
 </svg>

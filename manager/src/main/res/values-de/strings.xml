@@ -8,7 +8,7 @@
     <string name="home_status_service_version_update"><![CDATA[Version %2$s, %1$s<br>Erneut starten, um auf Version %3$s zu aktualisieren]]></string>
     <!-- Home - Adb -->
     <string name="home_adb_title"><![CDATA[Verbindung mit dem Compter herstellen]]></string>
-    <string name="home_adb_description"><![CDATA[Bei Geräten ohne Root müssen Sie adb verwenden, um Shizuku zu starten (erfordert Computerverbindung). Dieser Vorgang muss bei jedem Neustart des Geräts wiederholt werden. Bitte <b><a href="%1$s">die Hilfe lesen</a></b>.]]></string>
+    <string name="home_adb_description"><![CDATA[Bei Geräten ohne Root müssen Sie adb verwenden, um Tsuyu zu starten (erfordert Computerverbindung). Dieser Vorgang muss bei jedem Neustart des Geräts wiederholt werden. Bitte <b><a href="%1$s">die Hilfe lesen</a></b>.]]></string>
     <string name="home_adb_button_view_help">Hilfe lesen</string>
     <string name="home_adb_button_view_command">Befehl anzeigen</string>
     <string name="home_adb_dialog_view_command_message"><![CDATA[<font face=monospace>%1$s</font><br><br>* Es gibt noch einige andere Überlegungen, bitte vergewissern, dass Sie zuerst die Hilfe gelesen haben.]]></string>
@@ -16,7 +16,7 @@
     <string name="home_adb_dialog_view_command_button_send">Senden</string>
     <!-- Home - Wireless Adb -->
     <string name="home_wireless_adb_title"><![CDATA[Über Wireless-Debugging starten]]></string>
-    <string name="home_wireless_adb_description"><![CDATA[Unter Android 11 oder höher können Sie Wireless Debugging aktivieren und Shizuku direkt von Ihrem Gerät aus starten, ohne eine Verbindung zu einem Computer herzustellen.<p>Bitte zuerst die Schritt-für-Schritt-Anleitung ansehen.]]></string>
+    <string name="home_wireless_adb_description"><![CDATA[Unter Android 11 oder höher können Sie Wireless Debugging aktivieren und Tsuyu direkt von Ihrem Gerät aus starten, ohne eine Verbindung zu einem Computer herzustellen.<p>Bitte zuerst die Schritt-für-Schritt-Anleitung ansehen.]]></string>
     <string name="home_wireless_adb_description_pre_11"><![CDATA[Vor Android 11 ist eine Verbindung zu einem Computer erforderlich, um Wireless Debugging zu aktivieren.]]></string>
     <string name="home_wireless_adb_view_guide_button">Schritt-für-Schritt-Anleitung</string>
     <!-- Adb -->
@@ -26,7 +26,7 @@
         sich das Netzwerk ändert.
         \n
         \nHinweis: \"Entwickleroptionen\" oder \"USB-Debugging\" nicht deaktivieren, sonst wird
-        Shizuku gestoppt.</string>
+        Tsuyu gestoppt.</string>
     <string name="dialog_adb_discovery_message_toggle_wireless_debugging">Bitte versuche \"Wireless
         debugging\" aus- und einzuschalten, falls es weiterhin sucht.</string>
     <string name="dialog_adb_port">Hafen</string>
@@ -94,8 +94,8 @@
         Benachrichtigungsstil auf \"Android\" umstellen.</string>
     <string name="adb_pairing_tutorial_content_miui_2">Andernfalls können Sie den Kopplungscode aus
         der Benachrichtigung möglicherweise nicht eingeben.</string>
-    <string name="adb_pairing_tutorial_content_finish">Gehen Sie zurück nach Shizuku und starten Sie
-        Shizuku.</string>
+    <string name="adb_pairing_tutorial_content_finish">Gehen Sie zurück nach Tsuyu und starten Sie
+        Tsuyu.</string>
     <string name="adb_pairing_tutorial_content_network">Shizuku benötigt Zugriff auf das lokale
         Netzwerk. Dies wird durch die Netzwerkberechtigungen gesteuert.</string>
     <string name="adb_pairing_tutorial_content_network_limation_not_foreground">Manche Systeme (wie
@@ -104,7 +104,7 @@
         Akkuoptimierungsfunktionen für Shizuku auf solchen Systemen.</string>
     <!-- Home - Root -->
     <string name="home_root_title"><![CDATA[Start (für gerootete Geräte)]]></string>
-    <string name="home_root_description"><![CDATA[Wenn Sie Magisk verwenden, können Sie %1$sausprobieren. Für Root-Benutzer wird es Shizuku zukünftig ersetzen. Beachten Sie, dass bestehende Anwendungen geringfügig angepasst werden müssen, um %2$szu verwenden.]]></string>
+    <string name="home_root_description"><![CDATA[Wenn Sie Magisk verwenden, können Sie %1$sausprobieren. Für Root-Benutzer wird es Tsuyu zukünftig ersetzen. Beachten Sie, dass bestehende Anwendungen geringfügig angepasst werden müssen, um %2$szu verwenden.]]></string>
     <string name="home_root_button_start">Anfangen</string>
     <string name="home_root_button_restart">Neustart</string>
     <!-- Home - Application management -->
@@ -117,7 +117,7 @@
     <string name="home_app_management_empty">Apps, die die Shizuku-Erlaubnis beantragt oder
         deklariert haben, werden hier angezeigt.</string>
     <!-- Home - Automation -->
-    <string name="home_automation_title">Steuern Sie Shizuku mit Automatisierungs-Apps</string>
+    <string name="home_automation_title">Steuern Sie Tsuyu mit Automatisierungs-Apps</string>
     <string name="home_automation_button_view_intents">Absichten anzeigen</string>
     <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
@@ -129,17 +129,17 @@
 \n
 \nMeist kann diese Einschränkung aufgehoben werden, wenn bestimmte Einstellungen in den \"Entwicklereinstellungen\" angepasst werden. Bitte lesen Sie die Hilfeseite, um mehr darüber zu erfahren.
 \n
-\nEventuell müssen Sie Shizuku neustarten, damit die Änderungen angewandt werden.</string>
+\nEventuell müssen Sie Tsuyu neustarten, damit die Änderungen angewandt werden.</string>
     <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">ADB-Berechtigungen sind begrenzt</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Es ist sehr wahrscheinlich, dass Ihr Gerätehersteller die Berechtigung von adb einschränkt. <p>Vielleicht finden Sie in <b><a href="%1$s">diesem Dokument</a></b> eine Lösung für Ihr System.]]></string>
-    <string name="app_management_item_summary_requires_root">* erfordert, dass Shizuku mit Root
+    <string name="app_management_item_summary_requires_root">* erfordert, dass Tsuyu mit Root
         läuft</string>
     <string name="app_management_toggle_all">Alle umschalten</string>
     <!-- Terminal -->
-    <string name="home_terminal_title">Shizuku in Terminal-Apps verwenden</string>
-    <string name="home_terminal_description">Führe Shell-Befehle in Terminalanwendungen über Shizuku
+    <string name="home_terminal_title">Tsuyu in Terminal-Apps verwenden</string>
+    <string name="home_terminal_description">Führe Shell-Befehle in Terminalanwendungen über Tsuyu
         aus.</string>
     <string name="terminal_tutorial_miui">Nutzer haben berichtet, dass MIUI das Storage Access
         Framework, das von der Exportfunktion verwendet wird, beeinträchtigt.</string>
@@ -168,18 +168,18 @@
         erneut autorisieren, indem Sie im Autorisierungsdialog auf „Zulassen“ tippen.</string>
     <string name="settings_use_system_color">Verwende Farbe des Systemdesigns</string>
     <string name="settings_watchdog">Wachhund</string>
-    <string name="settings_watchdog_summary">Shizuku wird automatisch neu gestartet, falls es
+    <string name="settings_watchdog_summary">Tsuyu wird automatisch neu gestartet, falls es
         abstürzt.</string>
     <string name="settings_tcp_mode">TCP-Modus</string>
-    <string name="settings_tcp_mode_summary">"Ermöglicht es Shizuku, ohne WLAN neu zu starten.
-        (Shizuku muss seit dem Reboot einmal angefangen haben)"</string>
+    <string name="settings_tcp_mode_summary">"Ermöglicht es Tsuyu, ohne WLAN neu zu starten.
+        (Tsuyu muss seit dem Reboot einmal angefangen haben)"</string>
     <string name="settings_tcp_mode_dialog_close_port">"Der TCP-Port wird sofort geschlossen. Sie
         benötigen WLAN, um den TCP-Modus wieder zu aktivieren. Fortfahren?"</string>
     <string name="settings_tcp_mode_closing_port">TCP-Port wird geschlossen...</string>
     <string name="settings_restart_dialog_title">Neustart erforderlich</string>
-    <string name="settings_restart_dialog_message">Shizuku muss neu starten, um diese Einstellung
+    <string name="settings_restart_dialog_message">Tsuyu muss neu starten, um diese Einstellung
         anzuwenden.</string>
-    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>WLAN erforderlich. Shizuku läuft weiter und wartet auf eine WLAN-Verbindung, bevor es im Hintergrund neu gestartet wird.</b>]]></string>
+    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>WLAN erforderlich. Tsuyu läuft weiter und wartet auf eine WLAN-Verbindung, bevor es im Hintergrund neu gestartet wird.</b>]]></string>
     <string name="settings_tcp_port">TCP-Port</string>
     <string name="settings_tcp_port_default">Standard (5555)</string>
     <string name="settings_tcp_port_hint">Lassen Sie die Standardeinstellung (5555) leer, um sie zu verwenden</string>
@@ -223,7 +223,7 @@
     <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">Keine E-Mail-App gefunden</string>
-    <string name="toast_shizuku_already_starting">Shizuku beginnt bereits im Hintergrund</string>
+    <string name="toast_shizuku_already_starting">Tsuyu beginnt bereits im Hintergrund</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Thema</string>
     <string name="dark_theme_off">Immer leicht</string>
@@ -233,12 +233,12 @@
     <string name="about_dialog_button_close">Schließen</string>
     <string name="about_view_source_code"><![CDATA[Quelltext auf %s anzeigen]]></string>
     <!-- Start/Stop -->
-    <string name="action_stop">Shizuku anhalten</string>
-    <string name="dialog_stop_message">Shizuku-Dienst wird angehalten.</string>
+    <string name="action_stop">Tsuyu anhalten</string>
+    <string name="dialog_stop_message">Tsuyu-Dienst wird angehalten.</string>
     <!-- Notification -->
     <string name="notification_channel_service_status">Status des Dienststarts</string>
-    <string name="notification_service_starting">Shizuku-Dienst startetet…</string>
-    <string name="notification_service_start_failed">Shizuku-Dienst starten fehlgeschlagen.</string>
+    <string name="notification_service_starting">Tsuyu-Dienst startetet…</string>
+    <string name="notification_service_start_failed">Tsuyu-Dienst starten fehlgeschlagen.</string>
     <string name="notification_service_start_no_root">Root-Rechte anfordern fehlgeschlagen.</string>
     <string name="notification_working">Läuft…</string>
     <string name="notification_channel_adb_pairing">Kabellose Debugging-Kopplung</string>
@@ -248,13 +248,13 @@
     <string name="notification_adb_pairing_stop_searching">Suche beenden</string>
     <string name="notification_adb_pairing_working_title">Koppeln läuft</string>
     <string name="notification_adb_pairing_succeed_title">Erfolgreich gekoppelt</string>
-    <string name="notification_adb_pairing_succeed_text">Sie können den Shizuku-Dienst jetzt
+    <string name="notification_adb_pairing_succeed_text">Sie können den Tsuyu-Dienst jetzt
         starten.</string>
     <string name="notification_adb_pairing_failed_title">Koppeln fehlgeschlagen</string>
     <string name="notification_adb_pairing_retry">Wiederholen</string>
     <!-- Permission related, appears in system permission UI -->
-    <string name="permission_label">Shizuku-Zugriff</string>
-    <string name="permission_description">Der App erlauben, Shizuku zu verwenden.</string>
+    <string name="permission_label">Tsuyu-Zugriff</string>
+    <string name="permission_description">Der App erlauben, Tsuyu zu verwenden.</string>
     <string name="permission_warning_template"><![CDATA[<b>%1$s</b> erlauben %2$s zu verwenden\?]]></string>
     <string name="grant_dialog_button_allow_always">Immer zulassen</string>
     <string name="grant_dialog_button_deny">"Verweigern"</string>
@@ -263,7 +263,7 @@
     <string name="start_with_root_failed">Dienst starten nicht möglich, da keine Root-Rechte erteilt
         wurden oder das Gerät nicht gerootet ist.</string>
     <!-- WADB Starter -->
-    <string name="wadb_notification_title">Shizuku starten…</string>
+    <string name="wadb_notification_title">Tsuyu starten…</string>
     <string name="wadb_notification_wifi_required">Warte auf WLAN-Verbindung, bevor ich fortfahre</string>
     <string name="wadb_notification_retry">Warte auf erneuten Versuch</string>
     <string name="wadb_error_title">Fehler beim Starten beim Booten</string>
@@ -275,7 +275,7 @@
     <!-- Watchdog -->
     <string name="watchdog_running">Watchdog läuft</string>
     <string name="watchdog_turn_off">Ausschalten</string>
-    <string name="watchdog_shizuku_crashed_title">Shizuku ist kürzlich abgestürzt</string>
+    <string name="watchdog_shizuku_crashed_title">Tsuyu ist kürzlich abgestürzt</string>
     <string name="watchdog_shizuku_crashed_text">Der Wachhund hat den Service wieder aufgenommen.
         Tippen Sie, um sich über mögliche Korrekturen zu informieren, die zukünftige Abstürze
         verhindern.</string>
@@ -292,7 +292,7 @@
     <string name="dialog_legacy_not_support_title">%1$s unterstützt das moderne Shizuku nicht</string>
     <string name="dialog_legacy_not_support_message"><![CDATA[Legacy Shizuku ist seit März 2019 veraltet. Außerdem funktioniert Legacy Shizuku nicht auf neueren Android-Systemen.<p>Bitte bitten Sie den Entwickler von <b>%1$s</b> es zu aktualisieren.]]></string>
     <string name="dialog_requesting_legacy_title">%1$s bittet um Legacy Shizuku</string>
-    <string name="dialog_requesting_legacy_message"><![CDATA[<b>%1$s</b> hat moderne Shizuku-Unterstützung, aber es fordert Legacy Shizuku an. Dies könnte daran liegen, dass Shizuku nicht läuft. Bitte in der Shizuku-App überprüfen.<p>Legacy Shizuku wird seit März 2019 nicht mehr unterstützt.]]></string>
+    <string name="dialog_requesting_legacy_message"><![CDATA[<b>%1$s</b> hat moderne Shizuku-Unterstützung, aber es fordert Legacy Shizuku an. Dies könnte daran liegen, dass Tsuyu nicht läuft. Bitte in der Tsuyu-App überprüfen.<p>Legacy Shizuku wird seit März 2019 nicht mehr unterstützt.]]></string>
     <string name="dialog_requesting_legacy_button_open_shizuku">Shizuku öffnen</string>
     <string name="wadb_notification_attempt_now">Jetzt versuchen</string>
 </resources>

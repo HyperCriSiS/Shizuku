@@ -8,7 +8,7 @@
     <string name="home_status_service_version_update"><![CDATA[Έκδοση %2$s, %1$s<br>Κάντε ξανά εκκίνηση για ενημέρωση στην έκδοση %3$s]]></string>
     <!-- Home - Adb -->
     <string name="home_adb_title"><![CDATA[Έναρξη μέσω σύνδεσης με υπολογιστή]]></string>
-    <string name="home_adb_description"><![CDATA[Για συσκευές χωρίς πρόσβαση root, πρέπει να χρησιμοποιήσετε το adb για την εκκίνηση του Shizuku (απαιτεί σύνδεση σε υπολογιστή). Αυτή η διαδικασία θα πρέπει να επαναλαμβάνεται κάθε φορά που επανεκκινείται η συσκευή. <b><a href="%1$s">Διαβάστε τη βοήθεια</a></b>.]]></string>
+    <string name="home_adb_description"><![CDATA[Για συσκευές χωρίς πρόσβαση root, πρέπει να χρησιμοποιήσετε το adb για την εκκίνηση του Tsuyu (απαιτεί σύνδεση σε υπολογιστή). Αυτή η διαδικασία θα πρέπει να επαναλαμβάνεται κάθε φορά που επανεκκινείται η συσκευή. <b><a href="%1$s">Διαβάστε τη βοήθεια</a></b>.]]></string>
     <string name="home_adb_button_view_help">Ανάγνωση βοήθειας</string>
     <string name="home_adb_button_view_command">Προβολή εντολής</string>
     <string name="home_adb_dialog_view_command_message"><![CDATA[<font face="monospace">%1$s</font><br><br>* Υπάρχουν και άλλες σκέψεις, παρακαλούμε επιβεβαιώστε ότι έχετε διαβάσει πρώτα τη βοήθεια.]]></string>
@@ -16,7 +16,7 @@
     <string name="home_adb_dialog_view_command_button_send">Στέλνω</string>
     <!-- Home - Wireless Adb -->
     <string name="home_wireless_adb_title"><![CDATA[Έναρξη μέσω Ασύρματου εντοπισμού σφαλμάτων]]></string>
-    <string name="home_wireless_adb_description"><![CDATA[Σε Android 11 ή νεότερη έκδοση, μπορείτε να ενεργοποιήσετε την ασύρματη αποσφαλμάτωση και να ξεκινήσετε το Shizuku απευθείας από τη συσκευή σας, χωρίς να συνδεθείτε σε υπολογιστή.<p>Παρακαλούμε δείτε πρώτα τον αναλυτικό οδηγό.]]></string>
+    <string name="home_wireless_adb_description"><![CDATA[Σε Android 11 ή νεότερη έκδοση, μπορείτε να ενεργοποιήσετε την ασύρματη αποσφαλμάτωση και να ξεκινήσετε το Tsuyu απευθείας από τη συσκευή σας, χωρίς να συνδεθείτε σε υπολογιστή.<p>Παρακαλούμε δείτε πρώτα τον αναλυτικό οδηγό.]]></string>
     <string name="home_wireless_adb_description_pre_11"><![CDATA[Πριν από το Android 11, είναι απαραίτητη η σύνδεση με έναν υπολογιστή για την ενεργοποίηση του ασύρματου εντοπισμού σφαλμάτων.]]></string>
     <string name="home_wireless_adb_view_guide_button">Αναλυτικός οδηγός</string>
     <!-- Adb -->
@@ -24,7 +24,7 @@
     <string name="dialog_adb_discovery_message">Ενεργοποιήστε την επιλογή \"Ασύρματη αποσφαλμάτωση\"
         στις \"Επιλογές προγραμματιστή\". Η επιλογή \"Ασύρματη αποσφαλμάτωση\" απενεργοποιείται
         αυτόματα όταν αλλάζει το δίκτυο.\n\nΣημείωση: μην απενεργοποιήσετε τις \"Επιλογές
-        προγραμματιστή\" ή την επιλογή \"Εντοπισμός σφαλμάτων USB\", διαφορετικά το Shizuku θα
+        προγραμματιστή\" ή την επιλογή \"Εντοπισμός σφαλμάτων USB\", διαφορετικά το Tsuyu θα
         σταματήσει.</string>
     <string name="dialog_adb_discovery_message_toggle_wireless_debugging">Δοκιμάστε να
         απενεργοποιήσετε και να ενεργοποιήσετε την επιλογή \"Ασύρματη αποσφαλμάτωση\" εάν συνεχίζει
@@ -96,8 +96,8 @@
         συστήματος.</string>
     <string name="adb_pairing_tutorial_content_miui_2">Διαφορετικά, ενδέχεται να μην μπορείτε να
         εισαγάγετε τον κωδικό σύζευξης από την ειδοποίηση.</string>
-    <string name="adb_pairing_tutorial_content_finish">Επιστρέψτε στο Shizuku και ξεκινήστε το
-        Shizuku.</string>
+    <string name="adb_pairing_tutorial_content_finish">Επιστρέψτε στο Tsuyu και ξεκινήστε το
+        Tsuyu.</string>
     <string name="adb_pairing_tutorial_content_network">Το Shizuku χρειάζεται πρόσβαση στο τοπικό
         δίκτυο. Ελέγχεται από τα δικαιώματα δικτύου.</string>
     <string name="adb_pairing_tutorial_content_network_limation_not_foreground">Ορισμένα συστήματα
@@ -106,7 +106,7 @@
         λειτουργίες βελτιστοποίησης μπαταρίας για το Shizuku σε τέτοια συστήματα.</string>
     <!-- Home - Root -->
     <string name="home_root_title"><![CDATA[Έναρξη (για συσκευές με root)]]></string>
-    <string name="home_root_description"><![CDATA[Αν χρησιμοποιείτε Magisk, μπορείτε να δοκιμάσετε το %1$s. Για τους χρήστες root, τελικά θα αντικαταστήσει το Shizuku. Σημειώστε ότι οι υπάρχουσες εφαρμογές πρέπει να αλλάξουν λίγο για να χρησιμοποιήσουν το %2$s.]]></string>
+    <string name="home_root_description"><![CDATA[Αν χρησιμοποιείτε Magisk, μπορείτε να δοκιμάσετε το %1$s. Για τους χρήστες root, τελικά θα αντικαταστήσει το Tsuyu. Σημειώστε ότι οι υπάρχουσες εφαρμογές πρέπει να αλλάξουν λίγο για να χρησιμοποιήσουν το %2$s.]]></string>
     <string name="home_root_button_start">Αρχή</string>
     <string name="home_root_button_restart">Επανεκκίνηση</string>
     <!-- Home - Application management -->
@@ -119,7 +119,7 @@
     <string name="home_app_management_empty">Οι εφαρμογές που έχουν ζητήσει ή δηλώσει την άδεια
         Shizuku θα εμφανίζονται εδώ.</string>
     <!-- Home - Automation -->
-    <string name="home_automation_title">Ελέγξτε το Shizuku με εφαρμογές αυτοματισμού</string>
+    <string name="home_automation_title">Ελέγξτε το Tsuyu με εφαρμογές αυτοματισμού</string>
     <string name="home_automation_button_view_intents">Προβολή προθέσεων</string>
     <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
@@ -127,17 +127,17 @@
     <string name="home_learn_more_description">Μάθετε πώς να αναπτύσσεστε με το Shizuku</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">Πρέπει να κάνεις ένα επιπλέον βήμα</string>
-    <string name="home_adb_is_limited_description">Ο κατασκευαστής της συσκευής σας έχει περιορίσει τα δικαιώματα adb και οι εφαρμογές που χρησιμοποιούν το Shizuku δεν θα λειτουργούν σωστά.\n\nΣυνήθως, αυτός ο περιορισμός μπορεί να αρθεί προσαρμόζοντας ορισμένες επιλογές στις \"Επιλογές προγραμματιστή\". Διαβάστε τη βοήθεια για λεπτομέρειες σχετικά με το πώς να το κάνετε αυτό.\n\nΕνδέχεται να χρειαστεί να επανεκκινήσετε το Shizuku για να τεθεί σε ισχύ η λειτουργία.</string>
+    <string name="home_adb_is_limited_description">Ο κατασκευαστής της συσκευής σας έχει περιορίσει τα δικαιώματα adb και οι εφαρμογές που χρησιμοποιούν το Shizuku δεν θα λειτουργούν σωστά.\n\nΣυνήθως, αυτός ο περιορισμός μπορεί να αρθεί προσαρμόζοντας ορισμένες επιλογές στις \"Επιλογές προγραμματιστή\". Διαβάστε τη βοήθεια για λεπτομέρειες σχετικά με το πώς να το κάνετε αυτό.\n\nΕνδέχεται να χρειαστεί να επανεκκινήσετε το Tsuyu για να τεθεί σε ισχύ η λειτουργία.</string>
     <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">Η άδεια του adb είναι περιορισμένη</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Είναι πολύ πιθανό ο κατασκευαστής της συσκευής σας να περιορίζει την άδεια του adb.<p>Μπορεί να υπάρχει μια λύση για το σύστημά σας σε <b><a href=\"%1$s\">αυτό το έγγραφο</a></b>.]]></string>
-    <string name="app_management_item_summary_requires_root">* απαιτεί εκτέλεση Shizuku με root</string>
+    <string name="app_management_item_summary_requires_root">* απαιτεί εκτέλεση Tsuyu με root</string>
     <string name="app_management_toggle_all">Εναλλαγή όλων</string>
     <!-- Terminal -->
-    <string name="home_terminal_title">Χρήση Shizuku σε εφαρμογές τερματικού</string>
+    <string name="home_terminal_title">Χρήση Tsuyu σε εφαρμογές τερματικού</string>
     <string name="home_terminal_description">Εκτέλεση εντολών κελύφους σε εφαρμογές τερματικού μέσω
-        Shizuku</string>
+        Tsuyu</string>
     <string name="terminal_tutorial_miui">Οι χρήστες έχουν αναφέρει ότι το MIUI παραβιάζει το
         Storage Access Framework, το οποίο χρησιμοποιείται από τη λειτουργία εξαγωγής.</string>
     <string name="terminal_tutorial_miui_2">Εάν χρησιμοποιείτε MIUI, ίσως χρειαστεί να εξαγάγετε το
@@ -167,18 +167,18 @@
         διαλόγου εξουσιοδότησης.</string>
     <string name="settings_use_system_color">Χρήση χρώματος θέματος συστήματος</string>
     <string name="settings_watchdog">Άγρυπνος φρουρός</string>
-    <string name="settings_watchdog_summary">Αυτόματη επανεκκίνηση του Shizuku σε περίπτωση διακοπής
+    <string name="settings_watchdog_summary">Αυτόματη επανεκκίνηση του Tsuyu σε περίπτωση διακοπής
         λειτουργίας</string>
     <string name="settings_tcp_mode">Λειτουργία TCP</string>
-    <string name="settings_tcp_mode_summary">"Επιτρέπει στο Shizuku να επανεκκινήσει χωρίς Wi-Fi.
-        (Το Shizuku πρέπει να ξεκίνησε μία φορά από την επανεκκίνηση)"</string>
+    <string name="settings_tcp_mode_summary">"Επιτρέπει στο Tsuyu να επανεκκινήσει χωρίς Wi-Fi.
+        (Το Tsuyu πρέπει να ξεκίνησε μία φορά από την επανεκκίνηση)"</string>
     <string name="settings_tcp_mode_dialog_close_port">"Η θύρα TCP θα κλείσει αμέσως. Θα χρειαστείτε
         Wi-Fi για να ενεργοποιήσετε ξανά τη λειτουργία TCP. Θέλετε να συνεχίσετε;"</string>
     <string name="settings_tcp_mode_closing_port">Κλείσιμο θύρας TCP...</string>
     <string name="settings_restart_dialog_title">Απαιτείται επανεκκίνηση</string>
-    <string name="settings_restart_dialog_message">Το Shizuku πρέπει να επανεκκινηθεί για να
+    <string name="settings_restart_dialog_message">Το Tsuyu πρέπει να επανεκκινηθεί για να
         εφαρμοστεί αυτή η ρύθμιση.</string>
-    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Απαιτείται Wi-Fi. Το Shizuku θα συνεχίσει να εκτελείται και θα περιμένει σύνδεση Wi-Fi πριν από την επανεκκίνηση στο παρασκήνιο.</b>]]></string>
+    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Απαιτείται Wi-Fi. Το Tsuyu θα συνεχίσει να εκτελείται και θα περιμένει σύνδεση Wi-Fi πριν από την επανεκκίνηση στο παρασκήνιο.</b>]]></string>
     <string name="settings_tcp_port">Θύρα TCP</string>
     <string name="settings_tcp_port_default">Προεπιλογή (5555)</string>
     <string name="settings_tcp_port_hint">Αφήστε κενό για χρήση προεπιλογής (5555)</string>
@@ -220,7 +220,7 @@
     <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">Δεν βρέθηκε εφαρμογή email</string>
-    <string name="toast_shizuku_already_starting">Το Shizuku ξεκινά ήδη στο παρασκήνιο</string>
+    <string name="toast_shizuku_already_starting">Το Tsuyu ξεκινά ήδη στο παρασκήνιο</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Θέμα</string>
     <string name="dark_theme_off">Πάντα ελαφρύ</string>
@@ -230,12 +230,12 @@
     <string name="about_dialog_button_close">Κλείνω</string>
     <string name="about_view_source_code"><![CDATA[Δείτε τον πηγαίο κώδικα στη διεύθυνση %s]]></string>
     <!-- Start/Stop -->
-    <string name="action_stop">Σταματήστε το Shizuku</string>
-    <string name="dialog_stop_message">Η υπηρεσία Shizuku θα διακοπεί.</string>
+    <string name="action_stop">Σταματήστε το Tsuyu</string>
+    <string name="dialog_stop_message">Η υπηρεσία Tsuyu θα διακοπεί.</string>
     <!-- Notification -->
     <string name="notification_channel_service_status">Κατάσταση έναρξης υπηρεσίας</string>
-    <string name="notification_service_starting">Η υπηρεσία Shizuku ξεκινά…</string>
-    <string name="notification_service_start_failed">Η έναρξη της υπηρεσίας Shizuku απέτυχε.</string>
+    <string name="notification_service_starting">Η υπηρεσία Tsuyu ξεκινά…</string>
+    <string name="notification_service_start_failed">Η έναρξη της υπηρεσίας Tsuyu απέτυχε.</string>
     <string name="notification_service_start_no_root">Αποτυχία αιτήματος δικαιωμάτων root.</string>
     <string name="notification_working">Εργασία…</string>
     <string name="notification_channel_adb_pairing">Ασύρματη αντιστοίχιση εντοπισμού σφαλμάτων</string>
@@ -245,13 +245,13 @@
     <string name="notification_adb_pairing_stop_searching">Διακοπή αναζήτησης</string>
     <string name="notification_adb_pairing_working_title">Σύζευξη σε εξέλιξη</string>
     <string name="notification_adb_pairing_succeed_title">Η σύζευξη ήταν επιτυχής</string>
-    <string name="notification_adb_pairing_succeed_text">Μπορείτε να ξεκινήσετε την υπηρεσία Shizuku
+    <string name="notification_adb_pairing_succeed_text">Μπορείτε να ξεκινήσετε την υπηρεσία Tsuyu
         τώρα.</string>
     <string name="notification_adb_pairing_failed_title">Η σύζευξη απέτυχε</string>
     <string name="notification_adb_pairing_retry">Δοκιμάζω πάλι</string>
     <!-- Permission related, appears in system permission UI -->
-    <string name="permission_label">πρόσβαση στο Shizuku</string>
-    <string name="permission_description">Επιτρέψτε στην εφαρμογή να χρησιμοποιεί το Shizuku.</string>
+    <string name="permission_label">πρόσβαση στο Tsuyu</string>
+    <string name="permission_description">Επιτρέψτε στην εφαρμογή να χρησιμοποιεί το Tsuyu.</string>
     <string name="permission_warning_template"><![CDATA[Επιτρέπεται η χρήση του <b>%1$s</b> σε %2$s;]]></string>
     <string name="grant_dialog_button_allow_always">Επιτρέπεται συνεχώς</string>
     <string name="grant_dialog_button_deny">"Αρνούμαι"</string>
@@ -273,7 +273,7 @@
     <!-- Watchdog -->
     <string name="watchdog_running">Το Watchdog τρέχει</string>
     <string name="watchdog_turn_off">Κλείνω</string>
-    <string name="watchdog_shizuku_crashed_title">Ο Shizuku συνετρίβη πρόσφατα</string>
+    <string name="watchdog_shizuku_crashed_title">Ο Tsuyu συνετρίβη πρόσφατα</string>
     <string name="watchdog_shizuku_crashed_text">Το Watchdog επανεκκίνησε την υπηρεσία. Πατήστε για
         να μάθετε σχετικά με πιθανές επιδιορθώσεις για την αποτροπή μελλοντικών σφαλμάτων.</string>
     <string name="watchdog_shizuku_crashed_action_turn_off_alerts">Απενεργοποίηση ειδοποιήσεων</string>
@@ -289,7 +289,7 @@
     <string name="dialog_legacy_not_support_title">Το %1$s δεν υποστηρίζει το σύγχρονο Shizuku</string>
     <string name="dialog_legacy_not_support_message"><![CDATA[Το παλαιότερο Shizuku έχει καταργηθεί από τον Μάρτιο του 2019. Επίσης, το παλαιότερο Shizuku δεν λειτουργεί σε νεότερα συστήματα Android.<p>Παρακαλούμε ρωτήστε τον προγραμματιστή του <b>%1$s</b> για ενημέρωση.]]></string>
     <string name="dialog_requesting_legacy_title">Το %1$s ζητά παλαιότερο Shizuku</string>
-    <string name="dialog_requesting_legacy_message"><![CDATA[<b>%1$s</b> υποστηρίζει το σύγχρονο Shizuku, αλλά ζητά παλαιότερο Shizuku. Αυτό μπορεί να οφείλεται στο ότι το Shizuku δεν εκτελείται, ελέγξτε στην εφαρμογή Shizuku.<p>Το παλαιότερο Shizuku έχει καταργηθεί από τον Μάρτιο του 2019.]]></string>
+    <string name="dialog_requesting_legacy_message"><![CDATA[<b>%1$s</b> υποστηρίζει το σύγχρονο Shizuku, αλλά ζητά παλαιότερο Shizuku. Αυτό μπορεί να οφείλεται στο ότι το Tsuyu δεν εκτελείται, ελέγξτε στην εφαρμογή Tsuyu.<p>Το παλαιότερο Shizuku έχει καταργηθεί από τον Μάρτιο του 2019.]]></string>
     <string name="dialog_requesting_legacy_button_open_shizuku">Ανοίξτε το Shizuku</string>
     <string name="wadb_notification_attempt_now">Προσπαθήστε τώρα</string>
 </resources>

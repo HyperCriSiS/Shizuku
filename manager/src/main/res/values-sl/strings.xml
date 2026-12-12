@@ -8,7 +8,7 @@
     <string name="home_status_service_version_update"><![CDATA[Verzija %2$s, %1$s<br>Začni znova za posodobitev na verzijo %3$s]]></string>
     <!-- Home - Adb -->
     <string name="home_adb_title"><![CDATA[Začni z povezovanjem na računalnik]]></string>
-    <string name="home_adb_description"><![CDATA[Za naprave brez root-a, potrebujete adb, da zaženete Shizuku (potrebna je računalniška povezava). Ta proces je potrebno ponoviti vsakič, ko se naprava ponovno zažene. Prosimo <b><a href="%1$s">preberite pomoč</a></b>.]]></string>
+    <string name="home_adb_description"><![CDATA[Za naprave brez root-a, potrebujete adb, da zaženete Tsuyu (potrebna je računalniška povezava). Ta proces je potrebno ponoviti vsakič, ko se naprava ponovno zažene. Prosimo <b><a href="%1$s">preberite pomoč</a></b>.]]></string>
     <string name="home_adb_button_view_help">Preberite pomoč</string>
     <string name="home_adb_button_view_command">Pokaži ukaz</string>
     <string name="home_adb_dialog_view_command_message"><![CDATA[<font face=monospace>%1$s</font><br><br>* Obstaja nekaj premislekov. Prosimo, potrdite, da ste najprej prebrali pomoč.]]></string>
@@ -16,7 +16,7 @@
     <string name="home_adb_dialog_view_command_button_send">Pošlji</string>
     <!-- Home - Wireless Adb -->
     <string name="home_wireless_adb_title"><![CDATA[Začni preko Brezžičnega razhroščevanja]]></string>
-    <string name="home_wireless_adb_description"><![CDATA[Na Androidu 11 ali več, lahko vklopite Brezžično razhroščevanje in začnete Shizuku direktno iz vaše naprave, brez povezovanja na računalnik.<p>Prosimo, najprej poglejte vodnik po korakih.]]></string>
+    <string name="home_wireless_adb_description"><![CDATA[Na Androidu 11 ali več, lahko vklopite Brezžično razhroščevanje in začnete Tsuyu direktno iz vaše naprave, brez povezovanja na računalnik.<p>Prosimo, najprej poglejte vodnik po korakih.]]></string>
     <string name="home_wireless_adb_description_pre_11"><![CDATA[Pred Androidom 11, je povezava z računalnikom potrebna, da omogočite Brezžično razhroščevanje.]]></string>
     <string name="home_wireless_adb_view_guide_button">Vodnik po korakih</string>
     <!-- Adb -->
@@ -26,7 +26,7 @@
         spremeni omrežje.
         \n
         \nPozor! Ne onemogočajte \"Nastavitev za razvijalce\" ali \"USB razhroščevanja\", drugače bo
-        Shizuku ustavljen.</string>
+        Tsuyu ustavljen.</string>
     <string name="dialog_adb_discovery_message_toggle_wireless_debugging">Če iskanje še naprej
         traja, poskusite onemogočiti in nato omogočiti »Brezžično odpravljanje napak«.</string>
     <string name="dialog_adb_port">Vrata</string>
@@ -89,7 +89,7 @@
         nastavitvah preklopiti način obveščanja iz »Obvestilo« – »Obvestilna senca« na »Android«.</string>
     <string name="adb_pairing_tutorial_content_miui_2">V nasprotnem primeru morda ne boste mogli
         vnesti kode za povezovanje iz obvestila.</string>
-    <string name="adb_pairing_tutorial_content_finish">Vrni se k Shizuku in začni Shizuku.</string>
+    <string name="adb_pairing_tutorial_content_finish">Vrni se k Tsuyu in začni Tsuyu.</string>
     <string name="adb_pairing_tutorial_content_network">Shizuku mora dostopati do lokalnega omrežja.
         Nadzoruje ga omrežno dovoljenje.</string>
     <string name="adb_pairing_tutorial_content_network_limation_not_foreground">Nekateri sistemi
@@ -98,7 +98,7 @@
         baterije za Shizuku na takšnih sistemih.</string>
     <!-- Home - Root -->
     <string name="home_root_title"><![CDATA[Začni (za naprave s korenskim dostopom)]]></string>
-    <string name="home_root_description"><![CDATA[Če uporabljate Magisk, lahko poskusite %1$s. Za uporabnike root bo sčasoma nadomestil Shizuku. Upoštevajte, da se morajo obstoječe aplikacije nekoliko spremeniti, da bodo lahko uporabljale %2$s.]]></string>
+    <string name="home_root_description"><![CDATA[Če uporabljate Magisk, lahko poskusite %1$s. Za uporabnike root bo sčasoma nadomestil Tsuyu. Upoštevajte, da se morajo obstoječe aplikacije nekoliko spremeniti, da bodo lahko uporabljale %2$s.]]></string>
     <string name="home_root_button_start">Začni</string>
     <string name="home_root_button_restart">Ponovni zagon</string>
     <!-- Home - Application management -->
@@ -113,7 +113,7 @@
     <string name="home_app_management_empty">Tukaj bodo prikazane aplikacije, ki so zahtevale ali
         prijavile dovoljenje Shizuku.</string>
     <!-- Home - Automation -->
-    <string name="home_automation_title">Upravljajte Shizuku z aplikacijami za avtomatizacijo</string>
+    <string name="home_automation_title">Upravljajte Tsuyu z aplikacijami za avtomatizacijo</string>
     <string name="home_automation_button_view_intents">Ogled namenov</string>
     <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
@@ -121,17 +121,17 @@
     <string name="home_learn_more_description">Naučite se razvijati s Shizukujem</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">Morate narediti dodaten korak</string>
-    <string name="home_adb_is_limited_description">Proizvajalec vaše naprave je omejil dovoljenja adb in aplikacije, ki uporabljajo Shizuku, ne bodo delovale pravilno.\n\nObičajno je to omejitev mogoče odpraviti s prilagoditvijo nekaterih možnosti v »Možnostih za razvijalce«. Za podrobnosti o tem preberite pomoč.\n\nMorda boste morali znova zagnati Shizuku, da bo operacija začela veljati.</string>
+    <string name="home_adb_is_limited_description">Proizvajalec vaše naprave je omejil dovoljenja adb in aplikacije, ki uporabljajo Shizuku, ne bodo delovale pravilno.\n\nObičajno je to omejitev mogoče odpraviti s prilagoditvijo nekaterih možnosti v »Možnostih za razvijalce«. Za podrobnosti o tem preberite pomoč.\n\nMorda boste morali znova zagnati Tsuyu, da bo operacija začela veljati.</string>
     <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">Dovoljenje adb je omejeno</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Zelo možno je, da proizvajalec vaše naprave omejuje dovoljenja adb.<p>Rešitev za vaš sistem je morda v <b><a href=\"%1$s\">tem dokumentu</a></b>.]]></string>
-    <string name="app_management_item_summary_requires_root">* zahteva, da Shizuku teče s root-om</string>
+    <string name="app_management_item_summary_requires_root">* zahteva, da Tsuyu teče s root-om</string>
     <string name="app_management_toggle_all">Preklopi vse</string>
     <!-- Terminal -->
-    <string name="home_terminal_title">Uporaba Shizukuja v terminalskih aplikacijah</string>
+    <string name="home_terminal_title">Uporaba Tsuyuja v terminalskih aplikacijah</string>
     <string name="home_terminal_description">Zaženite ukaze lupine v terminalskih aplikacijah prek
-        Shizukuja</string>
+        Tsuyuja</string>
     <string name="terminal_tutorial_miui">Uporabniki so poročali, da MIUI krši ogrodje za dostop do
         shrambe, ki ga uporablja funkcija izvoza.</string>
     <string name="terminal_tutorial_miui_2">Če uporabljate MIUI, boste morda morali datoteko izvleči
@@ -159,17 +159,17 @@
         ponovno avtorizirati omrežje tako, da tapnete »Dovoli«, ko se pojavi okno za avtorizacijo.</string>
     <string name="settings_use_system_color">Uporabi sistemsko barvo teme</string>
     <string name="settings_watchdog">Nadzorni pes</string>
-    <string name="settings_watchdog_summary">Samodejni ponovni zagon Shizukuja, če se sesuje</string>
+    <string name="settings_watchdog_summary">Samodejni ponovni zagon Tsuyuja, če se sesuje</string>
     <string name="settings_tcp_mode">Način TCP</string>
-    <string name="settings_tcp_mode_summary">"Omogoča Shizuku, da se ponovno zažene brez Wi-Fi-ja.
-        (Shizuku je morala enkrat začeti od ponovnega zagona)"</string>
+    <string name="settings_tcp_mode_summary">"Omogoča Tsuyu, da se ponovno zažene brez Wi-Fi-ja.
+        (Tsuyu je morala enkrat začeti od ponovnega zagona)"</string>
     <string name="settings_tcp_mode_dialog_close_port">"Vrata TCP bodo takoj zaprta. Za ponovni
         vklop načina TCP boste potrebovali Wi-Fi. Želite nadaljevati?"</string>
     <string name="settings_tcp_mode_closing_port">Zapiranje TCP vrat ...</string>
     <string name="settings_restart_dialog_title">Potreben je ponovni zagon</string>
-    <string name="settings_restart_dialog_message">Shizuku mora začeti znova, da lahko uporabi to
+    <string name="settings_restart_dialog_message">Tsuyu mora začeti znova, da lahko uporabi to
         nastavitev.</string>
-    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Wi-Fi je obvezen. Shizuku bo še naprej delovala in počakala na Wi-Fi povezavo, preden se bo v ozadju ponovno zagnala.</b>]]></string>
+    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Wi-Fi je obvezen. Tsuyu bo še naprej delovala in počakala na Wi-Fi povezavo, preden se bo v ozadju ponovno zagnala.</b>]]></string>
     <string name="settings_tcp_port">TCP priključek</string>
     <string name="settings_tcp_port_default">Privzeto (5555)</string>
     <string name="settings_tcp_port_hint">Pustite prazno za privzeto (5555)</string>
@@ -211,7 +211,7 @@
     <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">Ni najdene aplikacije za e-pošto</string>
-    <string name="toast_shizuku_already_starting">Shizuku že začne v ozadju</string>
+    <string name="toast_shizuku_already_starting">Tsuyu že začne v ozadju</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Tema</string>
     <string name="dark_theme_off">Vedno svetloba</string>
@@ -221,12 +221,12 @@
     <string name="about_dialog_button_close">Blizu</string>
     <string name="about_view_source_code"><![CDATA[Poglej izvorno kodo na %s]]></string>
     <!-- Start/Stop -->
-    <string name="action_stop">Ustavi Shizuku</string>
-    <string name="dialog_stop_message">Storitev Shizuku bo bila ustavljena.</string>
+    <string name="action_stop">Ustavi Tsuyu</string>
+    <string name="dialog_stop_message">Storitev Tsuyu bo bila ustavljena.</string>
     <!-- Notification -->
     <string name="notification_channel_service_status">Status zagona storitve</string>
-    <string name="notification_service_starting">Storitev Shizuku se zaganja…</string>
-    <string name="notification_service_start_failed">Zagon storitve Shizuku ni uspel.</string>
+    <string name="notification_service_starting">Storitev Tsuyu se zaganja…</string>
+    <string name="notification_service_start_failed">Zagon storitve Tsuyu ni uspel.</string>
     <string name="notification_service_start_no_root">Neuspešna zahteva za root dovoljenje.</string>
     <string name="notification_working">V teku…</string>
     <string name="notification_channel_adb_pairing">Seznanjanje brezžičnega razhroščevanja</string>
@@ -237,12 +237,12 @@
     <string name="notification_adb_pairing_stop_searching">Ustavi iskanje</string>
     <string name="notification_adb_pairing_working_title">Seznanitev v teku</string>
     <string name="notification_adb_pairing_succeed_title">Seznanitev uspešna</string>
-    <string name="notification_adb_pairing_succeed_text">Storitev Shizuku lahko začnete zdaj.</string>
+    <string name="notification_adb_pairing_succeed_text">Storitev Tsuyu lahko začnete zdaj.</string>
     <string name="notification_adb_pairing_failed_title">Seznanjanje ni uspelo</string>
     <string name="notification_adb_pairing_retry">Poskusi znova</string>
     <!-- Permission related, appears in system permission UI -->
-    <string name="permission_label">dostop do Shizuku</string>
-    <string name="permission_description">Dovoli aplikaciji uporabo Shizukuja.</string>
+    <string name="permission_label">dostop do Tsuyu</string>
+    <string name="permission_description">Dovoli aplikaciji uporabo Tsuyuja.</string>
     <string name="permission_warning_template"><![CDATA[Dovoli <b>%1$s</b> do %2$s?]]></string>
     <string name="grant_dialog_button_allow_always">Dovoli ves čas</string>
     <string name="grant_dialog_button_deny">"Zavrni"</string>
@@ -263,7 +263,7 @@
     <!-- Watchdog -->
     <string name="watchdog_running">Watchdog teče</string>
     <string name="watchdog_turn_off">Izklop</string>
-    <string name="watchdog_shizuku_crashed_title">Shizuku je pred kratkim doživela nesrečo</string>
+    <string name="watchdog_shizuku_crashed_title">Tsuyu je pred kratkim doživela nesrečo</string>
     <string name="watchdog_shizuku_crashed_text">Watchdog je ponovno zagnal storitev. Tapnite, da
         izveste o možnih popravkih za preprečevanje prihodnjih zrušitev.</string>
     <string name="watchdog_shizuku_crashed_action_turn_off_alerts">Izklopite opozorila</string>
@@ -278,7 +278,7 @@
     <string name="dialog_legacy_not_support_title">%1$s ne podpira sodobnega jezika Shizuku</string>
     <string name="dialog_legacy_not_support_message"><![CDATA[Podedovana različica Shizukuja je od marca 2019 opuščena. Prav tako podedovana različica Shizukuja ne deluje na novejših sistemih Android.<p>Za posodobitev prosite razvijalca <b>%1$s</b> .]]></string>
     <string name="dialog_requesting_legacy_title">%1$s zahteva starejšo različico Shizukuja</string>
-    <string name="dialog_requesting_legacy_message"><![CDATA[<b>%1$s</b> ima podporo za sodoben Shizuku, vendar zahteva starejši Shizuku. To je morda zato, ker Shizuku ne deluje, preverite v aplikaciji Shizuku.<p>Starejši Shizuku je od marca 2019 zastarel.]]></string>
+    <string name="dialog_requesting_legacy_message"><![CDATA[<b>%1$s</b> ima podporo za sodoben Shizuku, vendar zahteva starejši Shizuku. To je morda zato, ker Tsuyu ne deluje, preverite v aplikaciji Tsuyu.<p>Starejši Shizuku je od marca 2019 zastarel.]]></string>
     <string name="dialog_requesting_legacy_button_open_shizuku">Odpri Shizuku</string>
     <string name="wadb_notification_attempt_now">Poskusite zdaj</string>
 </resources>

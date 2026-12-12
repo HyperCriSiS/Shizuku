@@ -8,7 +8,7 @@
     <string name="home_status_service_version_update"><![CDATA[Verzija %2$s, %1$s<br>Počni ispočetka zbog ažuriranja na verziju%3$s]]></string>
     <!-- Home - Adb -->
     <string name="home_adb_title"><![CDATA[Pokreni uz pomoć konekcije preko računara]]></string>
-    <string name="home_adb_description"><![CDATA[Za uređaje koji nisu root-ovani, potrebno je izvršiti adb komandu radi pokretanja Shizuku aplikacije (zahteva konekciju sa računarom). Ovaj proces je neophodno svaki put ponoviti nakon restarta uređaja. Molim Vas <b><a href="%1$s">pročitajte pomoć </a></b>.]]></string>
+    <string name="home_adb_description"><![CDATA[Za uređaje koji nisu root-ovani, potrebno je izvršiti adb komandu radi pokretanja Tsuyu aplikacije (zahteva konekciju sa računarom). Ovaj proces je neophodno svaki put ponoviti nakon restarta uređaja. Molim Vas <b><a href="%1$s">pročitajte pomoć </a></b>.]]></string>
     <string name="home_adb_button_view_help">Pročitajte pomoć</string>
     <string name="home_adb_button_view_command">Pregled komande</string>
     <string name="home_adb_dialog_view_command_message"><![CDATA[<font face="monospace">%1$s</font><br><br>* Постоје још нека разматрања, молимо вас да прво потврдите да сте прочитали помоћ.]]></string>
@@ -16,7 +16,7 @@
     <string name="home_adb_dialog_view_command_button_send">Pošalji</string>
     <!-- Home - Wireless Adb -->
     <string name="home_wireless_adb_title"><![CDATA[Pokreni preko Bežičnog otklanjanja grešaka]]></string>
-    <string name="home_wireless_adb_description"><![CDATA[Za Android verziju softvera 11 i više, možete omogućavanjem rada režima Bežičnog otklanjanja grešaka pokrenuti Shizuku aplikaciju direktno sa Vašeg  telefona, zaobilazeći konekciju sa računarom.<p> Molimo Vas, najpre pogledajte vodič Korak-po-korak.]]></string>
+    <string name="home_wireless_adb_description"><![CDATA[Za Android verziju softvera 11 i više, možete omogućavanjem rada režima Bežičnog otklanjanja grešaka pokrenuti Tsuyu aplikaciju direktno sa Vašeg  telefona, zaobilazeći konekciju sa računarom.<p> Molimo Vas, najpre pogledajte vodič Korak-po-korak.]]></string>
     <string name="home_wireless_adb_description_pre_11"><![CDATA[Pre Android verzije softvera 11, konekcija sa računarom bila je neophodna  u cilju omogućavanja rada režima Bežično otklanjanja grešaka.]]></string>
     <string name="home_wireless_adb_view_guide_button">Vodič Korak-po-korak</string>
     <!-- Adb -->
@@ -26,7 +26,7 @@
         se automatski onemogućava pri svakoj promeni mrežne konekcije..
         \n
         \nPrimetićete, onemogućavanjem sekcije \"Opcije programera\" ili režima \"USB otklanjanje
-        grešaka\", proces rada aplikacije Shizuku se prekida.</string>
+        grešaka\", proces rada aplikacije Tsuyu se prekida.</string>
     <string name="dialog_adb_discovery_message_toggle_wireless_debugging">Молимо вас да покушате да
         онемогућите и омогућите „Бежично отклањање грешака“ ако се претрага настави.</string>
     <string name="dialog_adb_port">Лука</string>
@@ -88,7 +88,7 @@
         стил обавештења на „Android“ из „Обавештења“ - „Тањир обавештења“ у системским подешавањима.</string>
     <string name="adb_pairing_tutorial_content_miui_2">U suprotnom, možda nećete moći da unesete kod
         za uparivanje iz obaveštenja.</string>
-    <string name="adb_pairing_tutorial_content_finish">Vratite se u Shizuku i počnite Shizuku.</string>
+    <string name="adb_pairing_tutorial_content_finish">Vratite se u Tsuyu i počnite Tsuyu.</string>
     <string name="adb_pairing_tutorial_content_network">Shizuku treba da pristupi lokalnoj mreži.
         Kontroliše se mrežnom dozvolom.</string>
     <string name="adb_pairing_tutorial_content_network_limation_not_foreground">Neki sistemi (kao
@@ -97,7 +97,7 @@
         baterije za Shizuku na takvim sistemima.</string>
     <!-- Home - Root -->
     <string name="home_root_title"><![CDATA[Покрени (за рутоване уређаје)]]></string>
-    <string name="home_root_description"><![CDATA[Ако користите Magisk, можете испробати %1$s. За root кориснике, на крају ће заменити Shizuku. Имајте на уму да постојеће апликације треба мало да се промене да би користиле %2$s.]]></string>
+    <string name="home_root_description"><![CDATA[Ако користите Magisk, можете испробати %1$s. За root кориснике, на крају ће заменити Tsuyu. Имајте на уму да постојеће апликације треба мало да се промене да би користиле %2$s.]]></string>
     <string name="home_root_button_start">Почетак</string>
     <string name="home_root_button_restart">Поново покрени</string>
     <!-- Home - Application management -->
@@ -119,7 +119,7 @@
     <string name="home_learn_more_description">Научите како да развијате уз Шизуку</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">Морате направити додатни корак</string>
-    <string name="home_adb_is_limited_description">Произвођач вашег уређаја је ограничио adb дозволе и апликације које користе Shizuku неће исправно радити.\n\nОбично се ово ограничење може уклонити подешавањем неких опција у „Опцијама за програмере“. Молимо вас да прочитате помоћ за детаље о томе како да то урадите.\n\nМожда ћете морати поново да покренете Shizuku да би операција ступила на снагу.</string>
+    <string name="home_adb_is_limited_description">Произвођач вашег уређаја је ограничио adb дозволе и апликације које користе Shizuku неће исправно радити.\n\nОбично се ово ограничење може уклонити подешавањем неких опција у „Опцијама за програмере“. Молимо вас да прочитате помоћ за детаље о томе како да то урадите.\n\nМожда ћете морати поново да покренете Tsuyu да би операција ступила на снагу.</string>
     <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">Дозвола adb-а је ограничена</string>
@@ -166,9 +166,9 @@
         потребан Wi-Fi да бисте поново укључили TCP режим. Желите ли да наставите?"</string>
     <string name="settings_tcp_mode_closing_port">Затварање TCP порта...</string>
     <string name="settings_restart_dialog_title">Потребно је поновно покретање</string>
-    <string name="settings_restart_dialog_message">Shizuku treba da se ponovo pokrene da bi se
+    <string name="settings_restart_dialog_message">Tsuyu treba da se ponovo pokrene da bi se
         primenila ova postavka.</string>
-    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Vi-Fi je potreban. Shizuku će nastaviti da radi i čekati Vi-Fi vezu pre ponovnog pokretanja u pozadini.</b>]]></string>
+    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Vi-Fi je potreban. Tsuyu će nastaviti da radi i čekati Vi-Fi vezu pre ponovnog pokretanja u pozadini.</b>]]></string>
     <string name="settings_tcp_port">ТЦП порт</string>
     <string name="settings_tcp_port_default">Подразумевано (5555)</string>
     <string name="settings_tcp_port_hint">Оставите празно да бисте користили подразумевано (5555)</string>

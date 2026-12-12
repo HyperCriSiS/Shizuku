@@ -23,13 +23,13 @@ class BugReportDialog : DialogFragment() {
         binding = BugReportDialogBinding.inflate(layoutInflater)
 
         val updateLink = getString(R.string.bug_report_dialog_link_update)
-            .asLink("https://github.com/HyperCriSiS/Shizuku/releases/latest")
+            .asLink("https://github.com/HyperCriSiS/Tsuyu/releases/latest")
 
         val wikiLink = getString(R.string.bug_report_dialog_link_wiki)
             .asLink("https://github.com/thedjchi/Shizuku/wiki#troubleshooting")
 
         val issuesLink = getString(R.string.bug_report_dialog_link_issues)
-            .asLink("https://github.com/HyperCriSiS/Shizuku/issues")
+            .asLink("https://github.com/HyperCriSiS/Tsuyu/issues")
 
         binding.apply {
             updateText.applyTemplateArgs(updateLink)
@@ -42,7 +42,7 @@ class BugReportDialog : DialogFragment() {
             .setTitle(R.string.settings_report_bug)
             .setView(binding.root)
             .setPositiveButton("GitHub") { _, _ ->
-                CustomTabsHelper.launchUrlOrCopy(context, "https://github.com/HyperCriSiS/Shizuku/issues/new/choose")
+                CustomTabsHelper.launchUrlOrCopy(context, "https://github.com/HyperCriSiS/Tsuyu/issues/new/choose")
             }
             .setNeutralButton(android.R.string.cancel) { dialog, _ ->
                 dialog.cancel()

@@ -1,5 +1,9 @@
 # Agent notes
 
+- Language for code, comments, UI texts, commits and docs: American English.
+- The app is called Tsuyu. The package name `moe.shizuku.privileged.api` and the term "Shizuku" for the service stay, so client apps keep working.
+- `api` is a submodule that points at thedjchi/Shizuku-API.
+
 ## Upstream automation
 
 | Upstream | Kind | Intake | Release |
@@ -12,3 +16,29 @@
 - Recovery: run Upstream watch by hand (`workflow_dispatch`) after updating `.github/upstream-reviewed`.
 - Pause: repository variable `UPSTREAM_WATCH_PAUSED` set to `true`.
 - Releases go through `.github/workflows/app.yml` and need confirmation.
+
+## README style
+
+- Centered icon on top, title, bold tagline, one badge row (at most six).
+- Every `##` heading starts with an emoji. Fixed ones: ✨ Features,
+  📦 Installation, 🚀 Usage, ⚙️ Configuration, 🖼️ Screenshots,
+  🩺 Troubleshooting, 💬 Support, 🙏 Credits, 📄 License. Other sections get
+  a fitting emoji of their own, never one twice per file.
+- Install path first, features as bullets, configuration as a table, one
+  screenshot when there is a UI, GitHub alerts for warnings.
+
+## Verified for real
+
+A change counts as checked only when:
+
+1. `./gradlew :manager:testDebugUnitTest :manager:assembleDebug` passes.
+2. The debug APK was installed on an emulator or device and every touched
+   screen or flow was exercised there.
+
+## Branches and releases
+
+- Default branch: `master`. Pull requests are squash merged.
+- A change to the README alone is pushed straight to `master`, without a pull request.
+- A release is cut by running `.github/workflows/app.yml` by hand. It tags the
+  version, signs the APK with the repository secrets and creates a draft
+  release. Releases need the owner's approval first.

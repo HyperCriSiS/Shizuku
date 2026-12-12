@@ -31,6 +31,10 @@ Everything from thedjchi's fork, such as start on boot, TCP mode, the watchdog, 
 
 ## 📦 Installation
 
+[<img src="docs/badge_obtainium.png" alt="Get it on Obtainium" height="48">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22moe.shizuku.privileged.api%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FHyperCriSiS%2FTsuyu%22%2C%22author%22%3A%22HyperCriSiS%22%2C%22name%22%3A%22Tsuyu%22%7D)
+
+Obtainium installs Tsuyu from the releases of this repository and keeps it up to date. To install by hand:
+
 1. Download the APK from the [latest release](https://github.com/HyperCriSiS/Tsuyu/releases/latest).
 2. Uninstall Shizuku if it is installed.
 3. Install the APK and start it once over wireless debugging, root or a computer.

@@ -8,7 +8,7 @@
     <string name="home_status_service_version_update"><![CDATA[ვერსია %2$s, %1$s<br>თავიდან დაიწყეთ ვერსიაზე განახლებისთვის %3$s]]></string>
     <!-- Home - Adb -->
     <string name="home_adb_title"><![CDATA[დაიწყე კომპიუტერთან დაკავშირებით]]></string>
-    <string name="home_adb_description"><![CDATA[არა დარუთული მოწყობილობებისთვის, Shizuku რომ ჩართო შენ გჭირდება ადბ-ს გამოყენება(საჭიროებს კომპიუტერთან კავშირს). ეს პროცესი უნდა გაიმეოროთ თქვენი მოწყობილობის ყოველ გადატვირთვაზე. გთხოვთ <b><a href="%1$s">წაიკითხოთ დახმარება</a></b>.]]></string>
+    <string name="home_adb_description"><![CDATA[არა დარუთული მოწყობილობებისთვის, Tsuyu რომ ჩართო შენ გჭირდება ადბ-ს გამოყენება(საჭიროებს კომპიუტერთან კავშირს). ეს პროცესი უნდა გაიმეოროთ თქვენი მოწყობილობის ყოველ გადატვირთვაზე. გთხოვთ <b><a href="%1$s">წაიკითხოთ დახმარება</a></b>.]]></string>
     <string name="home_adb_button_view_help">წაიკითხეთ დახმარება</string>
     <string name="home_adb_button_view_command">ბრძანების ნახვა</string>
     <string name="home_adb_dialog_view_command_message"><![CDATA[<font face="monospace">%1$s</font><br><br>* არსებობს სხვა მოსაზრებები, გთხოვთ, დაადასტუროთ, რომ ჯერ წაიკითხეთ დახმარება.]]></string>
@@ -16,7 +16,7 @@
     <string name="home_adb_dialog_view_command_button_send">გამოწერა</string>
     <!-- Home - Wireless Adb -->
     <string name="home_wireless_adb_title"><![CDATA[დაიწყეთ უსადენო გამართვის საშუალებით]]></string>
-    <string name="home_wireless_adb_description"><![CDATA[Android 11-ზე ან ზემოთ, შეგიძლიათ ჩართოთ უსადენო გამართვა და გაუშვათ Shizuku პირდაპირ თქვენი მოწყობილობიდან, კომპიუტერთან დაკავშირების გარეშე.<p>გთხოვთ, ჯერ ნახოთ ნაბიჯ-ნაბიჯ სახელმძღვანელო.]]></string>
+    <string name="home_wireless_adb_description"><![CDATA[Android 11-ზე ან ზემოთ, შეგიძლიათ ჩართოთ უსადენო გამართვა და გაუშვათ Tsuyu პირდაპირ თქვენი მოწყობილობიდან, კომპიუტერთან დაკავშირების გარეშე.<p>გთხოვთ, ჯერ ნახოთ ნაბიჯ-ნაბიჯ სახელმძღვანელო.]]></string>
     <string name="home_wireless_adb_description_pre_11"><![CDATA[Android 11-მდე კომპიუტერთან დაკავშირება საჭიროა უკაბელო გამართვის გასააქტიურებლად.]]></string>
     <string name="home_wireless_adb_view_guide_button">ნაბიჯ-ნაბიჯ სახელმძღვანელო</string>
     <!-- Adb -->
@@ -24,7 +24,7 @@
     <string name="dialog_adb_discovery_message">გთხოვთ, ჩართოთ \"უსადენო გამართვა\" \"დეველოპერის
         პარამეტრები\". \"უსადენო გამართვა\" ავტომატურად გამორთულია ქსელის
         ცვლილებისას.\n\nგაითვალისწინეთ, არ გამორთოთ \"დეველოპერის პარამეტრები\" ან \"USB გამართვა\",
-        თორემ Shizuku შეჩერდება.</string>
+        თორემ Tsuyu შეჩერდება.</string>
     <string name="dialog_adb_discovery_message_toggle_wireless_debugging">გთხოვთ, სცადოთ გამორთოთ და
         ჩართოთ \"უსადენო გამართვა\", თუ ის აგრძელებს ძიებას.</string>
     <string name="dialog_adb_port">პორტი</string>
@@ -99,7 +99,7 @@
         ფუნქციები Shizuku-სთვის ასეთ სისტემებზე.</string>
     <!-- Home - Root -->
     <string name="home_root_title"><![CDATA[დაწყება (rooted მოწყობილობებისთვის)]]></string>
-    <string name="home_root_description"><![CDATA[თუ Magisk-ს იყენებთ, შეგიძლიათ სცადოთ %1$s. root მომხმარებლებისთვის ის საბოლოოდ ჩაანაცვლებს Shizuku-ს. გაითვალისწინეთ, რომ არსებული აპლიკაციები %2$s-ის გამოსაყენებლად ცოტა უნდა შეიცვალოს.]]></string>
+    <string name="home_root_description"><![CDATA[თუ Magisk-ს იყენებთ, შეგიძლიათ სცადოთ %1$s. root მომხმარებლებისთვის ის საბოლოოდ ჩაანაცვლებს Tsuyu-ს. გაითვალისწინეთ, რომ არსებული აპლიკაციები %2$s-ის გამოსაყენებლად ცოტა უნდა შეიცვალოს.]]></string>
     <string name="home_root_button_start">დაწყება</string>
     <string name="home_root_button_restart">გადატვირთვა</string>
     <!-- Home - Application management -->
@@ -112,7 +112,7 @@
     <string name="home_app_management_empty">აპლიკაციები, რომლებმაც მოითხოვეს ან გამოაცხადეს
         Shizuku-ს ნებართვა, გამოჩნდება აქ.</string>
     <!-- Home - Automation -->
-    <string name="home_automation_title">აკონტროლეთ Shizuku ავტომატიზაციის აპლიკაციებით</string>
+    <string name="home_automation_title">აკონტროლეთ Tsuyu ავტომატიზაციის აპლიკაციებით</string>
     <string name="home_automation_button_view_intents">ხედვის განზრახვები</string>
     <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
@@ -120,17 +120,17 @@
     <string name="home_learn_more_description">ისწავლეთ როგორ განვითარდეთ Shizuku-სთან ერთად</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">თქვენ უნდა გადადგათ დამატებითი ნაბიჯი</string>
-    <string name="home_adb_is_limited_description">თქვენი მოწყობილობის მწარმოებელმა შეზღუდა adb ნებართვები და აპლიკაციები, რომლებიც იყენებენ Shizuku-ს, არ იმუშავებენ გამართულად.\n\nჩვეულებრივ, ეს შეზღუდვა შეიძლება მოიხსნას \"დეველოპერის ოფციებში\" ზოგიერთი ვარიანტის კორექტირებით. გთხოვთ, წაიკითხოთ დახმარება დეტალებისთვის, თუ როგორ უნდა გააკეთოთ ეს.\n\nშეიძლება დაგჭირდეთ Shizuku-ს გადატვირთვა, რომ ოპერაცია ძალაში შევიდეს.</string>
+    <string name="home_adb_is_limited_description">თქვენი მოწყობილობის მწარმოებელმა შეზღუდა adb ნებართვები და აპლიკაციები, რომლებიც იყენებენ Shizuku-ს, არ იმუშავებენ გამართულად.\n\nჩვეულებრივ, ეს შეზღუდვა შეიძლება მოიხსნას \"დეველოპერის ოფციებში\" ზოგიერთი ვარიანტის კორექტირებით. გთხოვთ, წაიკითხოთ დახმარება დეტალებისთვის, თუ როგორ უნდა გააკეთოთ ეს.\n\nშეიძლება დაგჭირდეთ Tsuyu-ს გადატვირთვა, რომ ოპერაცია ძალაში შევიდეს.</string>
     <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">ADB-ის ნებართვა შეზღუდულია</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[ძალიან შესაძლებელია, რომ თქვენი მოწყობილობის მწარმოებელმა შეზღუდოს adb-ის ნებართვა.<p>შეიძლება არსებობდეს გამოსავალი თქვენი სისტემისთვის <b><a href=\"%1$s\">ეს დოკუმენტი</a></b>.]]></string>
-    <string name="app_management_item_summary_requires_root">* მოითხოვს Shizuku გადის root</string>
+    <string name="app_management_item_summary_requires_root">* მოითხოვს Tsuyu გადის root</string>
     <string name="app_management_toggle_all">ყველაფრის გადართვა</string>
     <!-- Terminal -->
-    <string name="home_terminal_title">გამოიყენეთ Shizuku ტერმინალის აპებში</string>
+    <string name="home_terminal_title">გამოიყენეთ Tsuyu ტერმინალის აპებში</string>
     <string name="home_terminal_description">ტერმინალის აპლიკაციებში shell ბრძანებების გაშვება
-        Shizuku-ს მეშვეობით</string>
+        Tsuyu-ს მეშვეობით</string>
     <string name="terminal_tutorial_miui">მომხმარებლებმა განაცხადეს, რომ MIUI არღვევს Storage Access
         Framework-ს, რომელსაც ექსპორტის ფუნქცია იყენებს.</string>
     <string name="terminal_tutorial_miui_2">თუ MIUI-ს იყენებთ, შესაძლოა ფაილის ამოღება Shizuku-ს APK
@@ -159,17 +159,17 @@
         ფანჯარა გამოჩნდება.</string>
     <string name="settings_use_system_color">გამოიყენეთ სისტემის თემის ფერი</string>
     <string name="settings_watchdog">მაკონტროლებელი</string>
-    <string name="settings_watchdog_summary">ავტომატური გადატვირთვა Shizuku-სთვის, თუ ის გაითიშება</string>
+    <string name="settings_watchdog_summary">ავტომატური გადატვირთვა Tsuyu-სთვის, თუ ის გაითიშება</string>
     <string name="settings_tcp_mode">TCP რეჟიმი</string>
-    <string name="settings_tcp_mode_summary">"საშუალებას აძლევს Shizuku-ს გადატვირთოს Wi-Fi-ის
+    <string name="settings_tcp_mode_summary">"საშუალებას აძლევს Tsuyu-ს გადატვირთოს Wi-Fi-ის
         გარეშე. (შიზუკუ გადატვირთვის შემდეგ ერთხელ უნდა დაიწყოს)"</string>
     <string name="settings_tcp_mode_dialog_close_port">"TCP პორტი დაუყოვნებლივ დაიხურება. TCP
         რეჟიმის ხელახლა ჩასართავად Wi-Fi დაგჭირდებათ. გსურთ გაგრძელება?"</string>
     <string name="settings_tcp_mode_closing_port">TCP პორტის დახურვა...</string>
     <string name="settings_restart_dialog_title">გადატვირთვა აუცილებელია</string>
-    <string name="settings_restart_dialog_message">ამ პარამეტრის გამოსაყენებლად Shizuku-ს
+    <string name="settings_restart_dialog_message">ამ პარამეტრის გამოსაყენებლად Tsuyu-ს
         გადატვირთვაა საჭირო.</string>
-    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>საჭიროა Wi-Fi. Shizuku გააგრძელებს მუშაობას და დაელოდება Wi-Fi კავშირს, სანამ ფონურ რეჟიმში გადაიტვირთება.</b>]]></string>
+    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>საჭიროა Wi-Fi. Tsuyu გააგრძელებს მუშაობას და დაელოდება Wi-Fi კავშირს, სანამ ფონურ რეჟიმში გადაიტვირთება.</b>]]></string>
     <string name="settings_tcp_port">TCP პორტი</string>
     <string name="settings_tcp_port_default">ნაგულისხმევი (5555)</string>
     <string name="settings_tcp_port_hint">დატოვე ცარიელი ნაგულისხმევი გამოსაყენებლად (5555)</string>
@@ -211,7 +211,7 @@
     <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">ელ.ფოსტის აპი ვერ მოიძებნა</string>
-    <string name="toast_shizuku_already_starting">Shizuku უკვე იწყება ფონზე</string>
+    <string name="toast_shizuku_already_starting">Tsuyu უკვე იწყება ფონზე</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">თემა</string>
     <string name="dark_theme_off">ყოველთვის მსუბუქი</string>
@@ -222,11 +222,11 @@
     <string name="about_view_source_code"><![CDATA[წყაროს კოდის ნახვა %s]]></string>
     <!-- Start/Stop -->
     <string name="action_stop">შეაჩერე შიზუკუ</string>
-    <string name="dialog_stop_message">Shizuku მომსახურება შეწყდება.</string>
+    <string name="dialog_stop_message">Tsuyu მომსახურება შეწყდება.</string>
     <!-- Notification -->
     <string name="notification_channel_service_status">სერვისის დაწყების სტატუსი</string>
     <string name="notification_service_starting">შიზუკუს სერვისი იწყება…</string>
-    <string name="notification_service_start_failed">Shizuku სერვისის გაშვება ვერ მოხერხდა.</string>
+    <string name="notification_service_start_failed">Tsuyu სერვისის გაშვება ვერ მოხერხდა.</string>
     <string name="notification_service_start_no_root">root ნებართვის მოთხოვნა ვერ მოხერხდა.</string>
     <string name="notification_working">სამუშაო…</string>
     <string name="notification_channel_adb_pairing">უსადენო გამართვის დაწყვილება</string>
@@ -236,13 +236,13 @@
     <string name="notification_adb_pairing_stop_searching">ძიების შეწყვეტა</string>
     <string name="notification_adb_pairing_working_title">დაწყვილება მიმდინარეობს</string>
     <string name="notification_adb_pairing_succeed_title">დაწყვილება წარმატებით</string>
-    <string name="notification_adb_pairing_succeed_text">თქვენ შეგიძლიათ დაიწყოთ Shizuku სერვისი
+    <string name="notification_adb_pairing_succeed_text">თქვენ შეგიძლიათ დაიწყოთ Tsuyu სერვისი
         ახლავე.</string>
     <string name="notification_adb_pairing_failed_title">დაწყვილება ვერ მოხერხდა</string>
     <string name="notification_adb_pairing_retry">ხელახლა სცადეთ</string>
     <!-- Permission related, appears in system permission UI -->
-    <string name="permission_label">წვდომა Shizuku</string>
-    <string name="permission_description">მიეცით აპს საშუალება გამოიყენოს Shizuku.</string>
+    <string name="permission_label">წვდომა Tsuyu</string>
+    <string name="permission_description">მიეცით აპს საშუალება გამოიყენოს Tsuyu.</string>
     <string name="permission_warning_template"><![CDATA[ნება დართეთ <b>%1$s</b> მდე %2$s?]]></string>
     <string name="grant_dialog_button_allow_always">ნება დართეთ ყველა დროის</string>
     <string name="grant_dialog_button_deny">"უარყოფა"</string>

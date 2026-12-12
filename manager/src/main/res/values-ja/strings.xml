@@ -8,7 +8,7 @@
     <string name="home_status_service_version_update"><![CDATA[バージョン %2$s, %1$s<br>バージョン %3$s にアップデートするには、再度起動してください]]></string>
     <!-- Home - Adb -->
     <string name="home_adb_title"><![CDATA[コンピュータに接続して開始する]]></string>
-    <string name="home_adb_description"><![CDATA[root権限を持たないデバイスの場合、adbを使ってShizukuを起動する必要があります（コンピュータへの接続が必要）。この作業は、端末を再起動するたびに繰り返す必要があります。<b><a href="%1$s">詳しくはヘルプをお読みください</a></b>。]]></string>
+    <string name="home_adb_description"><![CDATA[root権限を持たないデバイスの場合、adbを使ってTsuyuを起動する必要があります（コンピュータへの接続が必要）。この作業は、端末を再起動するたびに繰り返す必要があります。<b><a href="%1$s">詳しくはヘルプをお読みください</a></b>。]]></string>
     <string name="home_adb_button_view_help">ヘルプ</string>
     <string name="home_adb_button_view_command">コマンドを表示する</string>
     <string name="home_adb_dialog_view_command_message"><![CDATA[<font face=monospace>%1$s</font><br><br>* 他にもいくつか注意点がありますので、まずはヘルプを読んで確認してください。]]></string>
@@ -16,14 +16,14 @@
     <string name="home_adb_dialog_view_command_button_send">送信</string>
     <!-- Home - Wireless Adb -->
     <string name="home_wireless_adb_title"><![CDATA[ワイヤレスデバッグで開始]]></string>
-    <string name="home_wireless_adb_description"><![CDATA[Android 11以上ではワイヤレスデバッグを有効にして、コンピュータに接続することなくデバイスから直接Shizukuを起動できます。<p>詳しくはガイドをご覧ください。]]></string>
+    <string name="home_wireless_adb_description"><![CDATA[Android 11以上ではワイヤレスデバッグを有効にして、コンピュータに接続することなくデバイスから直接Tsuyuを起動できます。<p>詳しくはガイドをご覧ください。]]></string>
     <string name="home_wireless_adb_description_pre_11"><![CDATA[Android 11以前では、ワイヤレスデバッグを有効にするためにパソコンとの接続が必要です。]]></string>
     <string name="home_wireless_adb_view_guide_button">ガイド</string>
     <!-- Adb -->
     <string name="dialog_adb_discovery">ワイヤレスデバッグサービスの検索</string>
     <string name="dialog_adb_discovery_message">「開発者向けオプション」で「ワイヤレスデバッグ」を有効にしてください。ネットワークが変更されると、「ワイヤレスデバッグ」は自動的に無効になります。
         \n
-        \n注意:「開発者向けオプション」や「USBデバッグ」を無効にしないでください。無効にすると、Shizukuが停止してしまいます。</string>
+        \n注意:「開発者向けオプション」や「USBデバッグ」を無効にしないでください。無効にすると、Tsuyuが停止してしまいます。</string>
     <string name="dialog_adb_discovery_message_toggle_wireless_debugging">
         検索され続ける場合は、「ワイヤレスデバッグ」の無効化と有効化をしてみてください。</string>
     <string name="dialog_adb_port">ポート</string>
@@ -78,7 +78,7 @@
         一部のシステム(MIUIなど)は、アプリがフォアグラウンドサービスを使っていても、見えないアプリがネットワークにアクセスすることを許可しません。そのようなシステムでは、しずくのバッテリー最適化機能を無効にしてください。</string>
     <!-- Home - Root -->
     <string name="home_root_title"><![CDATA[開始(Root化された端末の場合のみ)]]></string>
-    <string name="home_root_description"><![CDATA[Magiskをお使いの場合は、 %1$sをお試しください。rootユーザーの場合、最終的にはShizukuに取って代わる予定です。ただし、既存のアプリケーションで %2$sを使用するには、少し変更が必要です。]]></string>
+    <string name="home_root_description"><![CDATA[Magiskをお使いの場合は、 %1$sをお試しください。rootユーザーの場合、最終的にはTsuyuに取って代わる予定です。ただし、既存のアプリケーションで %2$sを使用するには、少し変更が必要です。]]></string>
     <string name="home_root_button_start">開始</string>
     <string name="home_root_button_restart">再起動</string>
     <!-- Home - Application management -->
@@ -89,7 +89,7 @@
     <string name="home_app_management_view_authorized_apps"><![CDATA[タップで許可されたアプリを管理]]></string>
     <string name="home_app_management_empty">Shizuku の権限を要求または宣言したアプリがここに表示されます。</string>
     <!-- Home - Automation -->
-    <string name="home_automation_title">自動化アプリでShizukuを制御する</string>
+    <string name="home_automation_title">自動化アプリでTsuyuを制御する</string>
     <string name="home_automation_button_view_intents">インテントを表示</string>
     <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
@@ -101,16 +101,16 @@
 \n
 \n通常､ この制限は「開発者向けオプション」のいくつかの項目を調整することで解除できます。これを行う方法の詳細については､ ヘルプをお読みください。
 \n
-\n操作を有効にするために､ Shizukuを再起動する必要がある場合があります。</string>
+\n操作を有効にするために､ Tsuyuを再起動する必要がある場合があります。</string>
     <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">adbの権限が制限されています</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[端末の製造元がadbの権限を制限している可能性が高いです。<p> <b><a href="%1$s">このドキュメント</a></b>の中に、あなたのシステムに合った解決策があるかもしれません。]]></string>
-    <string name="app_management_item_summary_requires_root">* root権限でShizukuを実行する必要があります</string>
+    <string name="app_management_item_summary_requires_root">* root権限でTsuyuを実行する必要があります</string>
     <string name="app_management_toggle_all">すべて切り替え</string>
     <!-- Terminal -->
-    <string name="home_terminal_title">ターミナルアプリで「Shizuku」を利用する</string>
-    <string name="home_terminal_description">Shizuku を介してターミナルアプリでシェルコマンドを実行する</string>
+    <string name="home_terminal_title">ターミナルアプリで「Tsuyu」を利用する</string>
+    <string name="home_terminal_description">Tsuyu を介してターミナルアプリでシェルコマンドを実行する</string>
     <string name="terminal_tutorial_miui">ユーザーからは、MIUI がエクスポート機能で使用されるストレージ アクセス
         フレームワークを壊すという報告があります。</string>
     <string name="terminal_tutorial_miui_2">MIUI を使用している場合は、Shizuku の APK のアセット
@@ -136,10 +136,10 @@
         11-12のバグにより、無線デバッグは認可されたネットワークを記憶しません。\n\n再開のたびに、認証ダイアログが表示されたら「許可」をタップしてネットワークを再認証する必要があります。</string>
     <string name="settings_use_system_color">ダイナミック カラー</string>
     <string name="settings_watchdog">ウォッチドッグ</string>
-    <string name="settings_watchdog_summary">Shizukuがクラッシュした場合に自動的に再起動する</string>
+    <string name="settings_watchdog_summary">Tsuyuがクラッシュした場合に自動的に再起動する</string>
     <string name="settings_tcp_mode">TCPモード</string>
     <string name="settings_tcp_mode_summary">
-        "Wi-FiなしでShizukuを再起動できるようにします。（再起動後、Shizukuが一度起動している必要があります）"</string>
+        "Wi-FiなしでTsuyuを再起動できるようにします。（再起動後、Tsuyuが一度起動している必要があります）"</string>
     <string name="settings_tcp_mode_dialog_close_port">
         "TCPポートは直ちに閉じられます。TCPモードを再度オンにするにはWi-Fiが必要です。続行しますか？"</string>
     <string name="settings_tcp_mode_closing_port">TCP ポートを閉じています...</string>
@@ -192,12 +192,12 @@
     <string name="about_dialog_button_close">近い</string>
     <string name="about_view_source_code"><![CDATA[%sでソースコードを見る]]></string>
     <!-- Start/Stop -->
-    <string name="action_stop">Shizukuを停止する</string>
-    <string name="dialog_stop_message">Shizukuのサービスを停止します。</string>
+    <string name="action_stop">Tsuyuを停止する</string>
+    <string name="dialog_stop_message">Tsuyuのサービスを停止します。</string>
     <!-- Notification -->
     <string name="notification_channel_service_status">サービス開始状況</string>
-    <string name="notification_service_starting">Shizukuを開始しています…</string>
-    <string name="notification_service_start_failed">Shizukuを開始することができませんでした。</string>
+    <string name="notification_service_starting">Tsuyuを開始しています…</string>
+    <string name="notification_service_start_failed">Tsuyuを開始することができませんでした。</string>
     <string name="notification_service_start_no_root">root権限の要求に失敗しました。</string>
     <string name="notification_working">実行中…</string>
     <string name="notification_channel_adb_pairing">ワイヤレスデバックペアリング</string>
@@ -207,12 +207,12 @@
     <string name="notification_adb_pairing_stop_searching">探すことを停止させます</string>
     <string name="notification_adb_pairing_working_title">ペアリング中</string>
     <string name="notification_adb_pairing_succeed_title">ペアリングしました</string>
-    <string name="notification_adb_pairing_succeed_text">Shizukuサービスをスタートさせられます。</string>
+    <string name="notification_adb_pairing_succeed_text">Tsuyuサービスをスタートさせられます。</string>
     <string name="notification_adb_pairing_failed_title">ペアリングに失敗しました</string>
     <string name="notification_adb_pairing_retry">再試行</string>
     <!-- Permission related, appears in system permission UI -->
-    <string name="permission_label">Shizukuにアクセスする</string>
-    <string name="permission_description">アプリでShizukuの使用を許可します。</string>
+    <string name="permission_label">Tsuyuにアクセスする</string>
+    <string name="permission_description">アプリでTsuyuの使用を許可します。</string>
     <string name="permission_warning_template"><![CDATA[<b>%1$s</b> に「%2$s」を許可しますか？]]></string>
     <string name="grant_dialog_button_allow_always">常に許可</string>
     <string name="grant_dialog_button_deny">"許可しない"</string>
@@ -246,7 +246,7 @@
     <string name="dialog_legacy_not_support_title">%1$s は最新の Shizuku をサポートしていません</string>
     <string name="dialog_legacy_not_support_message"><![CDATA[古いバージョンのShizukuは2019年3月より非推奨となりました。また、古いバージョンのShizukuは新しいAndroidシステムでは動作しません。<p><b>%1$s</b>の開発者にアップデートを依頼してください。]]></string>
     <string name="dialog_requesting_legacy_title">%1$s は古いバージョンのShizukuを要求しています</string>
-    <string name="dialog_requesting_legacy_message"><![CDATA[<b>%1$s</b>は最新のShizukuをサポートしていますが、古いバージョンのShizukuを要求しています。これは、Shizukuが実行されていない可能性があります。Shizukuアプリで確認してください。<p>古いバージョンのShizukuは2019年3月から非推奨となっています。]]></string>
+    <string name="dialog_requesting_legacy_message"><![CDATA[<b>%1$s</b>は最新のShizukuをサポートしていますが、古いバージョンのShizukuを要求しています。これは、Tsuyuが実行されていない可能性があります。Tsuyuアプリで確認してください。<p>古いバージョンのShizukuは2019年3月から非推奨となっています。]]></string>
     <string name="dialog_requesting_legacy_button_open_shizuku">Shizukuを開く</string>
     <string name="wadb_notification_attempt_now">今すぐ試す</string>
 </resources>

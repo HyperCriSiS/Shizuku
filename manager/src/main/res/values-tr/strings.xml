@@ -8,7 +8,7 @@
     <string name="home_status_service_version_update"><![CDATA[Sürüm %2$s, %1$s<br>Sürüm %3$s, güncelleştirmek için yeniden başlatın]]></string>
     <!-- Home - Adb -->
     <string name="home_adb_title"><![CDATA[Bilgisayara bağlanarak başlatın]]></string>
-    <string name="home_adb_description"><![CDATA[Rootsuz cihazlar için Shizuku’yu başlatmak için adb kullanmanız gerekir (bilgisayar bağlantısı gerektirir). Bu işlemin cihaz her yeniden başlatıldığında tekrarlanması gerekir. Lütfen <b><a href="%1$s">yardımı okuyun</a></b>.]]></string>
+    <string name="home_adb_description"><![CDATA[Rootsuz cihazlar için Tsuyu’yu başlatmak için adb kullanmanız gerekir (bilgisayar bağlantısı gerektirir). Bu işlemin cihaz her yeniden başlatıldığında tekrarlanması gerekir. Lütfen <b><a href="%1$s">yardımı okuyun</a></b>.]]></string>
     <string name="home_adb_button_view_help">Yardımı oku</string>
     <string name="home_adb_button_view_command">Komutu görüntüle</string>
     <string name="home_adb_dialog_view_command_message"><![CDATA[<font face=monospace>%1$s</font><br><br>* Başka hususlar da var, lütfen önce yardımı okuduğunuzu onaylayın.]]></string>
@@ -16,7 +16,7 @@
     <string name="home_adb_dialog_view_command_button_send">Gönder</string>
     <!-- Home - Wireless Adb -->
     <string name="home_wireless_adb_title"><![CDATA[Kablosuz hata ayıklama ile başlat]]></string>
-    <string name="home_wireless_adb_description"><![CDATA[Android 11 ve üzeri sürümlerde, Kablosuz hata ayıklama ve Shizuku\'yu cihazınızdan bir bilgisayara bağlanmadan direkt aktif edebilirsiniz.<p>Lütfen öncelikle adım adım kılavuz\'u inceleyin.]]></string>
+    <string name="home_wireless_adb_description"><![CDATA[Android 11 ve üzeri sürümlerde, Kablosuz hata ayıklama ve Tsuyu\'yu cihazınızdan bir bilgisayara bağlanmadan direkt aktif edebilirsiniz.<p>Lütfen öncelikle adım adım kılavuz\'u inceleyin.]]></string>
     <string name="home_wireless_adb_description_pre_11"><![CDATA[Android 11 ve önceki sürümlerde, Kablosuz hata ayıklama’yı aktif etmek için bir bilgisayara bağlanmak gereklidir.]]></string>
     <string name="home_wireless_adb_view_guide_button">Adım adım kılavuz</string>
     <!-- Adb -->
@@ -25,7 +25,7 @@
         hata ayıklama\"yı etkinleştirin. Ağ değiştiğinde \"kablosuz hata ayıklama\" otomatik olarak
         devre dışı bırakılır.
         \n
-        \nNot, \"Geliştirici seçenekleri\" veya \"USB hata ayıklama\" devre dışı bırakmayın, Shizuku
+        \nNot, \"Geliştirici seçenekleri\" veya \"USB hata ayıklama\" devre dışı bırakmayın, Tsuyu
         durdurulur.</string>
     <string name="dialog_adb_discovery_message_toggle_wireless_debugging">Eğer sürekli arıyorsa
         lütfen \"Wireless Debugging\" ayarını kapatıp açmayı deneyin.</string>
@@ -91,7 +91,7 @@
         gerekebilir.</string>
     <string name="adb_pairing_tutorial_content_miui_2">Aksi takdirde, bildirimden eşleştirme kodunu
         giremeyebilirsiniz.</string>
-    <string name="adb_pairing_tutorial_content_finish">Shizuku\'ya geri dön ve Shizuku\'yu başlat.</string>
+    <string name="adb_pairing_tutorial_content_finish">Tsuyu\'ya geri dön ve Tsuyu\'yu başlat.</string>
     <string name="adb_pairing_tutorial_content_network">Shizuku\'nun yerel ağa erişmesi gerekiyor.
         Ağ izniyle kontrol edilir.</string>
     <string name="adb_pairing_tutorial_content_network_limation_not_foreground">Bazı sistemler
@@ -100,7 +100,7 @@
         özelliklerini devre dışı bırakın.</string>
     <!-- Home - Root -->
     <string name="home_root_title"><![CDATA[Başlat (rootlu cihazlar için)]]></string>
-    <string name="home_root_description"><![CDATA[Magisk kullanıyorsanız, %1$skomutunu deneyebilirsiniz. Kök kullanıcılar için, sonunda Shizuku\'nun yerini alacaktır. Mevcut uygulamaların %2$skomutunu kullanabilmesi için biraz değişiklik yapılması gerektiğini unutmayın.]]></string>
+    <string name="home_root_description"><![CDATA[Magisk kullanıyorsanız, %1$skomutunu deneyebilirsiniz. Kök kullanıcılar için, sonunda Tsuyu\'nun yerini alacaktır. Mevcut uygulamaların %2$skomutunu kullanabilmesi için biraz değişiklik yapılması gerektiğini unutmayın.]]></string>
     <string name="home_root_button_start">Başlat</string>
     <string name="home_root_button_restart">Yeniden başlat</string>
     <!-- Home - Application management -->
@@ -113,7 +113,7 @@
     <string name="home_app_management_empty">Shizuku iznini talep eden veya beyan eden uygulamalar
         burada gösterilecektir.</string>
     <!-- Home - Automation -->
-    <string name="home_automation_title">Shizuku\'yu otomasyon uygulamalarıyla kontrol edin</string>
+    <string name="home_automation_title">Tsuyu\'yu otomasyon uygulamalarıyla kontrol edin</string>
     <string name="home_automation_button_view_intents">Görünüm amaçları</string>
     <!-- Home - Stealth mode -->
     <!-- Home - Learn more -->
@@ -125,17 +125,17 @@
 \n 
 \nGenellikle, bu kısıtlama \"Geliştirici seçenekleri\"ndeki bazı ayarlar değiştirilerek kaldırılabilir. Bunun nasıl yapılacağına ilişkin ayrıntılar için lütfen yardımı okuyun. 
 \n 
-\nİşlemin etkili olabilmesi için Shizuku yeniden başlatılmalı.</string>
+\nİşlemin etkili olabilmesi için Tsuyu yeniden başlatılmalı.</string>
     <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">ADB’nin izni sınırlıdır</string>
     <string name="app_management_dialog_adb_is_limited_message"><![CDATA[Cihaz üreticinizin adb iznini sınırlaması son derece olasıdır. <p>Bu belgede<b><a href="%1$s">sisteminiz için bir çözüm olabilir</a></b>.]]></string>
-    <string name="app_management_item_summary_requires_root">* Shizuku’nun root ile çalıştırılması
+    <string name="app_management_item_summary_requires_root">* Tsuyu’nun root ile çalıştırılması
         gerekli</string>
     <string name="app_management_toggle_all">Tümünü aç/kapat</string>
     <!-- Terminal -->
-    <string name="home_terminal_title">Shizuku’yu terminal uygulamalarında kullanın</string>
-    <string name="home_terminal_description">Shizuku aracılığıyla terminal uygulamalarında kabuk
+    <string name="home_terminal_title">Tsuyu’yu terminal uygulamalarında kullanın</string>
+    <string name="home_terminal_description">Tsuyu aracılığıyla terminal uygulamalarında kabuk
         komutlarını çalıştırın</string>
     <string name="terminal_tutorial_miui">Kullanıcılar, MIUI\'nin dışa aktarma işlevi tarafından
         kullanılan Depolama Erişim Çerçevesini bozduğunu bildirdi.</string>
@@ -164,17 +164,17 @@
         açıldığında \"İzin ver\" tuşuna tıklayarak ağı yeniden yetkilendirmeniz gerekecek.</string>
     <string name="settings_use_system_color">Sistem tema rengini kullan</string>
     <string name="settings_watchdog">Bekçi köpeği</string>
-    <string name="settings_watchdog_summary">Çökerse Shizuku\'yu otomatik olarak yeniden başlat</string>
+    <string name="settings_watchdog_summary">Çökerse Tsuyu\'yu otomatik olarak yeniden başlat</string>
     <string name="settings_tcp_mode">TCP modu</string>
-    <string name="settings_tcp_mode_summary">"Shizuku'nun Wi-Fi olmadan yeniden başlatılmasına izin
-        verir. (Shizuku'nun yeniden başlatıldıktan sonra bir kez başlatılmış olması gerekir)"</string>
+    <string name="settings_tcp_mode_summary">"Tsuyu'nun Wi-Fi olmadan yeniden başlatılmasına izin
+        verir. (Tsuyu'nun yeniden başlatıldıktan sonra bir kez başlatılmış olması gerekir)"</string>
     <string name="settings_tcp_mode_dialog_close_port">"TCP portu hemen kapatılacaktır. TCP modunu
         tekrar açmak için Wi-Fi'ye ihtiyacınız olacak. Devam edilsin mi?"</string>
     <string name="settings_tcp_mode_closing_port">TCP portu kapatılıyor...</string>
     <string name="settings_restart_dialog_title">Yeniden Başlatma Gerekli</string>
-    <string name="settings_restart_dialog_message">Shizuku\'nun bu ayarı uygulayabilmesi için
+    <string name="settings_restart_dialog_message">Tsuyu\'nun bu ayarı uygulayabilmesi için
         yeniden başlatması gerekiyor.</string>
-    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Wi-Fi zorunlu. Shizuku çalışmaya devam edecek ve Wi-Fi bağlantısını bekleyecek, sonra arka planda yeniden başlatacak.</b>]]></string>
+    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Wi-Fi zorunlu. Tsuyu çalışmaya devam edecek ve Wi-Fi bağlantısını bekleyecek, sonra arka planda yeniden başlatacak.</b>]]></string>
     <string name="settings_tcp_port">TCP bağlantı noktası</string>
     <string name="settings_tcp_port_default">Varsayılan (5555)</string>
     <string name="settings_tcp_port_hint">Varsayılanı (5555) kullanmak için boş bırakın</string>
@@ -215,7 +215,7 @@
     <!-- Updates -->
     <!-- Toast -->
     <string name="toast_no_email_app">E-posta uygulaması bulunamadı</string>
-    <string name="toast_shizuku_already_starting">Shizuku arka planda zaten başlıyor</string>
+    <string name="toast_shizuku_already_starting">Tsuyu arka planda zaten başlıyor</string>
     <!-- Dark Mode Setting Override -->
     <string name="dark_theme">Tema</string>
     <string name="dark_theme_off">Her zaman hafif</string>
@@ -225,12 +225,12 @@
     <string name="about_dialog_button_close">Kapalı</string>
     <string name="about_view_source_code"><![CDATA[%s ’da kaynak kodunu görüntüle]]></string>
     <!-- Start/Stop -->
-    <string name="action_stop">Shizuku’yu durdur</string>
-    <string name="dialog_stop_message">Shizuku hizmeti durdurulacak.</string>
+    <string name="action_stop">Tsuyu’yu durdur</string>
+    <string name="dialog_stop_message">Tsuyu hizmeti durdurulacak.</string>
     <!-- Notification -->
     <string name="notification_channel_service_status">Hizmet başlangıç durumu</string>
-    <string name="notification_service_starting">Shizuku hizmeti başlıyor…</string>
-    <string name="notification_service_start_failed">Shizuku hizmeti başlatılamadı.</string>
+    <string name="notification_service_starting">Tsuyu hizmeti başlıyor…</string>
+    <string name="notification_service_start_failed">Tsuyu hizmeti başlatılamadı.</string>
     <string name="notification_service_start_no_root">Kök izni sağlanamadı.</string>
     <string name="notification_working">Çalışıyor…</string>
     <string name="notification_channel_adb_pairing">Kablosuz hata ayıklama eşleştirmesi</string>
@@ -240,12 +240,12 @@
     <string name="notification_adb_pairing_stop_searching">Aramayı durdur</string>
     <string name="notification_adb_pairing_working_title">Eşleştirme devam ediyor</string>
     <string name="notification_adb_pairing_succeed_title">Eşleştirme başarılı</string>
-    <string name="notification_adb_pairing_succeed_text">Shizuku hizmetini şimdi başlatabilirsiniz.</string>
+    <string name="notification_adb_pairing_succeed_text">Tsuyu hizmetini şimdi başlatabilirsiniz.</string>
     <string name="notification_adb_pairing_failed_title">Eşleştirme başarısız</string>
     <string name="notification_adb_pairing_retry">Yeniden dene</string>
     <!-- Permission related, appears in system permission UI -->
-    <string name="permission_label">Shizuku’ya erişim</string>
-    <string name="permission_description">Uygulamanın Shizuku’yu kullanmasına izin verin.</string>
+    <string name="permission_label">Tsuyu’ya erişim</string>
+    <string name="permission_description">Uygulamanın Tsuyu’yu kullanmasına izin verin.</string>
     <string name="permission_warning_template"><![CDATA[<b>%1$s</b> uygulamasına %2$s için izin verilsin mi\?]]></string>
     <string name="grant_dialog_button_allow_always">Her zaman izin ver</string>
     <string name="grant_dialog_button_deny">"Reddet"</string>
@@ -254,7 +254,7 @@
     <string name="start_with_root_failed">Root izni verilmediği veya bu aygıtın rootlu olmadığı için
         hizmet başlatılamıyor.</string>
     <!-- WADB Starter -->
-    <string name="wadb_notification_title">Shizuku\'ya Başlarken…</string>
+    <string name="wadb_notification_title">Tsuyu\'ya Başlarken…</string>
     <string name="wadb_notification_wifi_required">Devam etmeden önce Wi-Fi bağlantısı bekleniyor</string>
     <string name="wadb_notification_retry">Yeniden denemeyi bekliyor.</string>
     <string name="wadb_error_title">Önyükleme sırasında hata oluştu</string>
@@ -266,7 +266,7 @@
     <!-- Watchdog -->
     <string name="watchdog_running">Bekçi köpeği çalışıyor</string>
     <string name="watchdog_turn_off">Devre Dışı Bırak</string>
-    <string name="watchdog_shizuku_crashed_title">Shizuku yakın zamanda çöktü</string>
+    <string name="watchdog_shizuku_crashed_title">Tsuyu yakın zamanda çöktü</string>
     <string name="watchdog_shizuku_crashed_text">Bekçi köpeği hizmeti yeniden başlattı. Gelecekteki
         çökmeleri önlemek için olası çözümler hakkında bilgi edinmek için dokunun.</string>
     <string name="watchdog_shizuku_crashed_action_turn_off_alerts">Uyarıları Kapat</string>
@@ -281,7 +281,7 @@
     <string name="dialog_legacy_not_support_title">%1$s, yeni Shizuku’yu desteklemiyor</string>
     <string name="dialog_legacy_not_support_message"><![CDATA[Eski Shizuku, Mart 2019’dan beri kullanımdan kaldırılmıştır. Ayrıca, eski Shizuku yeni Android sistemlerinde çalışmaz. <p>Lütfen<b>%1$s</b> geliştiricisinden güncelleme yapmasını isteyin.]]></string>
     <string name="dialog_requesting_legacy_title">%1$s, mevcut Shizuku gerektiriyor</string>
-    <string name="dialog_requesting_legacy_message"><![CDATA[<b>%1$s</b> yeni Shizuku desteğine sahip ama eski Shizuku talep ediyor. Bu Shizuku çalışmadığı zaman meydana gelir, lütfen Shizuku uygulamasını kontrol edin.<p>Eski Shizuku uygulaması Mart 2019’da kullanımdan kaldırılmıştır.]]></string>
+    <string name="dialog_requesting_legacy_message"><![CDATA[<b>%1$s</b> yeni Shizuku desteğine sahip ama eski Shizuku talep ediyor. Bu Tsuyu çalışmadığı zaman meydana gelir, lütfen Tsuyu uygulamasını kontrol edin.<p>Eski Shizuku uygulaması Mart 2019’da kullanımdan kaldırılmıştır.]]></string>
     <string name="dialog_requesting_legacy_button_open_shizuku">Shizuku’yu aç</string>
     <string name="wadb_notification_attempt_now">Şimdi dene</string>
 </resources>

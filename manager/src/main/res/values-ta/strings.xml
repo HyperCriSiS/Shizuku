@@ -8,7 +8,7 @@
     <string name="home_status_service_version_update"><![CDATA[பதிப்பு %2$s, %1$s<br>%3$s பதிப்புக்கு மேம்படுத்த செயலியை மறுதொடக்கம் செய்யவும்]]></string>
     <!-- Home - Adb -->
     <string name="home_adb_title"><![CDATA[முதலில், திறன்பேசியை கணினியுடன் இணைக்கவும்]]></string>
-    <string name="home_adb_description"><![CDATA[Root அணுகல் இல்லாத பட்சத்தில், adb பயன்படுத்தி Shizuku வை தொடங்க வேண்டும் (கணினி இணைப்பு தேவை). ஒவ்வொரு முறை திறன்பேசி மறுதொடக்கம் ஆகும்போதும் இச்செயலை செய்ய வேண்டும். <b><a href="%1$s">உதவி பக்கத்தை படிக்கவும்</a></b>]]></string>
+    <string name="home_adb_description"><![CDATA[Root அணுகல் இல்லாத பட்சத்தில், adb பயன்படுத்தி Tsuyu வை தொடங்க வேண்டும் (கணினி இணைப்பு தேவை). ஒவ்வொரு முறை திறன்பேசி மறுதொடக்கம் ஆகும்போதும் இச்செயலை செய்ய வேண்டும். <b><a href="%1$s">உதவி பக்கத்தை படிக்கவும்</a></b>]]></string>
     <string name="home_adb_button_view_help">உதவி பக்கத்தை திற</string>
     <string name="home_adb_button_view_command">கட்டளையைக் காட்டு</string>
     <string name="home_adb_dialog_view_command_message"><![CDATA[<font face="monospace">%1$s</font><br><br>* வேறு சில பரிசீலனைகள் உள்ளன, முதலில் நீங்கள் உதவியைப் படித்திருப்பதை உறுதிப்படுத்தவும்.]]></string>
@@ -16,7 +16,7 @@
     <string name="home_adb_dialog_view_command_button_send">அனுப்பவும்</string>
     <!-- Home - Wireless Adb -->
     <string name="home_wireless_adb_title"><![CDATA[வயர்லெஸ் பிழைத்திருத்தம் மூலம் தொடங்கவும்]]></string>
-    <string name="home_wireless_adb_description"><![CDATA[Android 11 அல்லது அதற்கு மேற்பட்ட பதிப்புகளில், கணினியுடன் இணைக்காமலேயே, வயர்லெஸ் பிழைத்திருத்தத்தை இயக்கி, உங்கள் சாதனத்திலிருந்து நேரடியாக Shizuku ஐத் தொடங்கலாம்.<p>முதலில் படிப்படியான வழிகாட்டியைப் பார்க்கவும்.]]></string>
+    <string name="home_wireless_adb_description"><![CDATA[Android 11 அல்லது அதற்கு மேற்பட்ட பதிப்புகளில், கணினியுடன் இணைக்காமலேயே, வயர்லெஸ் பிழைத்திருத்தத்தை இயக்கி, உங்கள் சாதனத்திலிருந்து நேரடியாக Tsuyu ஐத் தொடங்கலாம்.<p>முதலில் படிப்படியான வழிகாட்டியைப் பார்க்கவும்.]]></string>
     <string name="home_wireless_adb_description_pre_11"><![CDATA[ஆண்ட்ராய்டு 11க்கு முன், வயர்லெஸ் பிழைத்திருத்தத்தை இயக்க கணினியுடன் இணைப்பது அவசியம்.]]></string>
     <string name="home_wireless_adb_view_guide_button">படிப்படியான வழிகாட்டி</string>
     <!-- Adb -->
@@ -100,7 +100,7 @@
         அனுமதிக்காது. அத்தகைய அமைப்புகளில் Shizuku க்கான பேட்டரி தேர்வுமுறை அம்சங்களை முடக்கவும்.</string>
     <!-- Home - Root -->
     <string name="home_root_title"><![CDATA[தொடங்கு (ரூட் செய்யப்பட்ட சாதனங்களுக்கு)]]></string>
-    <string name="home_root_description"><![CDATA[நீங்கள் Magisk ஐப் பயன்படுத்துகிறீர்கள் என்றால், %1$sஐ முயற்சி செய்யலாம். ரூட் பயனர்களுக்கு, இது இறுதியில் Shizuku ஐ மாற்றும். குறிப்பு, %2$sஐப் பயன்படுத்த ஏற்கனவே உள்ள பயன்பாடுகள் சிறிது மாற வேண்டும்.]]></string>
+    <string name="home_root_description"><![CDATA[நீங்கள் Magisk ஐப் பயன்படுத்துகிறீர்கள் என்றால், %1$sஐ முயற்சி செய்யலாம். ரூட் பயனர்களுக்கு, இது இறுதியில் Tsuyu ஐ மாற்றும். குறிப்பு, %2$sஐப் பயன்படுத்த ஏற்கனவே உள்ள பயன்பாடுகள் சிறிது மாற வேண்டும்.]]></string>
     <string name="home_root_button_start">தொடங்கு</string>
     <string name="home_root_button_restart">மறுதொடக்கம்</string>
     <!-- Home - Application management -->
@@ -121,7 +121,7 @@
     <string name="home_learn_more_description">ஷிசுகுவுடன் எவ்வாறு உருவாக்குவது என்பதை அறிக</string>
     <!-- Home - Adb permissions limited -->
     <string name="home_adb_is_limited_title">நீங்கள் ஒரு கூடுதல் படி எடுக்க வேண்டும்.</string>
-    <string name="home_adb_is_limited_description">உங்கள் சாதன உற்பத்தியாளர் adb அனுமதிகளை கட்டுப்படுத்தியுள்ளார், மேலும் Shizuku ஐப் பயன்படுத்தும் பயன்பாடுகள் சரியாக வேலை செய்யாது.\n\nவழக்கமாக, \"டெவலப்பர் விருப்பங்கள்\" இல் உள்ள சில விருப்பங்களை சரிசெய்வதன் மூலம் இந்த வரம்பை நீக்க முடியும். இதை எப்படி செய்வது என்பது குறித்த விவரங்களுக்கு உதவியைப் படிக்கவும்.\n\nசெயல்பாடு நடைமுறைக்கு வர நீங்கள் Shizuku ஐ மறுதொடக்கம் செய்ய வேண்டியிருக்கலாம்.</string>
+    <string name="home_adb_is_limited_description">உங்கள் சாதன உற்பத்தியாளர் adb அனுமதிகளை கட்டுப்படுத்தியுள்ளார், மேலும் Shizuku ஐப் பயன்படுத்தும் பயன்பாடுகள் சரியாக வேலை செய்யாது.\n\nவழக்கமாக, \"டெவலப்பர் விருப்பங்கள்\" இல் உள்ள சில விருப்பங்களை சரிசெய்வதன் மூலம் இந்த வரம்பை நீக்க முடியும். இதை எப்படி செய்வது என்பது குறித்த விவரங்களுக்கு உதவியைப் படிக்கவும்.\n\nசெயல்பாடு நடைமுறைக்கு வர நீங்கள் Tsuyu ஐ மறுதொடக்கம் செய்ய வேண்டியிருக்கலாம்.</string>
     <!-- Home - Dialogs -->
     <!-- Application management -->
     <string name="app_management_dialog_adb_is_limited_title">adb இன் அனுமதி குறைவாக உள்ளது.</string>
@@ -164,15 +164,15 @@
     <string name="settings_watchdog">கண்காணிப்பு நாய்</string>
     <string name="settings_watchdog_summary">ஷிசுகு செயலிழந்தால் தானாகவே மறுதொடக்கம் செய்யுங்கள்.</string>
     <string name="settings_tcp_mode">TCP பயன்முறை</string>
-    <string name="settings_tcp_mode_summary">"Wi-Fi இல்லாமல் Shizukuவை மறுதொடக்கம் செய்ய
-        அனுமதிக்கிறது. (மறுதொடக்கம் செய்யப்பட்டதிலிருந்து Shizuku ஒரு முறை தொடங்கியிருக்க வேண்டும்)"</string>
+    <string name="settings_tcp_mode_summary">"Wi-Fi இல்லாமல் Tsuyuவை மறுதொடக்கம் செய்ய
+        அனுமதிக்கிறது. (மறுதொடக்கம் செய்யப்பட்டதிலிருந்து Tsuyu ஒரு முறை தொடங்கியிருக்க வேண்டும்)"</string>
     <string name="settings_tcp_mode_dialog_close_port">"TCP போர்ட் உடனடியாக மூடப்படும். TCP
         பயன்முறையை மீண்டும் இயக்க உங்களுக்கு Wi-Fi தேவைப்படும். தொடரவா?"</string>
     <string name="settings_tcp_mode_closing_port">TCP போர்ட்டை மூடுகிறது...</string>
     <string name="settings_restart_dialog_title">மறுதொடக்கம் அவசியம்</string>
-    <string name="settings_restart_dialog_message">இந்த அமைப்பைப் பயன்படுத்த Shizuku மறுதொடக்கம்
+    <string name="settings_restart_dialog_message">இந்த அமைப்பைப் பயன்படுத்த Tsuyu மறுதொடக்கம்
         செய்ய வேண்டும்.</string>
-    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Wi-Fi தேவை. Shizuku தொடர்ந்து இயங்கும் மற்றும் பின்னணியில் மறுதொடக்கம் செய்வதற்கு முன் Wi-Fi இணைப்புக்காக காத்திருக்கும்.</b>]]></string>
+    <string name="settings_restart_dialog_message_wifi_required"><![CDATA[<br><br><b>Wi-Fi தேவை. Tsuyu தொடர்ந்து இயங்கும் மற்றும் பின்னணியில் மறுதொடக்கம் செய்வதற்கு முன் Wi-Fi இணைப்புக்காக காத்திருக்கும்.</b>]]></string>
     <string name="settings_tcp_port">TCP போர்ட்</string>
     <string name="settings_tcp_port_default">இயல்புநிலை (5555)</string>
     <string name="settings_tcp_port_hint">இயல்புநிலையைப் பயன்படுத்த காலியாக விடவும் (5555)</string>

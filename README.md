@@ -1,123 +1,111 @@
-<div align="center">
-   
-# Shizuku
+<p align="center"><img src="docs/icon.svg" alt="Tsuyu icon" width="128"></p>
 
-An Android app that allows other apps to use system-level APIs that require ADB/root privileges.
+# Tsuyu
 
-**I'm pausing maintenance for the time being, I simply haven't had time to work on this and it was a side project.**
+**A Shizuku build with fixes for Android 17 and start on boot, shared for anyone who needs them now.**
 
-[![Stars](https://img.shields.io/github/stars/thedjchi/Shizuku?style=for-the-badge&color=bfb330&labelColor=807820&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRpdGxlPnN0YXI8L3RpdGxlPjxwYXRoIGQ9Ik0xMiwxNy4yN0wxOC4xOCwyMUwxNi41NCwxMy45N0wyMiw5LjI0TDE0LjgxLDguNjJMMTIsMkw5LjE5LDguNjJMMiw5LjI0TDcuNDUsMTMuOTdMNS44MiwyMUwxMiwxNy4yN1oiIGZpbGw9IndoaXRlIiAvPjwvc3ZnPg==)](https://github.com/thedjchi/Shizuku/stargazers)
-[![Downloads](https://img.shields.io/github/downloads/thedjchi/Shizuku/total?style=for-the-badge&color=bf7830&labelColor=805020&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRpdGxlPmRvd25sb2FkPC90aXRsZT48cGF0aCBkPSJNNSwyMEgxOVYxOEg1TTE5LDlIMTVWM0g5VjlINUwxMiwxNkwxOSw5WiIgZmlsbD0id2hpdGUiIC8+PC9zdmc+)](https://github.com/thedjchi/Shizuku/releases)
+[![CI](https://github.com/HyperCriSiS/Tsuyu/actions/workflows/ci.yml/badge.svg)](https://github.com/HyperCriSiS/Tsuyu/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/HyperCriSiS/Tsuyu?label=Release)](https://github.com/HyperCriSiS/Tsuyu/releases/latest)
+[![License](https://img.shields.io/github/license/HyperCriSiS/Tsuyu)](LICENSE)
 
-[![Latest Stable](https://img.shields.io/github/v/release/thedjchi/Shizuku?style=for-the-badge&color=3060bf&labelColor=204080&label=Latest%20Stable&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjRweCIgdmlld0JveD0iMCAtOTYwIDk2MCA5NjAiIHdpZHRoPSIyNHB4IiBmaWxsPSIjZTNlM2UzIj48cGF0aCBkPSJNNDQwLTgycS03Ni04LTE0MS41LTQxLjV0LTExNC04N1ExMzYtMjY0IDEwOC0zMzNUODAtNDgwcTAtOTEgMzYuNS0xNjhUMjE2LTc4MGgtOTZ2LTgwaDI0MHYyNDBoLTgwdi0xMDlxLTU1IDQ0LTg3LjUgMTA4LjVUMTYwLTQ4MHEwIDEyMyA4MC41IDIxMi41VDQ0MC0xNjN2ODFabS0xNy0yMTRMMjU0LTQ2Nmw1Ni01NiAxMTMgMTEzIDIyNy0yMjcgNTYgNTctMjgzIDI4M1ptMTc3IDE5NnYtMjQwaDgwdjEwOXE1NS00NSA4Ny41LTEwOVQ4MDAtNDgwcTAtMTIzLTgwLjUtMjEyLjVUNTIwLTc5N3YtODFxMTUyIDE1IDI1NiAxMjh0MTA0IDI3MHEwIDkxLTM2LjUgMTY4VDc0NC0xODBoOTZ2ODBINjAwWiIvPjwvc3ZnPg==)](https://github.com/thedjchi/Shizuku/releases/latest?q=prerelease%3Afalse&expanded=true)
-[![Latest Beta](https://img.shields.io/github/v/release/thedjchi/Shizuku?sort=semver&style=for-the-badge&color=30bf60&labelColor=208040&label=Latest%20Beta&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjRweCIgdmlld0JveD0iMCAtOTYwIDk2MCA5NjAiIHdpZHRoPSIyNHB4IiBmaWxsPSIjZTNlM2UzIj48cGF0aCBkPSJNMjAwLTEyMHEtNTEgMC03Mi41LTQ1LjVUMTM4LTI1MGwyMjItMjcwdi0yNDBoLTQwcS0xNyAwLTI4LjUtMTEuNVQyODAtODAwcTAtMTcgMTEuNS0yOC41VDMyMC04NDBoMzIwcTE3IDAgMjguNSAxMS41VDY4MC04MDBxMCAxNy0xMS41IDI4LjVUNjQwLTc2MGgtNDB2MjQwbDIyMiAyNzBxMzIgMzkgMTAuNSA4NC41VDc2MC0xMjBIMjAwWm04MC0xMjBoNDAwTDU0NC00MDBINDE2TDI4MC0yNDBabS04MCA0MGg1NjBMNTIwLTQ5MnYtMjY4aC04MHYyNjhMMjAwLTIwMFptMjgwLTI4MFoiLz48L3N2Zz4=)](https://github.com/thedjchi/Shizuku/releases)
+Tsuyu is a build of [Shizuku](https://github.com/RikkaApps/Shizuku), based on the fork by [thedjchi](https://github.com/thedjchi/Shizuku). Shizuku lets other apps use system APIs with ADB or root privileges.
 
-[![Bug Reports](https://img.shields.io/github/issues-search/thedjchi/Shizuku?query=label%3Abug%20state%3Aopen&style=for-the-badge&color=bf3030&labelColor=802020&label=Bug%20Reports)](https://github.com/thedjchi/Shizuku/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug)
-[![Feature Requests](https://img.shields.io/github/issues-search/thedjchi/Shizuku?query=label%3Aenhancement%20state%3Aopen&style=for-the-badge&color=30a7bf&labelColor=207080&label=Feature%20Requests)](https://github.com/thedjchi/Shizuku/issues?q=is%3Aissue%20state%3Aopen%20label%3Aenhancement)
+I ran into a few problems on my phone: Shizuku did not start on its own after a reboot, and Android 17 broke the start over wireless debugging. Maintenance of the fork is paused for now, so instead of waiting I fixed these issues in my own build. I share it here in case it helps someone else. The app itself is the work of the projects in the credits below. This repository only adds fixes on top.
 
-[![Translate on Crowdin](https://img.shields.io/badge/Translate%20on%20Crowdin-2e3340?style=for-the-badge&logo=crowdin&logoColor=ffffff)](https://crowdin.com/project/shizuku)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-bfb330?style=for-the-badge&logo=buymeacoffee&logoColor=ffffff)](https://www.buymeacoffee.com/thedjchi)
+> [!IMPORTANT]
+> Tsuyu keeps the package name of Shizuku, so apps that support Shizuku work with it unchanged. It is signed with a different key, so uninstall Shizuku first. Pairing, settings and app permissions need to be set up again afterwards.
 
-</div>
+<p align="center"><img src="docs/screenshot.png" alt="Tsuyu home screen" width="300"></p>
 
-## ⚠️ Disclaimer
+## ✨ Features
 
-This is a **FORK** of Shizuku. If you are looking for the original version, please visit the [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) repository.
+Everything from thedjchi's fork, such as start on boot, TCP mode, the watchdog, start and stop intents, stealth mode and Android TV support. On top of that:
 
-## ⬇️ Download
+- Starts over wireless debugging on Android 17, including QPR3 and Samsung devices.
+- Start on boot works on any Wi-Fi, including hotspots and networks without internet access.
+- A TCP port that is gone after a reboot no longer blocks the start.
+- Permissions you granted to apps survive a server restart.
+- Option to keep wireless debugging on after Shizuku has started.
+- More robust pairing and ADB connections.
+- The automation sheet shows the receiver class for Tasker and MacroDroid.
 
-Get the latest [stable](https://github.com/thedjchi/Shizuku/releases/latest) or [beta](https://github.com/thedjchi/Shizuku/releases) version.
+## 📦 Installation
 
-All versions are distributed via [GitHub Releases](https://github.com/thedjchi/Shizuku/releases).
+1. Download the APK from the [latest release](https://github.com/HyperCriSiS/Tsuyu/releases/latest).
+2. Uninstall Shizuku if it is installed.
+3. Install the APK and start it once over wireless debugging, root or a computer.
 
-## ✨ Added Features
+| Start mode | Requirement |
+|---|---|
+| Wireless debugging | Android 11 or later, and all Android TVs |
+| Root | A rooted device |
+| Computer | Any device with Android 7 or later |
 
-This version of Shizuku includes some extra features over the original version, such as:
-* **More robust "start on boot":** waits for a Wi-Fi connection before starting the Shizuku service
-* **TCP mode:** (i.e., the `adb tcpip` command) once Shizuku successfully starts with Wi-Fi after a reboot, you can stop/restart Shizuku without a Wi-Fi connection!
-* **Watchdog service:** automatically restarts Shizuku if it stops unexpectedly, and can alert you of crashes/potential fixes
-* **Start/stop intents:** toggle Shizuku on-demand using automation apps (e.g., Tasker, MacroDroid, Automate)
-* **[BETA] Stealth mode:** hide Shizuku from other apps that don't work when Shizuku is installed
-* **[BETA] In-app updates:** option to automatically check for new updates, and can automatically download/install the latest version from GitHub
-* **Android/Google TV and VR headset support:** UI is now compatible with D-Pad remotes, all TVs are supported (including Android 14+ TVs that require pairing), and the multi-window pairing dialog is toggleable in settings for VR headsets
-* **MediaTek support:** fixes a critical bug in the original v13.6.0 which prevented Shizuku from working on MediaTek devices
-* And more!
+## 🚀 Usage
 
-## 📝 User Guide
-
-Please read the [wiki](https://github.com/thedjchi/Shizuku/wiki) for setup, info, and troubleshooting steps.
-
-## ☑️ Requirements
-
-**Minimum Version: Android 7+**
-- **Root mode:** Requires a rooted device
-- **Wireless Debugging mode:** Works on Android 11+ and all Android TVs
-- **PC mode:** Works on all devices
-- **Start on boot:** Available only when using Wireless Debugging or Root mode
+Setup and troubleshooting work the same as in thedjchi's fork, so his [wiki](https://github.com/thedjchi/Shizuku/wiki) applies to Tsuyu as well.
 
 ## 🔒 Privacy
 
-Shizuku takes user privacy very seriously.
+- No tracking, analytics or telemetry.
+- No Google Play Services.
+- Internet access is only used for wireless debugging and to check this repository's releases for updates.
 
-* No tracking or analytics
-* No telemetry
-* No proprietary libraries
-* No Google Play Services
-* Open-source codebase
-* Reproducible builds
-* Internet access is only used for wireless debugging connections and to fetch updates from GitHub
-* Only required permissions are declared
+## 🛠️ Development
 
-### Permissions
+Clone with `git clone --recurse-submodules`, then run `./gradlew :manager:assembleDebug`. The API and a demo project live in [Shizuku-API](https://github.com/thedjchi/Shizuku-API).
 
-* **INTERNET:** required for the wireless debugging start mode to work. Also used to fetch updates from GitHub
-* **ACCESS_NETWORK_STATE:** used to determine when Wi-Fi is available for background start via wireless debugging
-* **POST_NOTIFICATIONS:** required for pairing notification and other alerts
-* **RECEIVE_BOOT_COMPLETED:** required for start on boot
-* **FOREGROUND_SERVICE:** prevents watchdog from being killed
-* **REQUEST_IGNORE_BATTERY_OPTIMIZATIONS:** prevents start on boot and watchdog services from being killed
-* **WRITE_SECURE_SETTINGS:** used to toggle USB and wireless debugging in the background when starting/stopping Shizuku
-* **REQUEST_DELETE_PACKAGES:** used to request uninstall for Shizuku/stub when using stealth mode
-* **REQUEST_INSTALL_PACKAGES:** used to request install for app updates, as well as Shizuku stub when using stealth mode
+## 💬 Support
 
-## 🌎 Translations
+Report problems in the [issue tracker](https://github.com/HyperCriSiS/Tsuyu/issues). This is a side project, so fixes mostly follow the problems I run into myself.
 
-Contribute translations through the [Crowdin project](https://crowdin.com/project/shizuku).
+## 🙏 Credits
 
-## 🎁 Donations
+All credit goes to the people who built this app:
 
-This Shizuku fork and all of its features will always be free, and there will never be ads. If you've found any of the added features to be useful, consider [donating](https://www.buymeacoffee.com/thedjchi) to help me maintain the project!
+- [RikkaApps](https://github.com/RikkaApps/Shizuku) for creating Shizuku and its API.
+- [thedjchi](https://github.com/thedjchi/Shizuku) for the fork this build is based on, with start on boot, TCP mode, the watchdog, automation intents and much more.
+- Everyone who translates Shizuku on [Crowdin](https://crowdin.com/project/shizuku).
 
-## 📱 Developer Guide
+<details>
+<summary>Pull requests adopted from upstream</summary>
 
-### API & Demo Project
-The API guide and a demo project are available in the [Shizuku-API](https://github.com/thedjchi/Shizuku-API) repository
+| Author | Pull request |
+|---|---|
+| [@wlisboy](https://github.com/wlisboy) | [Keep stored grants after a server restart](https://github.com/RikkaApps/Shizuku/pull/2797) (idea) |
+| [@abysssnare](https://github.com/abysssnare) | [Keep a grant when the requesting process exits](https://github.com/RikkaApps/Shizuku/pull/2562) |
+| [@taseen-t](https://github.com/taseen-t) | [Fix a crash when a client attaches twice](https://github.com/RikkaApps/Shizuku/pull/2537) |
+| [@lingyicute](https://github.com/lingyicute) | [Save the launch mode only while the service runs](https://github.com/RikkaApps/Shizuku/pull/2758) |
+| [@dhanimartyansyahdev](https://github.com/dhanimartyansyahdev) | [Fix pairing getting stuck](https://github.com/RikkaApps/Shizuku/pull/2570) |
+| [@thedjchi](https://github.com/thedjchi) | [Crowdin translation updates](https://github.com/thedjchi/Shizuku/pull/229) |
 
-### Notes
+</details>
 
-1. Shizuku has different permissions in root and ADB mode. You can see permissions granted to ADB [here](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/packages/Shell/AndroidManifest.xml).
-   If your app requires root permission, use `ShizukuService#getUid` to check if Shizuku is running as root or ADB, or use `ShizukuService#checkPermission` to check if the server has sufficient permissions.
-2. On devices running Android 8 or lower, if you need to use Shizuku in a Service or Broadcast Receiver that might not be started by an Activity, please trigger the send binder by starting a transparent activity.
-3. Please prefer using `ShizukuBinderWrapper` instead of directly using `transactRemote` when possible, as API calls can change across Android versions.
+<details>
+<summary>Issue reports that led to fixes</summary>
 
-## 🤝 Contritbuting
+| Reporter | Issue |
+|---|---|
+| [@TiVa85](https://github.com/TiVa85) | [USB debugging reported as off on Android 17](https://github.com/thedjchi/Shizuku/issues/301) |
+| [@phahmd03-cell](https://github.com/phahmd03-cell) | [USB debugging requested in wireless mode](https://github.com/thedjchi/Shizuku/issues/310) |
+| [@storm119](https://github.com/storm119) | [Crash on Android 17 QPR3](https://github.com/thedjchi/Shizuku/issues/320) |
+| [@Vyvrnc](https://github.com/Vyvrnc) | [ADB restarts on Samsung and the connection times out](https://github.com/thedjchi/Shizuku/issues/324) |
+| [@MHutatah](https://github.com/MHutatah) | [Start on boot never runs on a hotspot](https://github.com/thedjchi/Shizuku/issues/330) |
+| [@DacalDacal](https://github.com/DacalDacal) | [No start on Wi-Fi without internet](https://github.com/thedjchi/Shizuku/issues/242), [start and stop intents](https://github.com/thedjchi/Shizuku/issues/250) |
+| [@Tech-Tac](https://github.com/Tech-Tac) | [Stale TCP port blocks the start on boot](https://github.com/thedjchi/Shizuku/issues/188) |
+| [@lisonge](https://github.com/lisonge) | [TCP port closed although TCP mode is off](https://github.com/thedjchi/Shizuku/issues/237) |
+| [@jpgjm](https://github.com/jpgjm) | [Keep debugging on after start](https://github.com/thedjchi/Shizuku/issues/177), [device info opened instead of developer options](https://github.com/thedjchi/Shizuku/issues/200) |
+| [@ru-aish](https://github.com/ru-aish) | [Watchdog does not recover the server](https://github.com/thedjchi/Shizuku/issues/312) |
+| [@thekrdev](https://github.com/thekrdev) | [Watchdog restarts after a deliberate stop](https://github.com/thedjchi/Shizuku/issues/238) |
+| [@gamer765](https://github.com/gamer765) | [Device picker on every start on Android 17](https://github.com/thedjchi/Shizuku/issues/302) |
+| [@ChaliceChore](https://github.com/ChaliceChore) | [Pairing code with whitespace fails](https://github.com/thedjchi/Shizuku/issues/197) |
+| [@Willie169](https://github.com/Willie169) | [Absolute getprop path in rish](https://github.com/thedjchi/Shizuku/issues/274) |
+| [@SUZQC](https://github.com/SUZQC) | [App grants lost after a server restart](https://github.com/RikkaApps/Shizuku/issues/2753) |
 
-### Building the App
+</details>
 
-- Clone with `git clone --recurse-submodules`
-- Run gradle task `:manager:assembleDebug` or `:manager:assembleRelease`
+If upstream picks up these fixes, please use the upstream releases.
 
-The `:manager:assembleDebug` task generates a debuggable server. You can attach a debugger to `shizuku_server` to debug the server. In Android Studio, ensure `Run/Debug configurations > Always install with package manager` is checked, so that the server will use the latest code.
+## 📄 License
 
-### Submitting Changes
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b branch-name`)
-3. Make your changes
-4. Commit your changes (`git commit -m 'Commit message'`)
-5. Push to the branch (`git push origin branch-name`)
-6. Open a Pull Request
-
-## 📃 License
-
-All code files in this project are licensed under [Apache 2.0](LICENSE)
+Apache 2.0, like upstream. See [LICENSE](LICENSE).
